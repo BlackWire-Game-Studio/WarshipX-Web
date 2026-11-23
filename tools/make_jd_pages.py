@@ -72,8 +72,8 @@ PROJECTS = [
     },
     {
         "slug": "shallop", "title": "The Shallop", "tag": "12 m sailing boat", "note": "Blender renders",
-        "card": "A 12 m armed sailing boat with four cannons, a cabin and a hold.",
-        "lead": "A 12 m armed sloop of about 1700: gaff mainsail and jib, four 4-pounders, a cabin under the quarterdeck and a cargo hold.",
+        "card": "A 12 m armed sailing boat with four cannons, a cabin and a hold. Now with damage.",
+        "lead": "A 12 m armed sloop of about 1700: gaff mainsail and jib, four 4-pounders, a cabin under the quarterdeck and a cargo hold. She can be shot up, dismasted and broken apart.",
         "cover": "helm", "aspect": "aspect-[4/3]",
         "groups": [{"name": "Under sail", "pics": [
             (SH + "hero.jpg", "hero", "From the port bow"),
@@ -89,6 +89,20 @@ PROJECTS = [
             (SH + "cabin_bunk.jpg", "bunk", "A bunk and the ladder"),
             (SH + "hold.jpg", "hold", "The cargo hold"),
             (SH + "hold_hatch.jpg", "hatch", "Down the open hatch"),
+        ]}, {"name": "Damaged", "sub": "Shot holes, sprung planks and torn gear", "pics": [
+            (SH + "damaged.jpg", "damaged", "Hit all over"),
+            (SH + "damaged_side.jpg", "damaged-side", "Shot holes at the waterline"),
+            (SH + "damaged_stern.jpg", "damaged-stern", "A hit through the stern"),
+            (SH + "damaged_deck.jpg", "damaged-deck", "The deck after a fight"),
+            (SH + "damaged_hold.jpg", "damaged-hold", "A shot hole, from inside the hold"),
+            (SH + "broken_open.jpg", "broken-open", "A hull section blown open"),
+        ]}, {"name": "Dismasted and broken up", "sub": "She breaks into 87 pieces; the plain-background views are pulled apart to show them", "pics": [
+            (SH + "dismasted.jpg", "dismasted", "Dismasted, the rig alongside"),
+            (SH + "dismasted_deck.jpg", "dismasted-deck", "On deck with the mast gone"),
+            (SH + "stump.jpg", "stump", "What is left of the mast"),
+            (SH + "broken_spars.jpg", "broken-spars", "Broken spars, pulled apart"),
+            (SH + "broken_pieces.jpg", "broken-pieces", "Every broken piece, port side"),
+            (SH + "broken_pieces_stbd.jpg", "broken-pieces-stbd", "Every broken piece, starboard side"),
         ]}],
     },
     {
