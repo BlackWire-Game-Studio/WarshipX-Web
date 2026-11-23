@@ -7,10 +7,11 @@ Routes (client-side, History API; nginx sends every non-file path to `index.html
 - `/` home with the two cards
 - `/adi` Adi's work
 - `/jd` JD's work
+- `/jd/clan-house`, `/jd/saint-seller`, `/jd/shallop`, `/jd/arsenal` JD's projects
 - `/adi/looty-island` the Looty Island status page
 - anything else shows the in-app "not found" view
 
-Files: `index.html` (shell and one `<template>` per view), `assets/app.js` (router), `assets/theme.js` (Tailwind theme), `assets/site.css`, `looty-island/img/` (pictures).
+Files: `index.html` (shell and one `<template>` per view), `assets/app.js` (router), `assets/theme.js` (Tailwind theme), `assets/site.css`, `looty-island/img/` and `jd-img/` (pictures).
 
 ## Refresh the Looty Island page
 
@@ -21,6 +22,12 @@ Files: `index.html` (shell and one `<template>` per view), `assets/app.js` (rout
    It copies the status page's `index.html` content into the `view-looty` template (image paths made absolute, the "Adi's work" back link added) and its `img/` folder to `looty-island/img/`.
 2. Commit and push to `main`.
 3. Redeploy the `warshipx-web` application in Dokploy.
+
+## Refresh JD's pages
+
+1. Edit `PROJECTS` in `tools/make_jd_pages.py` (a new project also needs its route in `assets/app.js`).
+2. Run `python tools/make_jd_pages.py <path to WarshipX>` (needs Pillow). It rebuilds `jd-img/` and the JD templates in `index.html`.
+3. Commit, push and redeploy as above.
 
 ## Run locally
 

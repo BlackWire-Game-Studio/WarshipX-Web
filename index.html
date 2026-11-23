@@ -47,11 +47,11 @@
             <span class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">Open <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
           </a>
           <a href="/jd" class="person-card group relative isolate flex min-h-[18rem] sm:min-h-[22rem] flex-col justify-end overflow-hidden rounded-3xl p-6 sm:p-8">
-            <div class="absolute inset-0 -z-20 bg-[radial-gradient(40rem_24rem_at_80%_0%,rgba(80,130,170,0.35),transparent_65%),radial-gradient(30rem_20rem_at_0%_100%,rgba(217,164,65,0.18),transparent_60%)]"></div>
-            <svg class="absolute right-6 top-6 -z-10 h-24 w-24 text-sea-400/20 transition duration-500 group-hover:text-gold-400/30" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 44h48l-6 10H14z"/><path d="M32 8v36M32 10l14 22H32"/></svg>
-            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">0 projects</span>
+            <img src="/jd-img/clan-house/mountain.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-60 transition duration-500 group-hover:scale-105 group-hover:opacity-75">
+            <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink-950 via-ink-950/70 to-ink-950/10"></div>
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">4 projects</span>
             <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-sea-100">JD's work</h2>
-            <p class="mt-2 text-sea-300">Nothing listed yet.</p>
+            <p class="mt-2 text-sea-300">The clan house, Saint Seller, the shallop and the arsenal.</p>
             <span class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">Open <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
           </a>
         </div>
@@ -93,24 +93,269 @@
     </div>
   </template>
 
-  <!-- JD -->
+  <!-- JD (made by tools/make_jd_pages.py) -->
+  <!-- JD:START -->
   <template id="view-jd" data-title="JD's Work">
     <div class="glow pointer-events-none fixed inset-0 -z-10"></div>
     <div class="flex min-h-screen flex-col">
       <header class="mx-auto w-full max-w-5xl px-4 sm:px-6 pt-6 sm:pt-10">
         <a href="/" class="pill-link">&larr; All work</a>
         <h1 class="mt-6 font-display text-4xl sm:text-6xl font-extrabold tracking-tight text-sea-100">JD's work</h1>
+        <p class="mt-3 max-w-xl text-base sm:text-lg text-sea-300">Projects JD is building for WarshipX.</p>
       </header>
       <main class="mx-auto w-full max-w-5xl flex-1 px-4 sm:px-6 py-10 sm:py-14">
-        <div class="rounded-3xl border border-dashed border-white/15 bg-white/[0.02] px-6 py-16 sm:py-20 text-center">
-          <svg class="mx-auto h-14 w-14 text-gold-400/70" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M10 40h44l-6 10H16z"/><path d="M32 10v30M32 12l12 20H32"/></svg>
-          <h2 class="mt-5 font-display text-2xl sm:text-3xl font-bold text-sea-100">No work listed yet</h2>
-          <p class="mt-2 text-sea-300">Nothing has been shared here so far.</p>
-        </div>
+        <ul class="grid gap-5 sm:gap-6 md:grid-cols-2" role="list">
+          <li>
+            <a href="/jd/clan-house" class="person-card group flex h-full flex-col overflow-hidden rounded-3xl">
+              <div class="relative aspect-[16/9] overflow-hidden bg-ink-900">
+                <img src="/jd-img/clan-house/harbour-gate.jpg" alt="" width="1600" height="900" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-950/70 to-transparent"></div>
+                <span class="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-ink-950/60 px-3 py-1 text-xs font-medium text-sea-100 backdrop-blur"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span>Pirate fort</span>
+              </div>
+              <div class="flex flex-1 flex-col p-6 sm:p-7">
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-sea-100">Clan House</h2>
+                <p class="mt-2 text-sea-300">The pirate fort for the clans: harbour, gun towers, hall and mountain.</p>
+                <span class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">12 pictures <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="/jd/saint-seller" class="person-card group flex h-full flex-col overflow-hidden rounded-3xl">
+              <div class="relative aspect-[16/9] overflow-hidden bg-ink-900">
+                <img src="/jd-img/saint-seller/quay.jpg" alt="" width="1600" height="900" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-950/70 to-transparent"></div>
+                <span class="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-ink-950/60 px-3 py-1 text-xs font-medium text-sea-100 backdrop-blur"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span>Trading island</span>
+              </div>
+              <div class="flex flex-1 flex-col p-6 sm:p-7">
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-sea-100">Saint Seller</h2>
+                <p class="mt-2 text-sea-300">The island where loot gets sold: stone hall, long pier and a heap of gold.</p>
+                <span class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">12 pictures <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="/jd/shallop" class="person-card group flex h-full flex-col overflow-hidden rounded-3xl">
+              <div class="relative aspect-[16/9] overflow-hidden bg-ink-900">
+                <img src="/jd-img/shallop/helm.jpg" alt="" width="1600" height="900" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-950/70 to-transparent"></div>
+                <span class="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-ink-950/60 px-3 py-1 text-xs font-medium text-sea-100 backdrop-blur"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span>12 m sailing boat</span>
+              </div>
+              <div class="flex flex-1 flex-col p-6 sm:p-7">
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-sea-100">The Shallop</h2>
+                <p class="mt-2 text-sea-300">A 12 m armed sailing boat with four cannons, a cabin and a hold.</p>
+                <span class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">12 pictures <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="/jd/arsenal" class="person-card group flex h-full flex-col overflow-hidden rounded-3xl">
+              <div class="relative aspect-[16/9] overflow-hidden bg-ink-900">
+                <img src="/jd-img/arsenal/rex-buckler.jpg" alt="" width="1600" height="1067" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-950/70 to-transparent"></div>
+                <span class="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-ink-950/60 px-3 py-1 text-xs font-medium text-sea-100 backdrop-blur"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span>Weapons, shields, cannons</span>
+              </div>
+              <div class="flex flex-1 flex-col p-6 sm:p-7">
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-sea-100">The Arsenal</h2>
+                <p class="mt-2 text-sea-300">Thirteen pieces: legendary weapons and shields, sidearms and ship&#x27;s cannons.</p>
+                <span class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">39 pictures <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
+              </div>
+            </a>
+          </li>
+        </ul>
       </main>
       <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>
     </div>
   </template>
+
+  <template id="view-jd-clan-house" data-title="Clan House - JD's Work">
+    <header class="relative isolate overflow-hidden">
+      <img src="/jd-img/clan-house/harbour-gate.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-40">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-b from-ink-950/50 via-ink-950/70 to-ink-950"></div>
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 pt-6 pb-10 sm:pt-10 sm:pb-14">
+        <a href="/jd" class="pill-link">&larr; JD's work</a>
+        <h1 class="mt-6 font-display text-5xl font-extrabold tracking-tight text-white sm:text-7xl">Clan House</h1>
+        <p class="mt-3 max-w-2xl text-base text-sea-200 sm:text-lg">A palisaded pirate fort round its own harbour, with the clan hall, stone gun towers and a limestone peak behind it.</p>
+        <p class="mt-3 text-sm text-sea-300">In-engine. Tap a picture to open it full size.</p>
+      </div>
+    </header>
+    <main class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-14">
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">The fort</h2>
+        
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/jd-img/clan-house/harbour-gate.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/clan-house/harbour-gate.jpg" alt="Clan House: The harbour and its sea gate" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The harbour and its sea gate</span></a>
+<a href="/jd-img/clan-house/gate-from-boat.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/clan-house/gate-from-boat.jpg" alt="Clan House: Sailing up to the gate" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Sailing up to the gate</span></a>
+<a href="/jd-img/clan-house/shore-above.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/clan-house/shore-above.jpg" alt="Clan House: Rocky shore and reef from above" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Rocky shore and reef from above</span></a>
+<a href="/jd-img/clan-house/yard-above.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/clan-house/yard-above.jpg" alt="Clan House: Harbour, hall and yard" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Harbour, hall and yard</span></a>
+<a href="/jd-img/clan-house/hall-yard.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/clan-house/hall-yard.jpg" alt="Clan House: The clan hall and its yard" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The clan hall and its yard</span></a>
+<a href="/jd-img/clan-house/sea-bastion.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/clan-house/sea-bastion.jpg" alt="Clan House: Stone gun bastion on the rocks" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Stone gun bastion on the rocks</span></a>
+<a href="/jd-img/clan-house/gate-tower.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/clan-house/gate-tower.jpg" alt="Clan House: Gate tower and palisade" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Gate tower and palisade</span></a>
+<a href="/jd-img/clan-house/watchtower-view.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/clan-house/watchtower-view.jpg" alt="Clan House: View from a watchtower" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">View from a watchtower</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">The mountain</h2>
+        
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/jd-img/clan-house/mountain.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/clan-house/mountain.jpg" alt="Clan House: The peak, from the sea" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The peak, from the sea</span></a>
+<a href="/jd-img/clan-house/mountain-beach.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/clan-house/mountain-beach.jpg" alt="Clan House: Palms under the peak" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Palms under the peak</span></a>
+<a href="/jd-img/clan-house/ruin.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/clan-house/ruin.jpg" alt="Clan House: The old ruin at its foot" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The old ruin at its foot</span></a>
+<a href="/jd-img/clan-house/mountain-foot.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/clan-house/mountain-foot.jpg" alt="Clan House: Cliff and jungle up close" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Cliff and jungle up close</span></a></div>
+      </section>
+    </main>
+    <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>
+  </template>
+
+  <template id="view-jd-saint-seller" data-title="Saint Seller - JD's Work">
+    <header class="relative isolate overflow-hidden">
+      <img src="/jd-img/saint-seller/quay.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-40">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-b from-ink-950/50 via-ink-950/70 to-ink-950"></div>
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 pt-6 pb-10 sm:pt-10 sm:pb-14">
+        <a href="/jd" class="pill-link">&larr; JD's work</a>
+        <h1 class="mt-6 font-display text-5xl font-extrabold tracking-tight text-white sm:text-7xl">Saint Seller</h1>
+        <p class="mt-3 max-w-2xl text-base text-sea-200 sm:text-lg">The loot-trading island: a stone hall with two lookout towers, a long timber pier and a treasure hall.</p>
+        <p class="mt-3 text-sm text-sea-300">In-engine and Blender renders. Tap a picture to open it full size.</p>
+      </div>
+    </header>
+    <main class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-14">
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">The island</h2>
+        <p class="mt-1 text-sm text-sea-400">In-engine</p>
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/jd-img/saint-seller/quay.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/quay.jpg" alt="Saint Seller: The quay and the hall" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The quay and the hall</span></a>
+<a href="/jd-img/saint-seller/hall-steps.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/hall-steps.jpg" alt="Saint Seller: Hall arches and ramp" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Hall arches and ramp</span></a>
+<a href="/jd-img/saint-seller/pier.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/pier.jpg" alt="Saint Seller: The long pier" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The long pier</span></a>
+<a href="/jd-img/saint-seller/pier-under.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/pier-under.jpg" alt="Saint Seller: Under the pier" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Under the pier</span></a>
+<a href="/jd-img/saint-seller/lantern.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/lantern.jpg" alt="Saint Seller: Lantern by the beach" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Lantern by the beach</span></a>
+<a href="/jd-img/saint-seller/rowboat.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/rowboat.jpg" alt="Saint Seller: Rowboat on the sand" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Rowboat on the sand</span></a>
+<a href="/jd-img/saint-seller/cargo.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/cargo.jpg" alt="Saint Seller: Cargo on the beach" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Cargo on the beach</span></a>
+<a href="/jd-img/saint-seller/sign.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/sign.jpg" alt="Saint Seller: The pier-head sign" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The pier-head sign</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">The treasure hall</h2>
+        <p class="mt-1 text-sm text-sea-400">Blender renders</p>
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/jd-img/saint-seller/sell-pile.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/sell-pile.jpg" alt="Saint Seller: The selling table" loading="lazy" width="1600" height="1000" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The selling table</span></a>
+<a href="/jd-img/saint-seller/gems.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/gems.jpg" alt="Saint Seller: Gems, pearls and a compass" loading="lazy" width="1600" height="1000" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Gems, pearls and a compass</span></a>
+<a href="/jd-img/saint-seller/gold-silver.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/gold-silver.jpg" alt="Saint Seller: Gold and silver sacks" loading="lazy" width="1600" height="1000" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Gold and silver sacks</span></a>
+<a href="/jd-img/saint-seller/banners.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/banners.jpg" alt="Saint Seller: Saint Seller banners" loading="lazy" width="1600" height="1000" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Saint Seller banners</span></a></div>
+      </section>
+    </main>
+    <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>
+  </template>
+
+  <template id="view-jd-shallop" data-title="The Shallop - JD's Work">
+    <header class="relative isolate overflow-hidden">
+      <img src="/jd-img/shallop/helm.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-40">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-b from-ink-950/50 via-ink-950/70 to-ink-950"></div>
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 pt-6 pb-10 sm:pt-10 sm:pb-14">
+        <a href="/jd" class="pill-link">&larr; JD's work</a>
+        <h1 class="mt-6 font-display text-5xl font-extrabold tracking-tight text-white sm:text-7xl">The Shallop</h1>
+        <p class="mt-3 max-w-2xl text-base text-sea-200 sm:text-lg">A 12 m armed sloop of about 1700: gaff mainsail and jib, four 4-pounders, a cabin under the quarterdeck and a cargo hold.</p>
+        <p class="mt-3 text-sm text-sea-300">Blender renders. Tap a picture to open it full size.</p>
+      </div>
+    </header>
+    <main class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-14">
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Under sail</h2>
+        
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/jd-img/shallop/hero.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[4/3]"><img src="/jd-img/shallop/hero.jpg" alt="The Shallop: From the port bow" loading="lazy" width="1600" height="1200" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">From the port bow</span></a>
+<a href="/jd-img/shallop/quarter.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[4/3]"><img src="/jd-img/shallop/quarter.jpg" alt="The Shallop: From the starboard quarter" loading="lazy" width="1600" height="1200" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">From the starboard quarter</span></a>
+<a href="/jd-img/shallop/stern.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[4/3]"><img src="/jd-img/shallop/stern.jpg" alt="The Shallop: Stern windows and rudder" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Stern windows and rudder</span></a>
+<a href="/jd-img/shallop/waterline.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[4/3]"><img src="/jd-img/shallop/waterline.jpg" alt="The Shallop: Guns and chainplates" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Guns and chainplates</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">On deck and below</h2>
+        
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/jd-img/shallop/helm.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[4/3]"><img src="/jd-img/shallop/helm.jpg" alt="The Shallop: From the helm" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">From the helm</span></a>
+<a href="/jd-img/shallop/waist.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[4/3]"><img src="/jd-img/shallop/waist.jpg" alt="The Shallop: The gun deck" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The gun deck</span></a>
+<a href="/jd-img/shallop/mastfoot.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[4/3]"><img src="/jd-img/shallop/mastfoot.jpg" alt="The Shallop: Mast foot and windlass" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Mast foot and windlass</span></a>
+<a href="/jd-img/shallop/deck-plan.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[4/3]"><img src="/jd-img/shallop/deck-plan.jpg" alt="The Shallop: From straight above" loading="lazy" width="1600" height="573" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">From straight above</span></a>
+<a href="/jd-img/shallop/cabin.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[4/3]"><img src="/jd-img/shallop/cabin.jpg" alt="The Shallop: The cabin by lantern light" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The cabin by lantern light</span></a>
+<a href="/jd-img/shallop/bunk.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[4/3]"><img src="/jd-img/shallop/bunk.jpg" alt="The Shallop: A bunk and the ladder" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">A bunk and the ladder</span></a>
+<a href="/jd-img/shallop/hold.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[4/3]"><img src="/jd-img/shallop/hold.jpg" alt="The Shallop: The cargo hold" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The cargo hold</span></a>
+<a href="/jd-img/shallop/hatch.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[4/3]"><img src="/jd-img/shallop/hatch.jpg" alt="The Shallop: Down the open hatch" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Down the open hatch</span></a></div>
+      </section>
+    </main>
+    <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>
+  </template>
+
+  <template id="view-jd-arsenal" data-title="The Arsenal - JD's Work">
+    <header class="relative isolate overflow-hidden">
+      <img src="/jd-img/arsenal/rex-buckler.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-40">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-b from-ink-950/50 via-ink-950/70 to-ink-950"></div>
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 pt-6 pb-10 sm:pt-10 sm:pb-14">
+        <a href="/jd" class="pill-link">&larr; JD's work</a>
+        <h1 class="mt-6 font-display text-5xl font-extrabold tracking-tight text-white sm:text-7xl">The Arsenal</h1>
+        <p class="mt-3 max-w-2xl text-base text-sea-200 sm:text-lg">Thirteen pieces: five legendary weapons, the Damascus sword, three legendary shields, two sidearms and two ship&#x27;s cannons.</p>
+        <p class="mt-3 text-sm text-sea-300">Blender renders. Tap a picture to open it full size.</p>
+      </div>
+    </header>
+    <main class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-14">
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Rex great blade</h2>
+        <p class="mt-1 text-sm text-sea-400">Legendary. Black Damascus and gold, 1.38 m.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/rex-blade.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/rex-blade.jpg" alt="Rex great blade" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Rex great blade</span></a><a href="/jd-img/arsenal/rex-blade-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/rex-blade-1.jpg" alt="Rex great blade: REX in gold" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">REX in gold</span></a><a href="/jd-img/arsenal/rex-blade-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/rex-blade-2.jpg" alt="Rex great blade: Black and gold Damascus" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Black and gold Damascus</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Anchor war hammer</h2>
+        <p class="mt-1 text-sm text-sea-400">Legendary. A bronze anchor with a kraken&#x27;s arm round it, 1.37 m.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/anchor-hammer.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/anchor-hammer.jpg" alt="Anchor war hammer" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Anchor war hammer</span></a><a href="/jd-img/arsenal/anchor-hammer-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/anchor-hammer-1.jpg" alt="Anchor war hammer: The studded face" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The studded face</span></a><a href="/jd-img/arsenal/anchor-hammer-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/anchor-hammer-2.jpg" alt="Anchor war hammer: The kraken&#x27;s arm" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The kraken&#x27;s arm</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Leviathan trident</h2>
+        <p class="mt-1 text-sm text-sea-400">Legendary. Wave Damascus, silver and deep blue, 1.97 m.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/leviathan-trident.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/leviathan-trident.jpg" alt="Leviathan trident" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Leviathan trident</span></a><a href="/jd-img/arsenal/leviathan-trident-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/leviathan-trident-1.jpg" alt="Leviathan trident: The sea serpent" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The sea serpent</span></a><a href="/jd-img/arsenal/leviathan-trident-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/leviathan-trident-2.jpg" alt="Leviathan trident: The tines" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The tines</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Dreadnought great axe</h2>
+        <p class="mt-1 text-sm text-sea-400">Legendary. Black iron, blood red and bone, 1.45 m.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/dreadnought-axe.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/dreadnought-axe.jpg" alt="Dreadnought great axe" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Dreadnought great axe</span></a><a href="/jd-img/arsenal/dreadnought-axe-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/dreadnought-axe-1.jpg" alt="Dreadnought great axe: The skull emblem" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The skull emblem</span></a><a href="/jd-img/arsenal/dreadnought-axe-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/dreadnought-axe-2.jpg" alt="Dreadnought great axe: The edge" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The edge</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Reaper war scythe</h2>
+        <p class="mt-1 text-sm text-sea-400">Legendary. Bone, ghost-dark steel and silver, 2.03 m.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/reaper-scythe.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/reaper-scythe.jpg" alt="Reaper war scythe" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Reaper war scythe</span></a><a href="/jd-img/arsenal/reaper-scythe-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/reaper-scythe-1.jpg" alt="Reaper war scythe: The skull" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The skull</span></a><a href="/jd-img/arsenal/reaper-scythe-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/reaper-scythe-2.jpg" alt="Reaper war scythe: The blade" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The blade</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Damascus sword</h2>
+        <p class="mt-1 text-sm text-sea-400">Legendary. Black, dark grey and blue Damascus, 97 cm.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/damascus-sword.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/damascus-sword.jpg" alt="Damascus sword" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Damascus sword</span></a><a href="/jd-img/arsenal/damascus-sword-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/damascus-sword-1.jpg" alt="Damascus sword: The hilt" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The hilt</span></a><a href="/jd-img/arsenal/damascus-sword-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/damascus-sword-2.jpg" alt="Damascus sword: Guard and sapphire" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Guard and sapphire</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Rex buckler</h2>
+        <p class="mt-1 text-sm text-sea-400">Legendary. Black Damascus and gold fist shield, 38 cm.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/rex-buckler.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/rex-buckler.jpg" alt="Rex buckler" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Rex buckler</span></a><a href="/jd-img/arsenal/rex-buckler-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/rex-buckler-1.jpg" alt="Rex buckler: REX under the crown" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">REX under the crown</span></a><a href="/jd-img/arsenal/rex-buckler-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/rex-buckler-2.jpg" alt="Rex buckler: The boss" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The boss</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Kraken targe</h2>
+        <p class="mt-1 text-sm text-sea-400">Legendary. Tooled leather, oak and sea bronze, 52 cm.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/kraken-targe.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/kraken-targe.jpg" alt="Kraken targe" loading="lazy" width="1600" height="1200" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Kraken targe</span></a><a href="/jd-img/arsenal/kraken-targe-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/kraken-targe-1.jpg" alt="Kraken targe: The kraken boss" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The kraken boss</span></a><a href="/jd-img/arsenal/kraken-targe-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/kraken-targe-2.jpg" alt="Kraken targe: The bronze rim" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The bronze rim</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Helmsman shield</h2>
+        <p class="mt-1 text-sm text-sea-400">Legendary. A ship&#x27;s wheel turned into a shield, 78 cm.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/helmsman-shield.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/helmsman-shield.jpg" alt="Helmsman shield" loading="lazy" width="1600" height="1200" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Helmsman shield</span></a><a href="/jd-img/arsenal/helmsman-shield-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/helmsman-shield-1.jpg" alt="Helmsman shield: The brass hub" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The brass hub</span></a><a href="/jd-img/arsenal/helmsman-shield-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/helmsman-shield-2.jpg" alt="Helmsman shield: Turned spokes" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Turned spokes</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Flintlock pistol</h2>
+        <p class="mt-1 text-sm text-sea-400">Walnut, iron and brass, 38 cm.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/flintlock.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/flintlock.jpg" alt="Flintlock pistol" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Flintlock pistol</span></a><a href="/jd-img/arsenal/flintlock-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/flintlock-1.jpg" alt="Flintlock pistol: The lock" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The lock</span></a><a href="/jd-img/arsenal/flintlock-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/flintlock-2.jpg" alt="Flintlock pistol: Lock side" loading="lazy" width="1600" height="733" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Lock side</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Boarding axe</h2>
+        <p class="mt-1 text-sm text-sea-400">Forged iron on an ash haft, 62 cm.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/boarding-axe.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/boarding-axe.jpg" alt="Boarding axe" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Boarding axe</span></a><a href="/jd-img/arsenal/boarding-axe-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/boarding-axe-1.jpg" alt="Boarding axe: The head" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The head</span></a><a href="/jd-img/arsenal/boarding-axe-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/boarding-axe-2.jpg" alt="Boarding axe: The grip" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The grip</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">12-pounder cannon</h2>
+        <p class="mt-1 text-sm text-sea-400">Cast iron on a red truck carriage, 2.2 m barrel.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/cannon-12.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/cannon-12.jpg" alt="12-pounder cannon" loading="lazy" width="1600" height="1000" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">12-pounder cannon</span></a><a href="/jd-img/arsenal/cannon-12-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/cannon-12-1.jpg" alt="12-pounder cannon: The muzzle" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The muzzle</span></a><a href="/jd-img/arsenal/cannon-12-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/cannon-12-2.jpg" alt="12-pounder cannon: Truck and cheek" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Truck and cheek</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">4-pounder cannon</h2>
+        <p class="mt-1 text-sm text-sea-400">The light gun on a timber carriage, 1.68 m barrel.</p>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3"><a href="/jd-img/arsenal/cannon-4.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"><img src="/jd-img/arsenal/cannon-4.jpg" alt="4-pounder cannon" loading="lazy" width="1600" height="1120" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">4-pounder cannon</span></a><a href="/jd-img/arsenal/cannon-4-1.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/cannon-4-1.jpg" alt="4-pounder cannon: The muzzle" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The muzzle</span></a><a href="/jd-img/arsenal/cannon-4-2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/arsenal/cannon-4-2.jpg" alt="4-pounder cannon: The breech" loading="lazy" width="1600" height="1067" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The breech</span></a></div>
+      </section>
+    </main>
+    <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>
+  </template>
+  <!-- JD:END -->
 
   <!-- Not found -->
   <template id="view-notfound" data-title="Page Not Found">

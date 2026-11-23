@@ -1,0 +1,259 @@
+"""Build JD's pages and pictures.
+
+Usage: python tools/make_jd_pages.py <path to WarshipX>        (needs Pillow)
+
+Writes the pictures to jd-img/ (1600 px wide JPEGs) and the JD templates into
+index.html between the JD:START and JD:END markers. To add work, add an entry to
+PROJECTS and, for a new project, its route to assets/app.js.
+"""
+import html
+import shutil
+import sys
+from pathlib import Path
+
+from PIL import Image
+
+SITE = Path(__file__).resolve().parent.parent
+QA = "out/qa/screens/"
+TP = "docs/world/trading_post/"
+SH = "docs/ships/shallop/look/"
+WP = "art/weapons/"
+
+
+def weapon(folder, slug, name, text, *closeups):
+    src = WP + folder + "/review/"
+    pics = [(src + "hero.png", slug, name)]
+    pics += [(src + f, f"{slug}-{i}", cap) for i, (f, cap) in enumerate(closeups, 1)]
+    return {"name": name, "text": text, "pics": pics}
+
+
+PROJECTS = [
+    {
+        "slug": "clan-house", "title": "Clan House", "tag": "Pirate fort", "note": "In-engine",
+        "card": "The pirate fort for the clans: harbour, gun towers, hall and mountain.",
+        "lead": "A palisaded pirate fort round its own harbour, with the clan hall, stone gun towers and a limestone peak behind it.",
+        "cover": "harbour-gate",
+        "groups": [{"name": "The fort", "pics": [
+            (QA + "fort_towers/after_tw_yard_gate.png", "harbour-gate", "The harbour and its sea gate"),
+            (QA + "fort_towers/after_tw_A_boat_25m.png", "gate-from-boat", "Sailing up to the gate"),
+            (QA + "fort_shore/r3e_sb_above_30m.png", "shore-above", "Rocky shore and reef from above"),
+            (QA + "grass_real/final6_yard_30m.png", "yard-above", "Harbour, hall and yard"),
+            (QA + "grass_real/final6_yard_eye2.png", "hall-yard", "The clan hall and its yard"),
+            (QA + "fort_towers/after4_tw_C_eye_10m.png", "sea-bastion", "Stone gun bastion on the rocks"),
+            (QA + "fort_towers/after4_tw_A_eye_10m.png", "gate-tower", "Gate tower and palisade"),
+            (QA + "fort_kz_wt_platform_2m.png", "watchtower-view", "View from a watchtower"),
+        ]}, {"name": "The mountain", "pics": [
+            (QA + "fort_shore/r3e_mt_back_e.png", "mountain", "The peak, from the sea"),
+            (QA + "fort_shore/r3e_mt_sunlit_se.png", "mountain-beach", "Palms under the peak"),
+            (QA + "fort_shore/r3e_mt_gate_eye.png", "ruin", "The old ruin at its foot"),
+            (QA + "fort_shore/r3e_mt_foot_se.png", "mountain-foot", "Cliff and jungle up close"),
+        ]}],
+    },
+    {
+        "slug": "saint-seller", "title": "Saint Seller", "tag": "Trading island", "note": "In-engine and Blender renders",
+        "card": "The island where loot gets sold: stone hall, long pier and a heap of gold.",
+        "lead": "The loot-trading island: a stone hall with two lookout towers, a long timber pier and a treasure hall.",
+        "cover": "quay",
+        "groups": [{"name": "The island", "sub": "In-engine", "pics": [
+            (TP + "in_engine/slot_20nov/quay_fenders.png", "quay", "The quay and the hall"),
+            ("Unreal/Saved/Screenshots/WindowsEditor/HighresScreenshot04618.png", "hall-steps", "Hall arches and ramp"),
+            (TP + "in_engine/slot_20nov/pier_deck_edge_2m.png", "pier", "The long pier"),
+            (TP + "in_engine/slot_20nov/pier_under_deck.png", "pier-under", "Under the pier"),
+            ("docs/world/trading_island/v2_lantern_post_1m.jpg", "lantern", "Lantern by the beach"),
+            ("docs/world/trading_island/v2_rowboat2_3m.jpg", "rowboat", "Rowboat on the sand"),
+            ("docs/world/trading_island/v2_cargo_2m.jpg", "cargo", "Cargo on the beach"),
+            (TP + "in_engine/tradingpost_docksign_3m.png", "sign", "The pier-head sign"),
+        ]}, {"name": "The treasure hall", "sub": "Blender renders", "pics": [
+            (TP + "final_v5/tp_t_sellpile_stage4.jpg", "sell-pile", "The selling table"),
+            (TP + "final_v5/tp_t_velvet_gems_0p5m.jpg", "gems", "Gems, pearls and a compass"),
+            (TP + "final_v5/tp_t_silver_0p8m.jpg", "gold-silver", "Gold and silver sacks"),
+            (TP + "final_v5/tp_b_hall_banners.jpg", "banners", "Saint Seller banners"),
+        ]}],
+    },
+    {
+        "slug": "shallop", "title": "The Shallop", "tag": "12 m sailing boat", "note": "Blender renders",
+        "card": "A 12 m armed sailing boat with four cannons, a cabin and a hold.",
+        "lead": "A 12 m armed sloop of about 1700: gaff mainsail and jib, four 4-pounders, a cabin under the quarterdeck and a cargo hold.",
+        "cover": "helm", "aspect": "aspect-[4/3]",
+        "groups": [{"name": "Under sail", "pics": [
+            (SH + "hero.jpg", "hero", "From the port bow"),
+            (SH + "hero_quarter.jpg", "quarter", "From the starboard quarter"),
+            (SH + "stern_close.jpg", "stern", "Stern windows and rudder"),
+            (SH + "waterline.jpg", "waterline", "Guns and chainplates"),
+        ]}, {"name": "On deck and below", "pics": [
+            (SH + "helm.jpg", "helm", "From the helm"),
+            (SH + "waist.jpg", "waist", "The gun deck"),
+            (SH + "mastfoot.jpg", "mastfoot", "Mast foot and windlass"),
+            (SH + "deck_plan.jpg", "deck-plan", "From straight above"),
+            (SH + "cabin.jpg", "cabin", "The cabin by lantern light"),
+            (SH + "cabin_bunk.jpg", "bunk", "A bunk and the ladder"),
+            (SH + "hold.jpg", "hold", "The cargo hold"),
+            (SH + "hold_hatch.jpg", "hatch", "Down the open hatch"),
+        ]}],
+    },
+    {
+        "slug": "arsenal", "title": "The Arsenal", "tag": "Weapons, shields, cannons", "note": "Blender renders",
+        "card": "Thirteen pieces: legendary weapons and shields, sidearms and ship's cannons.",
+        "lead": "Thirteen pieces: five legendary weapons, the Damascus sword, three legendary shields, two sidearms and two ship's cannons.",
+        "cover": "rex-buckler",
+        "groups": [
+            weapon("greatblades/rex", "rex-blade", "Rex great blade", "Legendary. Black Damascus and gold, 1.38 m.",
+                   ("close_rex.png", "REX in gold"), ("close_damascus.png", "Black and gold Damascus")),
+            weapon("hammers/anchor", "anchor-hammer", "Anchor war hammer", "Legendary. A bronze anchor with a kraken's arm round it, 1.37 m.",
+                   ("close_hammer.png", "The studded face"), ("close_tentacle.png", "The kraken's arm")),
+            weapon("polearms/trident_leviathan", "leviathan-trident", "Leviathan trident", "Legendary. Wave Damascus, silver and deep blue, 1.97 m.",
+                   ("close_serpent.png", "The sea serpent"), ("close_tines.png", "The tines")),
+            weapon("axes/dreadnought", "dreadnought-axe", "Dreadnought great axe", "Legendary. Black iron, blood red and bone, 1.45 m.",
+                   ("close_emblem.png", "The skull emblem"), ("close_edge.png", "The edge")),
+            weapon("polearms/scythe_reaper", "reaper-scythe", "Reaper war scythe", "Legendary. Bone, ghost-dark steel and silver, 2.03 m.",
+                   ("close_skull.png", "The skull"), ("close_blade.png", "The blade")),
+            weapon("swords/damascus", "damascus-sword", "Damascus sword", "Legendary. Black, dark grey and blue Damascus, 97 cm.",
+                   ("close_hilt_a.png", "The hilt"), ("macro_guard.png", "Guard and sapphire")),
+            weapon("shields/rex_buckler", "rex-buckler", "Rex buckler", "Legendary. Black Damascus and gold fist shield, 38 cm.",
+                   ("close_rex.png", "REX under the crown"), ("close_boss.png", "The boss")),
+            weapon("shields/kraken_targe", "kraken-targe", "Kraken targe", "Legendary. Tooled leather, oak and sea bronze, 52 cm.",
+                   ("close_boss.png", "The kraken boss"), ("close_rim.png", "The bronze rim")),
+            weapon("shields/helmsman", "helmsman-shield", "Helmsman shield", "Legendary. A ship's wheel turned into a shield, 78 cm.",
+                   ("close_hub.png", "The brass hub"), ("close_spoke.png", "Turned spokes")),
+            weapon("firearms/flintlock_pistol", "flintlock", "Flintlock pistol", "Walnut, iron and brass, 38 cm.",
+                   ("close_lock.png", "The lock"), ("wide_lock.png", "Lock side")),
+            weapon("axes/boarding", "boarding-axe", "Boarding axe", "Forged iron on an ash haft, 62 cm.",
+                   ("close_head_a.png", "The head"), ("close_grip.png", "The grip")),
+            weapon("cannons/great_12pdr", "cannon-12", "12-pounder cannon", "Cast iron on a red truck carriage, 2.2 m barrel.",
+                   ("close_muzzle.png", "The muzzle"), ("close_truck.png", "Truck and cheek")),
+            weapon("cannons/light_4pdr", "cannon-4", "4-pounder cannon", "The light gun on a timber carriage, 1.68 m barrel.",
+                   ("close_muzzle.png", "The muzzle"), ("close_breech.png", "The breech")),
+        ],
+    },
+]
+
+e = html.escape
+FOOTER = '<footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>'
+sizes = {}
+
+
+def url(p, pic):
+    return f"/jd-img/{p['slug']}/{pic}.jpg"
+
+
+def shot(p, pic, cap, cls=None, alt=None):
+    cls = cls or p.get("aspect", "aspect-[16/10]")
+    w, h = sizes[(p["slug"], pic)]
+    u = url(p, pic)
+    return (
+        f'<a href="{u}" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 {cls}">'
+        f'<img src="{u}" alt="{e(alt or p["title"] + ": " + cap)}" loading="lazy" width="{w}" height="{h}" class="absolute inset-0 h-full w-full object-cover">'
+        '<span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">'
+        f"{e(cap)}</span></a>"
+    )
+
+
+def index_page():
+    cards = []
+    for p in PROJECTS:
+        w, h = sizes[(p["slug"], p["cover"])]
+        n = sum(len(g["pics"]) for g in p["groups"])
+        cards.append(f'''          <li>
+            <a href="/jd/{p["slug"]}" class="person-card group flex h-full flex-col overflow-hidden rounded-3xl">
+              <div class="relative aspect-[16/9] overflow-hidden bg-ink-900">
+                <img src="{url(p, p["cover"])}" alt="" width="{w}" height="{h}" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-950/70 to-transparent"></div>
+                <span class="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-ink-950/60 px-3 py-1 text-xs font-medium text-sea-100 backdrop-blur"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span>{e(p["tag"])}</span>
+              </div>
+              <div class="flex flex-1 flex-col p-6 sm:p-7">
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-sea-100">{e(p["title"])}</h2>
+                <p class="mt-2 text-sea-300">{e(p["card"])}</p>
+                <span class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">{n} pictures <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
+              </div>
+            </a>
+          </li>''')
+    return f'''  <template id="view-jd" data-title="JD's Work">
+    <div class="glow pointer-events-none fixed inset-0 -z-10"></div>
+    <div class="flex min-h-screen flex-col">
+      <header class="mx-auto w-full max-w-5xl px-4 sm:px-6 pt-6 sm:pt-10">
+        <a href="/" class="pill-link">&larr; All work</a>
+        <h1 class="mt-6 font-display text-4xl sm:text-6xl font-extrabold tracking-tight text-sea-100">JD's work</h1>
+        <p class="mt-3 max-w-xl text-base sm:text-lg text-sea-300">Projects JD is building for WarshipX.</p>
+      </header>
+      <main class="mx-auto w-full max-w-5xl flex-1 px-4 sm:px-6 py-10 sm:py-14">
+        <ul class="grid gap-5 sm:gap-6 md:grid-cols-2" role="list">
+{chr(10).join(cards)}
+        </ul>
+      </main>
+      {FOOTER}
+    </div>
+  </template>'''
+
+
+def project_page(p):
+    sections = []
+    for g in p["groups"]:
+        sub = g.get("text") or g.get("sub")
+        sub = f'<p class="mt-1 text-sm text-sea-400">{e(sub)}</p>' if sub else ""
+        if "text" in g:  # one piece: the main picture and its close-ups beside it
+            first, *rest = g["pics"]
+            grid = (
+                '<div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">'
+                + shot(p, first[1], first[2], "col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto", first[2])
+                + "".join(shot(p, s, c, alt=g["name"] + ": " + c) for _, s, c in rest)
+                + "</div>"
+            )
+        else:
+            grid = (
+                '<div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">'
+                + "\n".join(shot(p, s, c) for _, s, c in g["pics"])
+                + "</div>"
+            )
+        sections.append(f'''      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">{e(g["name"])}</h2>
+        {sub}
+        {grid}
+      </section>''')
+    return f'''  <template id="view-jd-{p["slug"]}" data-title="{e(p["title"])} - JD's Work">
+    <header class="relative isolate overflow-hidden">
+      <img src="{url(p, p["cover"])}" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-40">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-b from-ink-950/50 via-ink-950/70 to-ink-950"></div>
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 pt-6 pb-10 sm:pt-10 sm:pb-14">
+        <a href="/jd" class="pill-link">&larr; JD's work</a>
+        <h1 class="mt-6 font-display text-5xl font-extrabold tracking-tight text-white sm:text-7xl">{e(p["title"])}</h1>
+        <p class="mt-3 max-w-2xl text-base text-sea-200 sm:text-lg">{e(p["lead"])}</p>
+        <p class="mt-3 text-sm text-sea-300">{e(p["note"])}. Tap a picture to open it full size.</p>
+      </div>
+    </header>
+    <main class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-14">
+{chr(10).join(sections)}
+    </main>
+    {FOOTER}
+  </template>'''
+
+
+def main():
+    game = Path(sys.argv[1])
+    out = SITE / "jd-img"
+    if out.exists():
+        shutil.rmtree(out)
+    n = 0
+    for p in PROJECTS:
+        (out / p["slug"]).mkdir(parents=True)
+        for g in p["groups"]:
+            for src, name, _ in g["pics"]:
+                im = Image.open(game / src).convert("RGB")
+                if im.width > 1600:
+                    im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
+                im.save(out / p["slug"] / f"{name}.jpg", quality=84, optimize=True, progressive=True)
+                sizes[(p["slug"], name)] = im.size
+                n += 1
+    f = SITE / "index.html"
+    shell = f.read_text(encoding="utf-8")
+    start, end = "<!-- JD:START -->", "<!-- JD:END -->"
+    if shell.count(start) != 1 or shell.count(end) != 1:
+        sys.exit("index.html needs exactly one JD:START and one JD:END marker")
+    head, rest = shell.split(start)
+    tail = rest.split(end)[1]
+    body = "\n\n".join([index_page()] + [project_page(p) for p in PROJECTS])
+    f.write_text(head + start + "\n" + body + "\n  " + end + tail, encoding="utf-8", newline="\n")
+    print(f"{n} pictures, {len(PROJECTS)} projects")
+
+
+if __name__ == "__main__":
+    main()

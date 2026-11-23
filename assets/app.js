@@ -6,6 +6,10 @@
     '/': 'view-home',
     '/adi': 'view-adi',
     '/jd': 'view-jd',
+    '/jd/clan-house': 'view-jd-clan-house',
+    '/jd/saint-seller': 'view-jd-saint-seller',
+    '/jd/shallop': 'view-jd-shallop',
+    '/jd/arsenal': 'view-jd-arsenal',
     '/adi/looty-island': 'view-looty'
   };
 
