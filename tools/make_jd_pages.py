@@ -33,7 +33,16 @@ PROJECTS = [
         "card": "The pirate fort for the clans: harbour, gun towers, hall and mountain.",
         "lead": "A palisaded pirate fort round its own harbour, with the clan hall, stone gun towers and a limestone peak behind it.",
         "cover": "harbour-gate",
-        "groups": [{"name": "The fort", "pics": [
+        "groups": [{"name": "Newest", "sub": "23 November: the new mountain rock, the towers and the yard", "pics": [
+            (QA + "fort_mountain/pairm_yard_eye_after.jpg", "new-yard", "The yard and the new mountain rock"),
+            (QA + "fort_mountain/pairm_boat_150m_gate_after.jpg", "new-from-sea", "The island from the sea"),
+            (QA + "fort_contact/c2_bastionC_steps_foot.png", "new-bastion", "The gun bastion and its steps"),
+            (QA + "fort_contact/c1_quay_land_edge_east.png", "new-gate-tower", "Gate tower by the quay"),
+            (QA + "fort_contact/c1_hall_corner_back_s.png", "new-hall-back", "The back of the hall"),
+            (QA + "fort_contact/c1_hall_corner_front_s.png", "new-hall-porch", "The hall's porch"),
+            (QA + "fort_contact/c2_beach_path_landing.png", "new-beach", "The beach under the palisade"),
+            (QA + "fort_contact/c1_mountain_foot_s.png", "new-jungle", "Jungle at the mountain's foot"),
+        ]}, {"name": "The fort", "pics": [
             (QA + "fort_towers/after_tw_yard_gate.png", "harbour-gate", "The harbour and its sea gate"),
             (QA + "fort_towers/after_tw_A_boat_25m.png", "gate-from-boat", "Sailing up to the gate"),
             (QA + "fort_shore/r3e_sb_above_30m.png", "shore-above", "Rocky shore and reef from above"),
@@ -44,7 +53,7 @@ PROJECTS = [
             (QA + "fort_kz_wt_platform_2m.png", "watchtower-view", "View from a watchtower"),
         ]}, {"name": "The mountain", "pics": [
             (QA + "fort_shore/r3e_mt_back_e.png", "mountain", "The peak, from the sea"),
-            (QA + "fort_shore/r3e_mt_sunlit_se.png", "mountain-beach", "Palms under the peak"),
+            (QA + "fort_mountain/pairm_sunlit_se_after.jpg", "mountain-beach-v2", "Palms under the peak, new rock"),
             (QA + "fort_shore/r3e_mt_gate_eye.png", "ruin", "The old ruin at its foot"),
             (QA + "fort_shore/r3e_mt_foot_se.png", "mountain-foot", "Cliff and jungle up close"),
         ]}],
@@ -107,10 +116,16 @@ PROJECTS = [
     },
     {
         "slug": "arsenal", "title": "The Arsenal", "tag": "Weapons, shields, cannons", "note": "Blender renders",
-        "card": "Thirteen pieces: legendary weapons and shields, sidearms and ship's cannons.",
-        "lead": "Thirteen pieces: five legendary weapons, the Damascus sword, three legendary shields, two sidearms and two ship's cannons.",
+        "card": "Sixteen pieces: legendary weapons and shields, sidearms and ship's cannons.",
+        "lead": "Sixteen pieces: eight legendary weapons, the Damascus sword, three legendary shields, two sidearms and two ship's cannons.",
         "cover": "rex-buckler",
         "groups": [
+            weapon("daggers/kris_naga", "kris-naga", "Naga's Flame kris", "New. Legendary. A flame-bladed kris in heat-coloured steel with a gold serpent, 63 cm.",
+                   ("close_naga_head.png", "The gold naga"), ("close_blade.png", "The waved blade")),
+            weapon("clubs/macuahuitl_jaguar", "macuahuitl", "Jaguar's Tooth macuahuitl", "New. Legendary. Rainbow obsidian, turquoise mosaic and a gold jaguar, 1.05 m.",
+                   ("close_pommel.png", "The jaguar pommel"), ("close_mosaic.png", "Mosaic and obsidian")),
+            weapon("maces/peacock", "peacock-mace", "Peacock mace", "New. Legendary. Eight gilt and enamel peacock feathers, 78 cm.",
+                   ("close_head.png", "The peacock head"), ("close_grip.png", "Emerald ray-skin grip")),
             weapon("greatblades/rex", "rex-blade", "Rex great blade", "Legendary. Black Damascus and gold, 1.38 m.",
                    ("close_rex.png", "REX in gold"), ("close_damascus.png", "Black and gold Damascus")),
             weapon("hammers/anchor", "anchor-hammer", "Anchor war hammer", "Legendary. A bronze anchor with a kraken's arm round it, 1.37 m.",
