@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#070d15">
+  <meta name="robots" content="noindex, nofollow">
+  <title>WarshipX Work</title>
+  <base href="/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/assets/theme.js"></script>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body class="font-sans antialiased bg-ink-950 text-sea-200 selection:bg-gold-400/30">
+  <a href="#app" class="skip-link">Skip to content</a>
+  <div id="app" tabindex="-1" class="min-h-screen outline-none">
+    <noscript><p class="p-6 text-sea-200">This site needs JavaScript.</p></noscript>
+  </div>
+
+  <!-- Home -->
+  <template id="view-home" data-title="WarshipX Work">
+    <div class="glow pointer-events-none fixed inset-0 -z-10"></div>
+    <div class="flex min-h-screen flex-col">
+      <header class="mx-auto w-full max-w-5xl px-4 sm:px-6 pt-8 sm:pt-14">
+        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-ink-950/50 px-3 py-1 text-xs font-medium tracking-wide text-sea-200">
+          <span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span>
+          WarshipX &middot; Team work
+        </span>
+        <h1 class="mt-5 font-display text-4xl sm:text-6xl font-extrabold tracking-tight text-sea-100">Who's building what</h1>
+        <p class="mt-3 max-w-xl text-base sm:text-lg text-sea-300">Pick a person to see the work they've shared.</p>
+      </header>
+
+      <main class="mx-auto w-full max-w-5xl flex-1 px-4 sm:px-6 py-10 sm:py-14">
+        <div class="grid gap-5 sm:gap-6 md:grid-cols-2">
+          <a href="/adi" class="person-card group relative isolate flex min-h-[18rem] sm:min-h-[22rem] flex-col justify-end overflow-hidden rounded-3xl p-6 sm:p-8">
+            <img src="/looty-island/img/fort-from-sea.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-60 transition duration-500 group-hover:scale-105 group-hover:opacity-75">
+            <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink-950 via-ink-950/70 to-ink-950/10"></div>
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">1 project</span>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-sea-100">Adi's work</h2>
+            <p class="mt-2 text-sea-300">Looty Island, the WarshipX raid map.</p>
+            <span class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">Open <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
+          </a>
+          <a href="/jd" class="person-card group relative isolate flex min-h-[18rem] sm:min-h-[22rem] flex-col justify-end overflow-hidden rounded-3xl p-6 sm:p-8">
+            <div class="absolute inset-0 -z-20 bg-[radial-gradient(40rem_24rem_at_80%_0%,rgba(80,130,170,0.35),transparent_65%),radial-gradient(30rem_20rem_at_0%_100%,rgba(217,164,65,0.18),transparent_60%)]"></div>
+            <svg class="absolute right-6 top-6 -z-10 h-24 w-24 text-sea-400/20 transition duration-500 group-hover:text-gold-400/30" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 44h48l-6 10H14z"/><path d="M32 8v36M32 10l14 22H32"/></svg>
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">0 projects</span>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-sea-100">JD's work</h2>
+            <p class="mt-2 text-sea-300">Nothing listed yet.</p>
+            <span class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">Open <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
+          </a>
+        </div>
+      </main>
+      <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>
+    </div>
+  </template>
+
+  <!-- Adi -->
+  <template id="view-adi" data-title="Adi's Work">
+    <div class="glow pointer-events-none fixed inset-0 -z-10"></div>
+    <div class="flex min-h-screen flex-col">
+      <header class="mx-auto w-full max-w-5xl px-4 sm:px-6 pt-6 sm:pt-10">
+        <a href="/" class="pill-link">&larr; All work</a>
+        <h1 class="mt-6 font-display text-4xl sm:text-6xl font-extrabold tracking-tight text-sea-100">Adi's work</h1>
+        <p class="mt-3 max-w-xl text-base sm:text-lg text-sea-300">Projects Adi is building for WarshipX.</p>
+      </header>
+      <main class="mx-auto w-full max-w-5xl flex-1 px-4 sm:px-6 py-10 sm:py-14">
+        <ul class="grid gap-5 sm:gap-6 md:grid-cols-2" role="list">
+          <li>
+            <a href="/adi/looty-island" class="person-card group flex h-full flex-col overflow-hidden rounded-3xl">
+              <div class="relative aspect-[16/9] overflow-hidden bg-ink-900">
+                <img src="/looty-island/img/fort-from-sea.jpg" alt="Looty Island's navy fort seen from the sea" width="1600" height="900" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-950/70 to-transparent"></div>
+                <span class="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-ink-950/60 px-3 py-1 text-xs font-medium text-sea-100 backdrop-blur">
+                  <span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span>Raid map
+                </span>
+              </div>
+              <div class="flex flex-1 flex-col p-6 sm:p-7">
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-sea-100">Looty Island</h2>
+                <p class="mt-2 text-sea-300">The WarshipX raid map: build status and pictures.</p>
+                <span class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">See status <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </main>
+      <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>
+    </div>
+  </template>
+
+  <!-- JD -->
+  <template id="view-jd" data-title="JD's Work">
+    <div class="glow pointer-events-none fixed inset-0 -z-10"></div>
+    <div class="flex min-h-screen flex-col">
+      <header class="mx-auto w-full max-w-5xl px-4 sm:px-6 pt-6 sm:pt-10">
+        <a href="/" class="pill-link">&larr; All work</a>
+        <h1 class="mt-6 font-display text-4xl sm:text-6xl font-extrabold tracking-tight text-sea-100">JD's work</h1>
+      </header>
+      <main class="mx-auto w-full max-w-5xl flex-1 px-4 sm:px-6 py-10 sm:py-14">
+        <div class="rounded-3xl border border-dashed border-white/15 bg-white/[0.02] px-6 py-16 sm:py-20 text-center">
+          <svg class="mx-auto h-14 w-14 text-gold-400/70" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M10 40h44l-6 10H16z"/><path d="M32 10v30M32 12l12 20H32"/></svg>
+          <h2 class="mt-5 font-display text-2xl sm:text-3xl font-bold text-sea-100">No work listed yet</h2>
+          <p class="mt-2 text-sea-300">Nothing has been shared here so far.</p>
+        </div>
+      </main>
+      <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>
+    </div>
+  </template>
+
+  <!-- Not found -->
+  <template id="view-notfound" data-title="Page Not Found">
+    <div class="glow pointer-events-none fixed inset-0 -z-10"></div>
+    <main class="mx-auto flex min-h-screen w-full max-w-5xl flex-col items-center justify-center px-4 sm:px-6 text-center">
+      <p class="font-display text-7xl sm:text-8xl font-extrabold text-gold-400/80">404</p>
+      <h1 class="mt-4 font-display text-3xl sm:text-4xl font-bold text-sea-100">Lost at sea</h1>
+      <p class="mt-3 max-w-md text-sea-300">There's no page at <code class="rounded bg-white/5 px-1.5 py-0.5 text-sea-100" data-path></code>.</p>
+      <a href="/" class="mt-8 inline-flex items-center gap-2 rounded-full bg-gold-400 px-5 py-2.5 text-sm font-semibold text-ink-950 hover:bg-gold-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-300 focus-visible:ring-offset-2 focus-visible:ring-offset-ink-950">&larr; Back home</a>
+    </main>
+  </template>
+
+  <!-- Looty Island status page: filled by tools/make_looty_fragment.py; edit the source page, not this block -->
+  <template id="view-looty" data-title="Looty Island Status">
+<!-- LOOTY:START -->
+<div class="relative z-10 mx-auto max-w-5xl px-4 sm:px-6 pt-4"><a href="/adi" class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-ink-900/70 px-3 py-1 text-xs font-medium text-sea-200 hover:text-gold-300 hover:border-gold-400/40 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-400">&larr; Adi's work</a></div>
+<!-- Header -->
+  <header class="relative isolate overflow-hidden">
+    <img src="/looty-island/img/fort-from-sea.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-35">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-ink-950/50 via-ink-950/80 to-ink-950"></div>
+
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 pt-8 pb-10 sm:pt-14 sm:pb-14">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-ink-950/50 px-3 py-1 text-xs font-medium tracking-wide text-sea-200 backdrop-blur">
+          <span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span>
+          WarshipX &middot; Raid map
+        </span>
+        <span class="text-xs text-sea-300">Last updated <time datetime="2026-11-23T22:20">23 Nov 2026 &middot; 22:20</time></span>
+      </div>
+
+      <h1 class="mt-6 font-display text-5xl font-extrabold tracking-tight text-white sm:text-7xl">Looty Island</h1>
+      <p class="mt-2 text-base text-sea-300 sm:text-lg">Where the raid map stands</p>
+
+      <!-- Progress -->
+      <div class="mt-8 rounded-2xl border border-white/10 bg-ink-900/75 p-5 shadow-2xl shadow-black/40 backdrop-blur sm:p-6">
+        <div class="flex flex-wrap items-end justify-between gap-x-4 gap-y-1">
+          <p class="font-display text-lg font-semibold text-white sm:text-2xl">
+            Looty Island built
+          </p>
+          <p class="font-display text-2xl font-bold text-gold-400 sm:text-3xl">~80%</p>
+        </div>
+        <div class="mt-4 h-3 w-full overflow-hidden rounded-full bg-white/10" role="progressbar" aria-label="Looty Island built, all work since the start" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">
+          <div class="h-full rounded-full bg-gradient-to-r from-gold-600 via-gold-500 to-gold-300" style="width: 80%"></div>
+        </div>
+        <p class="mt-2 text-xs text-sea-400">429 jobs done since the start, plus the first kits and raid code &middot; about 100&ndash;150 jobs left</p>
+        <div class="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-sm">
+          <span class="text-sea-200">Last stretch to your first playtest: <span class="font-semibold text-gold-300">6 of 15</span> steps</span>
+          <span class="font-semibold text-gold-300">40%</span>
+        </div>
+        <div class="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-white/10" role="progressbar" aria-label="Steps to the first playtest" aria-valuemin="0" aria-valuemax="15" aria-valuenow="6">
+          <div class="h-full rounded-full bg-gold-500/70" style="width: 40%"></div>
+        </div>
+        <p class="mt-3 text-sm text-sea-300">
+          <span class="font-semibold text-gold-300">Now:</span> merging main, south isle grass, northwest isle
+        </p>
+      </div>
+
+      <!-- Quick nav -->
+      <nav class="mt-6 flex flex-wrap gap-2 text-sm" aria-label="Sections">
+        <a href="#done" class="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sea-100 hover:border-gold-400/50 hover:text-white">&#10003; Done</a>
+        <a href="#now" class="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sea-100 hover:border-gold-400/50 hover:text-white">In progress</a>
+        <a href="#left" class="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sea-100 hover:border-gold-400/50 hover:text-white">Left</a>
+        <a href="#after" class="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sea-100 hover:border-gold-400/50 hover:text-white">After playtest</a>
+        <a href="#jd" class="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sea-100 hover:border-gold-400/50 hover:text-white">Waiting on JD</a>
+        <a href="#pictures" class="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sea-100 hover:border-gold-400/50 hover:text-white">Pictures</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="glow">
+
+    <!-- 1. Done -->
+    <section id="done" class="mx-auto max-w-5xl scroll-mt-6 px-4 py-12 sm:px-6 sm:py-16">
+      <div class="flex flex-wrap items-center gap-3">
+        <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gold-400/15 text-gold-300 ring-1 ring-gold-400/30" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+        </span>
+        <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">Done</h2>
+        <span class="rounded-full border border-white/10 px-2.5 py-0.5 text-sm font-medium text-sea-300">16</span>
+      </div>
+      <p class="mt-2 text-sm text-sea-400">On the real map, or code built and tested</p>
+
+      <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127984;</span><span class="min-w-0 flex-1 text-sea-100">Navy fort, yard and keep</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#129521;</span><span class="min-w-0 flex-1 text-sea-100">Sea wall ring, 3 chain gates</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#129704;</span><span class="min-w-0 flex-1 text-sea-100">Rocky coasts and cliffs</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#9875;</span><span class="min-w-0 flex-1 text-sea-100">Town docks, trim finished</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#128739;&#65039;</span><span class="min-w-0 flex-1 text-sea-100">Roads and ground paint</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127960;&#65039;</span><span class="min-w-0 flex-1 text-sea-100">Places on south and northwest isles</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127795;</span><span class="min-w-0 flex-1 text-sea-100">South isle: all 7 places dressed</span><span class="shrink-0 rounded-full border border-gold-400/40 px-2 py-0.5 text-[11px] font-medium text-gold-300">Your ask</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127806;</span><span class="min-w-0 flex-1 text-sea-100">South isle: paint, bunched weeds, grass</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#9973;</span><span class="min-w-0 flex-1 text-sea-100">Smugglers' landing with 2 boats</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127796;</span><span class="min-w-0 flex-1 text-sea-100">Plants on part of south isle</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127811;</span><span class="min-w-0 flex-1 text-sea-100">No plants on the fort islet</span><span class="shrink-0 rounded-full border border-gold-400/40 px-2 py-0.5 text-[11px] font-medium text-gold-300">Your ask</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#9876;&#65039;</span><span class="min-w-0 flex-1 text-sea-100">Raid gameplay code: built, tested</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#129517;</span><span class="min-w-0 flex-1 text-sea-100">Map and recall code: 246 of 247 tests pass</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#128506;&#65039;</span><span class="min-w-0 flex-1 text-sea-100">Northwest isle: patrol routes clear</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#128248;</span><span class="min-w-0 flex-1 text-sea-100">South isle: 5 of 7 places pass before / after</span><span class="shrink-0 rounded-full border border-gold-400/40 px-2 py-0.5 text-[11px] font-medium text-gold-300">Your ask</span></li>
+        <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#128190;</span><span class="min-w-0 flex-1 text-sea-100">All work saved: Commit 05</span></li>
+      </ul>
+    </section>
+
+    <!-- 2. In progress -->
+    <section id="now" class="border-t border-white/5">
+      <div class="mx-auto max-w-5xl scroll-mt-6 px-4 py-12 sm:px-6 sm:py-16">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gold-400/15 text-gold-300 ring-1 ring-gold-400/30" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+          </span>
+          <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">In progress now</h2>
+          <span class="rounded-full border border-white/10 px-2.5 py-0.5 text-sm font-medium text-sea-300">8</span>
+        </div>
+
+        <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#128260;</span><span class="min-w-0 flex-1 text-sea-100">Merging main: big download, then rebuild and tests</span></li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127806;</span><span class="min-w-0 flex-1 text-sea-100">South isle: grass fix ready for 4 places</span></li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127795;</span><span class="min-w-0 flex-1 text-sea-100">South isle: tree gap at the fence camp</span></li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#129704;</span><span class="min-w-0 flex-1 text-sea-100">Northwest isle: 15 fills pass the dry check</span><span class="shrink-0 rounded-full border border-gold-400/40 px-2 py-0.5 text-[11px] font-medium text-gold-300">Your ask</span></li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127962;&#65039;</span><span class="min-w-0 flex-1 text-sea-100">Northwest isle: west outpost re-planned</span></li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127960;&#65039;</span><span class="min-w-0 flex-1 text-sea-100">Northeast town: dressing plans, 6 editor turns or fewer</span><span class="shrink-0 rounded-full border border-gold-400/40 px-2 py-0.5 text-[11px] font-medium text-gold-300">Props and trees only</span></li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127887;</span><span class="min-w-0 flex-1 text-sea-100">Market bunting: new cloth look</span><span class="shrink-0 rounded-full border border-white/15 px-2 py-0.5 text-[11px] font-medium text-sea-300">New prop</span></li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#128506;&#65039;</span><span class="min-w-0 flex-1 text-sea-100">In-game map: planning the redraw</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Left until playable -->
+    <section id="left" class="border-t border-white/5">
+      <div class="mx-auto max-w-5xl scroll-mt-6 px-4 py-12 sm:px-6 sm:py-16">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gold-400/15 text-gold-300 ring-1 ring-gold-400/30" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M4 12h10M4 18h7"/><path d="M15.5 17.5l2 2 4-4.5"/></svg>
+          </span>
+          <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">Left until playable</h2>
+          <span class="rounded-full border border-white/10 px-2.5 py-0.5 text-sm font-medium text-sea-300">9 left</span>
+        </div>
+        <p class="mt-2 text-sm text-sea-400">In order. Ticked = done.</p>
+
+        <ol class="mt-6 max-w-3xl space-y-2">
+          <!-- done steps -->
+          <li class="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] px-4 py-2.5 text-sm text-sea-400">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-gold-500 text-ink-950" aria-label="Done"><svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <span class="min-w-0 flex-1">Fort, sea wall, 3 chain gates</span>
+          </li>
+          <li class="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] px-4 py-2.5 text-sm text-sea-400">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-gold-500 text-ink-950" aria-label="Done"><svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <span class="min-w-0 flex-1">Rocky coasts and cliffs</span>
+          </li>
+          <li class="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] px-4 py-2.5 text-sm text-sea-400">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-gold-500 text-ink-950" aria-label="Done"><svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <span class="min-w-0 flex-1">Docks, roads, ground paint</span>
+          </li>
+          <li class="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] px-4 py-2.5 text-sm text-sea-400">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-gold-500 text-ink-950" aria-label="Done"><svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <span class="min-w-0 flex-1">Places on south and northwest isles</span>
+          </li>
+          <li class="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] px-4 py-2.5 text-sm text-sea-400">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-gold-500 text-ink-950" aria-label="Done"><svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <span class="min-w-0 flex-1">Raid gameplay code built</span>
+          </li>
+          <li class="flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] px-4 py-2.5 text-sm text-sea-400">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-gold-500 text-ink-950" aria-label="Done"><svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <span class="min-w-0 flex-1">Map and recall code built</span>
+          </li>
+
+          <!-- current steps -->
+          <li class="flex items-center gap-3 rounded-xl border border-gold-400/45 bg-gold-400/[0.08] px-4 py-3.5 text-white shadow-lg shadow-gold-500/5">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-bold text-gold-300 ring-2 ring-gold-400">7</span>
+            <span class="min-w-0 flex-1 font-medium">Finish the south isle: pictures, grass fix</span>
+            <span class="shrink-0 rounded-full bg-gold-400 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-ink-950">Now</span>
+          </li>
+          <li class="flex items-center gap-3 rounded-xl border border-gold-400/45 bg-gold-400/[0.08] px-4 py-3.5 text-white shadow-lg shadow-gold-500/5">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-bold text-gold-300 ring-2 ring-gold-400">8</span>
+            <span class="min-w-0 flex-1 font-medium">Dress the northwest isle</span>
+            <span class="shrink-0 rounded-full bg-gold-400 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-ink-950">Now</span>
+          </li>
+
+          <!-- open steps -->
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-white/15 text-xs font-semibold text-sea-300">9</span>
+            <span class="min-w-0 flex-1 text-sea-100">Fill the empty spots with assets we have</span>
+            <span class="shrink-0 rounded-full border border-gold-400/40 px-2 py-0.5 text-[11px] font-medium text-gold-300">Your ask</span>
+          </li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-white/15 text-xs font-semibold text-sea-300">10</span>
+            <span class="min-w-0 flex-1 text-sea-100">Fix plants across the map</span>
+          </li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-white/15 text-xs font-semibold text-sea-300">11</span>
+            <span class="min-w-0 flex-1 text-sea-100">Dress the northeast town</span>
+            <span class="shrink-0 rounded-full border border-gold-400/40 px-2 py-0.5 text-[11px] font-medium text-gold-300">Props and trees only</span>
+          </li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-white/15 text-xs font-semibold text-sea-300">12</span>
+            <span class="min-w-0 flex-1 text-sea-100">In-game map shows the finished island</span>
+          </li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-white/15 text-xs font-semibold text-sea-300">13</span>
+            <span class="min-w-0 flex-1 text-sea-100">Place guards, loot, patrols and traders</span>
+          </li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-white/15 text-xs font-semibold text-sea-300">14</span>
+            <span class="min-w-0 flex-1 text-sea-100">Final pass: speed, loading, looks</span>
+          </li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3">
+            <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-gold-400/40 text-gold-300" aria-hidden="true">
+              <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4"/><path d="M6 4h11l-2.5 4L17 12H6"/></svg>
+            </span>
+            <span class="min-w-0 flex-1 font-medium text-white">Ready for your solo playtest</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. After the playtest -->
+    <section id="after" class="border-t border-white/5">
+      <div class="mx-auto max-w-5xl scroll-mt-6 px-4 py-12 sm:px-6 sm:py-16">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gold-400/15 text-gold-300 ring-1 ring-gold-400/30" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4h12l-2.5 4L17 12H5"/></svg>
+          </span>
+          <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">After the playtest</h2>
+        </div>
+        <p class="mt-2 text-sm text-sea-400">Not started on purpose</p>
+
+        <ul class="mt-6 flex flex-wrap gap-2.5">
+          <li class="card flex items-center gap-2 rounded-full border-gold-400/40 px-4 py-2 text-sm font-medium text-gold-200"><span aria-hidden="true">&#128477;&#65039;</span>Underground vault raid</li>
+          <li class="card flex items-center gap-2 rounded-full px-4 py-2 text-sm text-sea-100"><span aria-hidden="true">&#128176;</span>Raid pay</li>
+          <li class="card flex items-center gap-2 rounded-full px-4 py-2 text-sm text-sea-100"><span aria-hidden="true">&#128230;</span>Loot upstairs</li>
+          <li class="card flex items-center gap-2 rounded-full px-4 py-2 text-sm text-sea-100"><span aria-hidden="true">&#129692;</span>Ladders</li>
+          <li class="card flex items-center gap-2 rounded-full px-4 py-2 text-sm text-sea-100"><span aria-hidden="true">&#9201;&#65039;</span>Raid pacing</li>
+          <li class="card flex items-center gap-2 rounded-full px-4 py-2 text-sm text-sea-100"><span aria-hidden="true">&#128266;</span>Sound: sea, wind, birds, bells</li>
+          <li class="card flex items-center gap-2 rounded-full px-4 py-2 text-sm text-sea-100"><span aria-hidden="true">&#129485;</span>Real character models</li>
+          <li class="card flex items-center gap-2 rounded-full px-4 py-2 text-sm text-sea-100"><span aria-hidden="true">&#9875;</span>Navy patrol round the fort quays</li>
+          <li class="card flex items-center gap-2 rounded-full px-4 py-2 text-sm text-sea-100"><span aria-hidden="true">&#128293;</span>Charcoal kiln: one more look pass</li>
+          <li class="card flex items-center gap-2 rounded-full px-4 py-2 text-sm text-sea-100"><span aria-hidden="true">&#129704;</span>Waterline rock stacks (asks you first)</li>
+          <li class="card flex items-center gap-2 rounded-full px-4 py-2 text-sm text-sea-100"><span aria-hidden="true">&#129521;</span>Hand-cut stone faces</li>
+          <li class="card flex items-center gap-2 rounded-full border-gold-400/40 px-4 py-2 text-sm font-medium text-gold-200"><span aria-hidden="true">&#127760;</span>Multiplayer</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Waiting on JD -->
+    <section id="jd" class="border-t border-white/5">
+      <div class="mx-auto max-w-5xl scroll-mt-6 px-4 py-12 sm:px-6 sm:py-16">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gold-400/15 text-gold-300 ring-1 ring-gold-400/30" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.5 4-5 7-5s5.8 1.5 7 5"/></svg>
+          </span>
+          <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">Waiting on JD</h2>
+          <span class="rounded-full border border-white/10 px-2.5 py-0.5 text-sm font-medium text-sea-300">6</span>
+        </div>
+
+        <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127988;&#8205;&#9760;&#65039;</span><span class="min-w-0 flex-1 text-sea-100">Pirate fort stairs re-export</span></li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127978;</span><span class="min-w-0 flex-1 text-sea-100">Trading post stairs re-export</span></li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#9973;</span><span class="min-w-0 flex-1 text-sea-100">Boats for the northeast town</span></li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#129514;</span><span class="min-w-0 flex-1 text-sea-100">His one failing boat test</span></li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127754;</span><span class="min-w-0 flex-1 text-sea-100">North channel bank clearance</span></li>
+          <li class="card flex items-center gap-3 rounded-xl px-4 py-3"><span class="text-xl" aria-hidden="true">&#127911;</span><span class="min-w-0 flex-1 text-sea-100">OK for any bought sound pack</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Pictures -->
+    <section id="pictures" class="border-t border-white/5">
+      <div class="mx-auto max-w-5xl scroll-mt-6 px-4 py-12 sm:px-6 sm:py-16">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gold-400/15 text-gold-300 ring-1 ring-gold-400/30" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M3.5 15.5l4.5-4.5 4 4 3-3 5.5 5.5"/><circle cx="15.5" cy="9.5" r="1.3"/></svg>
+          </span>
+          <h2 class="font-display text-3xl font-bold text-white sm:text-4xl">Pictures</h2>
+          <span class="rounded-full border border-white/10 px-2.5 py-0.5 text-sm font-medium text-sea-300">15</span>
+        </div>
+        <p class="mt-2 text-sm text-sea-400">In-engine, on the real map. Tap to open full size.</p>
+
+        <div class="mt-6 flex flex-wrap items-center gap-2">
+          <span class="rounded-full bg-gold-400 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-ink-950">New</span>
+          <span class="text-sm text-sea-300">South isle before / after: drone, eye height, close-up</span>
+        </div>
+        <div class="mt-3 grid grid-cols-1 gap-3 lg:grid-cols-2">
+          <a href="/looty-island/img/south-smuggler-camp-v2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/south-smuggler-camp-v2.jpg" alt="South isle smuggler camp before and after: drone, eye height and close-up" loading="lazy" width="1600" height="1375" class="h-auto w-full">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Smuggler camp</span>
+          </a>
+          <a href="/looty-island/img/south-crossroads-v2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/south-crossroads-v2.jpg" alt="South isle crossroads before and after: drone, eye height and close-up" loading="lazy" width="1600" height="1375" class="h-auto w-full">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Crossroads</span>
+          </a>
+          <a href="/looty-island/img/south-treasure-beach-v2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/south-treasure-beach-v2.jpg" alt="South isle treasure beach before and after: drone, eye height and close-up" loading="lazy" width="1600" height="1375" class="h-auto w-full">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Treasure beach</span>
+          </a>
+          <a href="/looty-island/img/south-farmstead-v2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/south-farmstead-v2.jpg" alt="South isle farmstead before and after: drone, eye height and close-up" loading="lazy" width="1600" height="1375" class="h-auto w-full">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Farmstead</span>
+          </a>
+          <a href="/looty-island/img/south-fishing-shack-v2.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/south-fishing-shack-v2.jpg" alt="South isle fishing shack before and after: drone, eye height and close-up" loading="lazy" width="1600" height="1375" class="h-auto w-full">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Fishing shack</span>
+          </a>
+        </div>
+
+        <p class="mt-8 text-sm text-sea-300">Earlier</p>
+        <div class="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-4">
+          <a href="/looty-island/img/south-farmstead-before-after.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/south-farmstead-before-after.jpg" alt="South isle farmstead before and after dressing, from above and at eye height" loading="lazy" class="aspect-[16/10] w-full object-cover">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Farmstead: before / after</span>
+          </a>
+          <a href="/looty-island/img/south-fishing-shack.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/south-fishing-shack.jpg" alt="The dressed fishing shack on the south isle at eye height" loading="lazy" class="aspect-[16/10] w-full object-cover">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Fishing shack, dressed</span>
+          </a>
+          <a href="/looty-island/img/fort-from-sea.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/fort-from-sea.jpg" alt="The navy fort seen from the sea" loading="lazy" class="aspect-[16/10] w-full object-cover">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Navy fort from sea</span>
+          </a>
+          <a href="/looty-island/img/chain-gate.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/chain-gate.jpg" alt="A sea wall chain gate seen from a boat" loading="lazy" class="aspect-[16/10] w-full object-cover">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Chain gate by boat</span>
+          </a>
+          <a href="/looty-island/img/sea-wall-walk.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/sea-wall-walk.jpg" alt="The sea wall walkway and a watchtower" loading="lazy" class="aspect-[16/10] w-full object-cover">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Sea wall walkway</span>
+          </a>
+          <a href="/looty-island/img/fort-yard.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/fort-yard.jpg" alt="The fort yard with the keep and a well" loading="lazy" class="aspect-[16/10] w-full object-cover">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Fort yard and keep</span>
+          </a>
+          <a href="/looty-island/img/town-dock.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/town-dock.jpg" alt="A town dock seen from a boat" loading="lazy" class="aspect-[16/10] w-full object-cover">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Town dock from boat</span>
+          </a>
+          <a href="/looty-island/img/south-crossroads.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/south-crossroads.jpg" alt="The crossroads place on the south isle" loading="lazy" class="aspect-[16/10] w-full object-cover">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">South isle crossroads</span>
+          </a>
+          <a href="/looty-island/img/cliff-coast.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/cliff-coast.jpg" alt="Rocky cliffs along the coast" loading="lazy" class="aspect-[16/10] w-full object-cover">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Rocky cliff coast</span>
+          </a>
+          <a href="/looty-island/img/rock-closeup.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900">
+            <img src="/looty-island/img/rock-closeup.jpg" alt="Cliff rock seen up close" loading="lazy" class="aspect-[16/10] w-full object-cover">
+            <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Cliff rock up close</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/5">
+    <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-4 py-8 text-xs text-sea-400 sm:px-6">
+      <span class="font-display font-semibold tracking-wide text-sea-300">Looty Island &middot; WarshipX</span>
+      <span>Last updated 23 Nov 2026 &middot; 22:20</span>
+    </div>
+  </footer>
+<!-- LOOTY:END -->
+  </template>
+</body>
+</html>

@@ -1,0 +1,55 @@
+html { -webkit-text-size-adjust: 100%; }
+body { background-color: #070d15; color: #c9d8e6; overflow-x: hidden; }
+.person-card {
+  background-color: #0b141f;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 20px 50px -30px rgba(0,0,0,0.8);
+  transition: border-color .25s ease, transform .25s ease, box-shadow .25s ease;
+}
+.person-card:hover {
+  border-color: rgba(235,189,95,0.45);
+  transform: translateY(-3px);
+  box-shadow: 0 30px 60px -30px rgba(217,164,65,0.35);
+}
+.person-card:focus { outline: none; }
+.person-card:focus-visible {
+  border-color: #ebbd5f;
+  box-shadow: 0 0 0 3px #070d15, 0 0 0 5px #ebbd5f;
+}
+@media (prefers-reduced-motion: reduce) {
+  .person-card, .person-card * { transition: none !important; transform: none !important; }
+}
+
+/* From the Looty Island status page (kept as is) */
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.018));
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: border-color .2s ease, background-color .2s ease;
+}
+.card:hover { border-color: rgba(235,189,95,0.38); }
+.shot img { transition: filter .25s ease; }
+.shot:hover img { filter: brightness(1.1); }
+
+/* Shared bits */
+.pill-link {
+  display: inline-flex; align-items: center; gap: .375rem;
+  border-radius: 9999px; border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(11,20,31,0.7); padding: .25rem .75rem;
+  font-size: .75rem; line-height: 1rem; font-weight: 500; color: #c9d8e6;
+  transition: color .2s ease, border-color .2s ease;
+}
+.pill-link:hover { color: #f2d08a; border-color: rgba(235,189,95,0.4); }
+a:focus { outline: none; }
+a:focus-visible { outline: 2px solid #ebbd5f; outline-offset: 3px; }
+.person-card:focus-visible { outline: none; }
+.skip-link {
+  position: absolute; left: 1rem; top: -3rem; z-index: 50;
+  background: #ebbd5f; color: #070d15; font-weight: 600; font-size: .875rem;
+  padding: .5rem .875rem; border-radius: .5rem; transition: top .15s ease;
+}
+.skip-link:focus { top: 1rem; }
+.glow {
+  background:
+    radial-gradient(60rem 30rem at 15% -10%, rgba(217,164,65,0.10), transparent 60%),
+    radial-gradient(50rem 30rem at 100% 0%, rgba(80,130,170,0.10), transparent 60%);
+}
