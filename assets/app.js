@@ -8,6 +8,7 @@
     '/jd': 'view-jd',
     '/jd/clan-house': 'view-jd-clan-house',
     '/jd/saint-seller': 'view-jd-saint-seller',
+    '/jd/pirate-shack': 'view-jd-pirate-shack',
     '/jd/sloop': 'view-jd-sloop',
     '/jd/shallop': 'view-jd-shallop',
     '/jd/arsenal': 'view-jd-arsenal',

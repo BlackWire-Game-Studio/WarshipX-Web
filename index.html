@@ -15,7 +15,7 @@
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="/assets/theme.js?v=7706fc6e"></script>
   <link rel="stylesheet" href="/assets/site.css?v=4f3bf472">
-  <script src="/assets/app.js?v=46db26e4" defer></script>
+  <script src="/assets/app.js?v=f5bc4802" defer></script>
 </head>
 <body class="font-sans antialiased bg-ink-950 text-sea-200 selection:bg-gold-400/30">
   <a href="#app" class="skip-link">Skip to content</a>
@@ -49,9 +49,9 @@
           <a href="/jd" class="person-card group relative isolate flex min-h-[18rem] sm:min-h-[22rem] flex-col justify-end overflow-hidden rounded-3xl p-6 sm:p-8">
             <img src="/jd-img/clan-house/mountain.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-60 transition duration-500 group-hover:scale-105 group-hover:opacity-75">
             <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink-950 via-ink-950/70 to-ink-950/10"></div>
-            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">5 projects</span>
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">6 projects</span>
             <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-sea-100">JD's work</h2>
-            <p class="mt-2 text-sea-300">The clan house, Saint Seller, the sloop, the shallop and the arsenal.</p>
+            <p class="mt-2 text-sea-300">The clan house, Saint Seller, the pirate shack, the sloop, the shallop and the arsenal.</p>
             <span class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">Open <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
           </a>
         </div>
@@ -130,6 +130,20 @@
                 <h2 class="font-display text-2xl sm:text-3xl font-bold text-sea-100">Saint Seller</h2>
                 <p class="mt-2 text-sea-300">The island where loot gets sold: a rock spire over the jungle, a reef lagoon, a stone store full of gold and a working dock.</p>
                 <span class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">44 pictures <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="/jd/pirate-shack" class="person-card group flex h-full flex-col overflow-hidden rounded-3xl">
+              <div class="relative aspect-[16/9] overflow-hidden bg-ink-900">
+                <img src="/jd-img/pirate-shack/front.jpg" alt="" width="1600" height="900" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-950/70 to-transparent"></div>
+                <span class="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-ink-950/60 px-3 py-1 text-xs font-medium text-sea-100 backdrop-blur"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span>Pirate island</span>
+              </div>
+              <div class="flex flex-1 flex-col p-6 sm:p-7">
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-sea-100">Pirate Shack</h2>
+                <p class="mt-2 text-sea-300">A lonely pirate island: a patched-up shack and its lookout under a limestone crag, with a hidden beach.</p>
+                <span class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">18 pictures <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
               </div>
             </a>
           </li>
@@ -312,6 +326,52 @@
 <a href="/jd-img/saint-seller/sign.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/sign.jpg" alt="Saint Seller: The pier-head sign" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The pier-head sign</span></a>
 <a href="/jd-img/saint-seller/sell-pile.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/sell-pile.jpg" alt="Saint Seller: The selling table, first render" loading="lazy" width="1600" height="1000" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The selling table, first render</span></a>
 <a href="/jd-img/saint-seller/banners.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/saint-seller/banners.jpg" alt="Saint Seller: Saint Seller banners" loading="lazy" width="1600" height="1000" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Saint Seller banners</span></a></div>
+      </section>
+    </main>
+    <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>
+  </template>
+
+  <template id="view-jd-pirate-shack" data-title="Pirate Shack - JD's Work">
+    <header class="relative isolate overflow-hidden">
+      <img src="/jd-img/pirate-shack/front.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-40">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-b from-ink-950/50 via-ink-950/70 to-ink-950"></div>
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 pt-6 pb-10 sm:pt-10 sm:pb-14">
+        <a href="/jd" class="pill-link">&larr; JD's work</a>
+        <h1 class="mt-6 font-display text-5xl font-extrabold tracking-tight text-white sm:text-7xl">Pirate Shack</h1>
+        <p class="mt-3 max-w-2xl text-base text-sea-200 sm:text-lg">A small pirate island: a tilted slab of limestone with jungle and palms on its back, a crag over the yard, a sheltered beach between two rock horns, and a poor man&#x27;s shack with a lookout and a fire.</p>
+        <p class="mt-3 text-sm text-sea-300">In-engine. Tap a picture to open it full size.</p>
+      </div>
+    </header>
+    <main class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-14">
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">The house</h2>
+        <p class="mt-1 text-sm text-sea-400">The shack, its yard and its lookout</p>
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/jd-img/pirate-shack/front.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/front.jpg" alt="Pirate Shack: The shack and its fire basket" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The shack and its fire basket</span></a>
+<a href="/jd-img/pirate-shack/yard.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/yard.jpg" alt="Pirate Shack: The yard under the crag" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The yard under the crag</span></a>
+<a href="/jd-img/pirate-shack/lookout-yard.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/lookout-yard.jpg" alt="Pirate Shack: Lookout and shack" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Lookout and shack</span></a>
+<a href="/jd-img/pirate-shack/lean-to.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/lean-to.jpg" alt="Pirate Shack: The torn lean-to" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The torn lean-to</span></a>
+<a href="/jd-img/pirate-shack/roof.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/roof.jpg" alt="Pirate Shack: The patched cloth roof" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The patched cloth roof</span></a>
+<a href="/jd-img/pirate-shack/fire-basket.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/fire-basket.jpg" alt="Pirate Shack: Fire basket and barrels" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Fire basket and barrels</span></a>
+<a href="/jd-img/pirate-shack/cooking-fire.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/cooking-fire.jpg" alt="Pirate Shack: The cooking fire" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The cooking fire</span></a>
+<a href="/jd-img/pirate-shack/lookout.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/lookout.jpg" alt="Pirate Shack: The lookout tower" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The lookout tower</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Inside</h2>
+        
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/jd-img/pirate-shack/inside.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/inside.jpg" alt="Pirate Shack: Table, chart and chest by lantern light" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Table, chart and chest by lantern light</span></a>
+<a href="/jd-img/pirate-shack/cot.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/cot.jpg" alt="Pirate Shack: The cot" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The cot</span></a>
+<a href="/jd-img/pirate-shack/door-view.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/door-view.jpg" alt="Pirate Shack: The sea through the door" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The sea through the door</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">The island</h2>
+        <p class="mt-1 text-sm text-sea-400">Rock, jungle, beaches and reef</p>
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/jd-img/pirate-shack/hidden-beach.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/hidden-beach.jpg" alt="Pirate Shack: The hidden beach and the crag" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The hidden beach and the crag</span></a>
+<a href="/jd-img/pirate-shack/boat.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/boat.jpg" alt="Pirate Shack: A rowboat hauled up on the sand" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">A rowboat hauled up on the sand</span></a>
+<a href="/jd-img/pirate-shack/from-sea.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/from-sea.jpg" alt="Pirate Shack: From the sea" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">From the sea</span></a>
+<a href="/jd-img/pirate-shack/crag.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/crag.jpg" alt="Pirate Shack: The crag behind the yard" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The crag behind the yard</span></a>
+<a href="/jd-img/pirate-shack/palm-beach.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/palm-beach.jpg" alt="Pirate Shack: The palm beach on the lee side" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The palm beach on the lee side</span></a>
+<a href="/jd-img/pirate-shack/north-cove.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/north-cove.jpg" alt="Pirate Shack: The north cove" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The north cove</span></a>
+<a href="/jd-img/pirate-shack/reef.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/10]"><img src="/jd-img/pirate-shack/reef.jpg" alt="Pirate Shack: The reef flat" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The reef flat</span></a></div>
       </section>
     </main>
     <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>

@@ -7,7 +7,7 @@ Routes (client-side, History API; nginx sends every non-file path to `index.html
 - `/` home with the two cards
 - `/adi` Adi's work
 - `/jd` JD's work
-- `/jd/clan-house`, `/jd/saint-seller`, `/jd/sloop`, `/jd/shallop`, `/jd/arsenal` JD's projects
+- `/jd/clan-house`, `/jd/saint-seller`, `/jd/pirate-shack`, `/jd/sloop`, `/jd/shallop`, `/jd/arsenal` JD's projects
 - `/adi/looty-island` the Looty Island status page
 - anything else shows the in-app "not found" view
 
