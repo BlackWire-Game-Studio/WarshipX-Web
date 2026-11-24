@@ -17,6 +17,7 @@ SITE = Path(__file__).resolve().parent.parent
 QA = "out/qa/screens/"
 TP = "docs/world/trading_post/"
 SH = "docs/ships/shallop/look/"
+SL = "docs/ships/sloop/look/"
 WP = "art/weapons/"
 
 
@@ -117,6 +118,36 @@ PROJECTS = [
             (TP + "in_engine/tradingpost_docksign_3m.png", "sign", "The pier-head sign"),
             (TP + "final_v5/tp_t_sellpile_stage4.jpg", "sell-pile", "The selling table, first render"),
             (TP + "final_v5/tp_b_hall_banners.jpg", "banners", "Saint Seller banners"),
+        ]}],
+    },
+    {
+        "slug": "sloop", "title": "The Sloop", "tag": "20 m, eight guns", "note": "Blender renders",
+        "card": "A Jamaica sloop with eight cannons, a great cabin, a hold and a tall raked rig.",
+        "lead": "A 19.8 m Jamaica sloop of about 1710: low and raked, one tall mast, eight 4-pounders, a great cabin under the quarterdeck, a cargo hold and a crew space forward.",
+        "cover": "quarter", "aspect": "aspect-[4/3]",
+        "groups": [{"name": "Under sail", "pics": [
+            (SL + "hero.jpg", "hero", "From the port bow"),
+            (SL + "hero_quarter.jpg", "quarter", "From the starboard quarter"),
+            (SL + "profile.jpg", "profile", "Her full sail plan"),
+            (SL + "waterline.jpg", "waterline", "Guns and chainplates"),
+            (SL + "stern_close.jpg", "stern", "Stern windows and lanterns"),
+            (SL + "masthead.jpg", "masthead", "Square topsail at the masthead"),
+            (SL + "bow.jpg", "bow", "Head on"),
+            (SL + "stern.jpg", "astern", "From astern"),
+        ]}, {"name": "On deck", "pics": [
+            (SL + "guns.jpg", "guns", "The gun deck"),
+            (SL + "helm.jpg", "helm", "From the helm"),
+            (SL + "waist.jpg", "waist", "Looking forward along the waist"),
+            (SL + "mastfoot.jpg", "mastfoot", "Pin rail at the mast's foot"),
+            (SL + "anchor.jpg", "anchor", "The anchor, catted on the bow"),
+            (SL + "foredeck.jpg", "foredeck", "The windlass"),
+            (SL + "aloft.jpg", "aloft", "Looking up the mast"),
+            (SL + "deck_plan.jpg", "deck-plan", "From straight above"),
+        ]}, {"name": "Below", "pics": [
+            (SL + "cabin.jpg", "cabin", "The great cabin"),
+            (SL + "cabin_fwd.jpg", "cabin-fwd", "Bunks and the ladder"),
+            (SL + "hold.jpg", "hold", "The cargo hold"),
+            (SL + "crew.jpg", "crew", "Hammocks in the crew space"),
         ]}],
     },
     {
