@@ -124,8 +124,8 @@ PROJECTS = [
     },
     {
         "slug": "sloop", "title": "The Sloop", "tag": "20 m, eight guns", "note": "Blender renders",
-        "card": "A Jamaica sloop with eight cannons, a great cabin, a hold and a tall raked rig.",
-        "lead": "A 19.8 m Jamaica sloop of about 1710: low and raked, one tall mast, eight 4-pounders, a great cabin under the quarterdeck, a cargo hold and a crew space forward.",
+        "card": "A Jamaica sloop with eight cannons, a great cabin, a hold and a tall raked rig. Now with damage.",
+        "lead": "A 19.8 m Jamaica sloop of about 1710: low and raked, one tall mast, eight 4-pounders, a great cabin under the quarterdeck, a cargo hold and a crew space forward. She can be shot up, dismasted and broken apart.",
         "cover": "quarter", "aspect": "aspect-[4/3]",
         "groups": [{"name": "Under sail", "pics": [
             (SL + "hero.jpg", "hero", "From the port bow"),
@@ -150,6 +150,20 @@ PROJECTS = [
             (SL + "cabin_fwd.jpg", "cabin-fwd", "Bunks and the ladder"),
             (SL + "hold.jpg", "hold", "The cargo hold"),
             (SL + "crew.jpg", "crew", "Hammocks in the crew space"),
+        ]}, {"name": "Damaged", "sub": "Shot holes, stove-in planks and torn sails", "pics": [
+            (SL + "damaged.jpg", "damaged", "Hit all over"),
+            (SL + "damaged_side.jpg", "damaged-side", "Shot holes in her side"),
+            (SL + "damaged_stern.jpg", "damaged-stern", "A hit between the stern windows"),
+            (SL + "damaged_deck.jpg", "damaged-deck", "The deck after a fight"),
+            (SL + "damaged_hold.jpg", "damaged-hold", "Shot holes, from inside the hold"),
+            (SL + "broken_open.jpg", "broken-open", "A hull section blown open"),
+        ]}, {"name": "Dismasted and broken up", "sub": "Her parts break into 116 pieces; the plain-background views are pulled apart to show them", "pics": [
+            (SL + "dismasted.jpg", "dismasted", "Dismasted, the rig alongside"),
+            (SL + "dismasted_deck.jpg", "dismasted-deck", "On deck with the mast gone"),
+            (SL + "stump.jpg", "stump", "What is left of the mast"),
+            (SL + "broken_spars.jpg", "broken-spars", "Broken spars, pulled apart"),
+            (SL + "broken_pieces.jpg", "broken-pieces", "Every broken piece, port side"),
+            (SL + "broken_pieces_stbd.jpg", "broken-pieces-stbd", "Every broken piece, starboard side"),
         ]}],
     },
     {
@@ -331,6 +345,8 @@ def project_page(p):
 
 def main():
     game = Path(sys.argv[1])
+    # a second folder holds pictures that are not on the game repo's main yet (an open pull request), same paths
+    extra = Path(sys.argv[2]) if len(sys.argv) > 2 else None
     out = SITE / "jd-img"
     if out.exists():
         shutil.rmtree(out)
@@ -339,7 +355,8 @@ def main():
         (out / p["slug"]).mkdir(parents=True)
         for g in p["groups"]:
             for src, name, _ in g["pics"]:
-                im = Image.open(game / src).convert("RGB")
+                f = extra / src if extra and (extra / src).exists() else game / src
+                im = Image.open(f).convert("RGB")
                 if im.width > 1600:
                     im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
                 im.save(out / p["slug"] / f"{name}.jpg", quality=84, optimize=True, progressive=True)

@@ -26,7 +26,7 @@ Files: `index.html` (shell and one `<template>` per view), `assets/app.js` (rout
 ## Refresh JD's pages
 
 1. Edit `PROJECTS` in `tools/make_jd_pages.py` (a new project also needs its route in `assets/app.js`).
-2. Run `python tools/make_jd_pages.py <path to WarshipX>` (needs Pillow). It rebuilds `jd-img/` and the JD templates in `index.html`.
+2. Run `python tools/make_jd_pages.py <path to WarshipX>` (needs Pillow; a second folder may hold pictures that are still on an open pull request, at the same paths). It rebuilds `jd-img/` and the JD templates in `index.html`.
 3. Commit, push and redeploy as above.
 
 ## Run locally
