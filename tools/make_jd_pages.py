@@ -101,6 +101,12 @@ PROJECTS = [
             (QA + "tp_v6/dock2_07_net_pots_2m.png", "nets", "Nets and lobster pots"),
             (QA + "tp_v6/dock2_13_lowsun_pier.png", "pier-dusk", "Lanterns along the pier at low sun"),
             (QA + "tp_v6/dock2_14_lowsun_awning.png", "awning-dusk", "The trader's awning at low sun"),
+        ]}, {"name": "The huts", "sub": "Stilt huts under the palms, with stairs up to their doors", "pics": [
+            (QA + "tp_v6/hutb_01_3_front.png", "hut-beach", "A hut on the beach"),
+            (QA + "tp_v6/hutb_02_3_front.png", "hut-palms", "A hut under the palms"),
+            (QA + "tp_v6/hutb_03_3_front.png", "hut-yard", "Huts, racks and a rock"),
+            (QA + "tp_v6/hutb_02_2_stair_foot.png", "hut-stair", "Timber stair to the door"),
+            (QA + "tp_v6/hutb_01_1_inside_out.png", "hut-inside", "The lagoon from inside a hut"),
         ]}, {"name": "First build", "sub": "The island and hall before the rebuild", "pics": [
             (TP + "in_engine/slot_20nov/quay_fenders.png", "quay", "The quay and the hall"),
             (TP + "in_engine/slot_20nov/pier_deck_edge_2m.png", "pier", "The long pier"),
