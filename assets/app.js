@@ -22,7 +22,10 @@
   }
 
   function render(path, hash, isFirst) {
-    var id = ROUTES[path] || 'view-notfound';
+    // A /jd/<project> page exists when its template does: index.html is always fresh, so a cached copy of this
+    // script never turns a new project into a 404.
+    var jd = /^\/jd\/([a-z0-9-]+)$/.exec(path);
+    var id = ROUTES[path] || (jd && document.getElementById('view-jd-' + jd[1]) ? 'view-jd-' + jd[1] : 'view-notfound');
     var tpl = document.getElementById(id);
     app.replaceChildren(tpl.content.cloneNode(true));
     document.title = tpl.dataset.title || 'WarshipX Work';

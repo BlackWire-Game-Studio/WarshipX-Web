@@ -6,7 +6,9 @@ Writes the pictures to jd-img/ (1600 px wide JPEGs) and the JD templates into
 index.html between the JD:START and JD:END markers. To add work, add an entry to
 PROJECTS and, for a new project, its route to assets/app.js.
 """
+import hashlib
 import html
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -351,7 +353,15 @@ def main():
     head, rest = shell.split(start)
     tail = rest.split(end)[1]
     body = "\n\n".join([index_page()] + [project_page(p) for p in PROJECTS])
-    f.write_text(head + start + "\n" + body + "\n  " + end + tail, encoding="utf-8", newline="\n")
+    page = head + start + "\n" + body + "\n  " + end + tail
+    # browsers keep the scripts for an hour: a new version number makes them fetch the one that belongs to this page
+    for a in ("app.js", "theme.js", "site.css"):
+        text = (SITE / "assets" / a).read_text(encoding="utf-8")
+        v = hashlib.sha256(text.encode("utf-8")).hexdigest()[:8]
+        page, k = re.subn(rf'"/assets/{re.escape(a)}(?:\?v=[0-9a-f]+)?"', f'"/assets/{a}?v={v}"', page)
+        if k != 1:
+            sys.exit(f"index.html should load /assets/{a} once, found {k}")
+    f.write_text(page, encoding="utf-8", newline="\n")
     print(f"{n} pictures, {len(PROJECTS)} projects")
 
 
