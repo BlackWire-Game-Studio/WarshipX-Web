@@ -346,10 +346,14 @@ PROJECTS = [
     },
     {
         "slug": "arsenal", "title": "The Arsenal", "tag": "Weapons, shields, cannons", "note": "Blender renders",
-        "card": "Sixteen pieces: legendary weapons and shields, sidearms and ship's cannons.",
-        "lead": "Sixteen pieces: eight legendary weapons, the Damascus sword, three legendary shields, two sidearms and two ship's cannons.",
+        "card": "Seventeen pieces: legendary weapons and shields, sidearms and ship's cannons.",
+        "lead": "Seventeen pieces: nine legendary weapons, the Damascus sword, three legendary shields, two sidearms and two ship's cannons.",
         "cover": "rex-buckler",
         "groups": [
+            weapon("firearms/musket_sea_dragon", "sea-dragon-gun", "Sea Dragon long gun", "New. Legendary. A flintlock long gun in black walnut, dark steel and silver, with a sea dragon's head at the muzzle, 1.56 m.",
+                   ("hero_muzzle.png", "The dragon's head"), ("close_lock.png", "The lock: a small dragon bites the flint"),
+                   ("close_dragon_front.png", "Looking into the mouth"), ("close_dragon_side.png", "The head from the side"),
+                   ("close_patchbox.png", "The silver patch box")),
             weapon("daggers/kris_naga", "kris-naga", "Naga's Flame kris", "New. Legendary. A flame-bladed kris in heat-coloured steel with a gold serpent, 63 cm.",
                    ("close_naga_head.png", "The gold naga"), ("close_blade.png", "The waved blade")),
             weapon("clubs/macuahuitl_jaguar", "macuahuitl", "Jaguar's Tooth macuahuitl", "New. Legendary. Rainbow obsidian, turquoise mosaic and a gold jaguar, 1.05 m.",
