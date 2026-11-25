@@ -15,7 +15,8 @@
     '/jd/sloop': 'view-jd-sloop',
     '/jd/shallop': 'view-jd-shallop',
     '/jd/arsenal': 'view-jd-arsenal',
-    '/adi/looty-island': 'view-looty'
+    '/adi/looty-island': 'view-looty',
+    '/naim': 'view-naim'
   };
 
   var app = document.getElementById('app');
@@ -26,10 +27,10 @@
   }
 
   function render(path, hash, isFirst) {
-    // A /jd/<project> page exists when its template does: index.html is always fresh, so a cached copy of this
+    // A /jd/<project> or /naim/<project> page exists when its template does: index.html is always fresh, so a cached copy of this
     // script never turns a new project into a 404.
-    var jd = /^\/jd\/([a-z0-9-]+)$/.exec(path);
-    var id = ROUTES[path] || (jd && document.getElementById('view-jd-' + jd[1]) ? 'view-jd-' + jd[1] : 'view-notfound');
+    var sub = /^\/(jd|naim)\/([a-z0-9-]+)$/.exec(path);
+    var id = ROUTES[path] || (sub && document.getElementById('view-' + sub[1] + '-' + sub[2]) ? 'view-' + sub[1] + '-' + sub[2] : 'view-notfound');
     var tpl = document.getElementById(id);
     app.replaceChildren(tpl.content.cloneNode(true));
     document.title = tpl.dataset.title || 'WarshipX Work';

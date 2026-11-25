@@ -15,7 +15,7 @@
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="/assets/theme.js?v=7706fc6e"></script>
   <link rel="stylesheet" href="/assets/site.css?v=4f3bf472">
-  <script src="/assets/app.js?v=4f773833" defer></script>
+  <script src="/assets/app.js?v=9675f5f7" defer></script>
 </head>
 <body class="font-sans antialiased bg-ink-950 text-sea-200 selection:bg-gold-400/30">
   <a href="#app" class="skip-link">Skip to content</a>
@@ -52,6 +52,14 @@
             <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">9 projects</span>
             <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-sea-100">JD's work</h2>
             <p class="mt-2 text-sea-300">The clan house, Saint Seller, the pirate shack, the islets, the sea, the brigantine, the sloop, the shallop and the arsenal.</p>
+            <span class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">Open <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
+          </a>
+          <a href="/naim" class="person-card group relative isolate flex min-h-[18rem] sm:min-h-[22rem] flex-col justify-end overflow-hidden rounded-3xl p-6 sm:p-8 md:col-span-2">
+            <img src="/naim-img/main-menu/cover.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-60 transition duration-500 group-hover:scale-105 group-hover:opacity-75">
+            <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink-950 via-ink-950/70 to-ink-950/10"></div>
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">1 project</span>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-sea-100">Naim's work</h2>
+            <p class="mt-2 text-sea-300">The main menu and the captain's look: the game's front end, in the running game.</p>
             <span class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">Open <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
           </a>
         </div>
@@ -92,6 +100,98 @@
       <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>
     </div>
   </template>
+
+  <!-- Naim (made by tools/make_naim_pages.py) -->
+  <!-- NAIM:START -->
+  <template id="view-naim" data-title="Naim's Work">
+    <div class="glow pointer-events-none fixed inset-0 -z-10"></div>
+    <div class="flex min-h-screen flex-col">
+      <header class="mx-auto w-full max-w-5xl px-4 sm:px-6 pt-6 sm:pt-10">
+        <a href="/" class="pill-link">&larr; All work</a>
+        <h1 class="mt-6 font-display text-4xl sm:text-6xl font-extrabold tracking-tight text-sea-100">Naim's work</h1>
+        <p class="mt-3 max-w-xl text-base sm:text-lg text-sea-300">Projects Naim is building for WarshipX.</p>
+      </header>
+      <main class="mx-auto w-full max-w-5xl flex-1 px-4 sm:px-6 py-10 sm:py-14">
+        <ul class="grid gap-5 sm:gap-6 md:grid-cols-2" role="list">
+          <li>
+            <a href="/naim/main-menu" class="person-card group flex h-full flex-col overflow-hidden rounded-3xl">
+              <div class="relative aspect-[16/9] overflow-hidden bg-ink-900">
+                <img src="/naim-img/main-menu/cover.jpg" alt="" width="1080" height="608" class="h-full w-full object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-950/70 to-transparent"></div>
+                <span class="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-ink-950/60 px-3 py-1 text-xs font-medium text-sea-100 backdrop-blur"><span class="h-1.5 w-1.5 rounded-full bg-gold-400"></span>Front end</span>
+              </div>
+              <div class="flex flex-1 flex-col p-6 sm:p-7">
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-sea-100">Main Menu &amp; Captain</h2>
+                <p class="mt-2 text-sea-300">The game&#x27;s front end: a pirate deck under the moon behind the menu, your captain&#x27;s look, the ships, settings and credits.</p>
+                <span class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold-300">27 pictures <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span></span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </main>
+      <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>
+    </div>
+  </template>
+
+  <template id="view-naim-main-menu" data-title="Main Menu &amp; Captain - Naim's Work">
+    <header class="relative isolate overflow-hidden">
+      <img src="/naim-img/main-menu/cover.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover opacity-40">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-b from-ink-950/50 via-ink-950/70 to-ink-950"></div>
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 pt-6 pb-10 sm:pt-10 sm:pb-14">
+        <a href="/naim" class="pill-link">&larr; Naim's work</a>
+        <h1 class="mt-6 font-display text-5xl font-extrabold tracking-tight text-white sm:text-7xl">Main Menu &amp; Captain</h1>
+        <p class="mt-3 max-w-2xl text-base text-sea-200 sm:text-lg">The first thing a player sees: Davy on a ship&#x27;s deck at night, with the menu to set sail, name the captain and change his look, read every ship&#x27;s numbers, and set graphics, sound and controls.</p>
+        <p class="mt-3 text-sm text-sea-300">In the running game. Tap a picture to open it full size.</p>
+      </div>
+    </header>
+    <main class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-14">
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">The menu</h2>
+        <p class="mt-1 text-sm text-sea-400">A night scene on the deck: the moon, clouds and the sea to the horizon</p>
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/naim-img/main-menu/main-menu.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/main-menu.jpg" alt="Main Menu &amp; Captain: The main menu" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The main menu</span></a>
+<a href="/naim-img/main-menu/set-sail.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/set-sail.jpg" alt="Main Menu &amp; Captain: Set sail: alone, host, join or the server list" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Set sail: alone, host, join or the server list</span></a>
+<a href="/naim-img/main-menu/loading.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/loading.jpg" alt="Main Menu &amp; Captain: The loading screen" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The loading screen</span></a>
+<a href="/naim-img/main-menu/credits.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/credits.jpg" alt="Main Menu &amp; Captain: Credits" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Credits</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Your captain</h2>
+        <p class="mt-1 text-sm text-sea-400">Davy&#x27;s look: role, clothing, headwear, colours, hair, eyes and skin, saved on this PC</p>
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/naim-img/main-menu/captain.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/captain.jpg" alt="Main Menu &amp; Captain: Your captain: name and look" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Your captain: name and look</span></a>
+<a href="/naim-img/main-menu/pirate.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/pirate.jpg" alt="Main Menu &amp; Captain: Role: the pirate" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Role: the pirate</span></a>
+<a href="/naim-img/main-menu/civilian.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/civilian.jpg" alt="Main Menu &amp; Captain: Role: civilian" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Role: civilian</span></a>
+<a href="/naim-img/main-menu/royal-navy.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/royal-navy.jpg" alt="Main Menu &amp; Captain: Role: Royal Navy" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Role: Royal Navy</span></a>
+<a href="/naim-img/main-menu/outlaw.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/outlaw.jpg" alt="Main Menu &amp; Captain: Role: outlaw" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Role: outlaw</span></a>
+<a href="/naim-img/main-menu/tide-duelist.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/tide-duelist.jpg" alt="Main Menu &amp; Captain: Clothing: the Tide Duelist" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Clothing: the Tide Duelist</span></a>
+<a href="/naim-img/main-menu/tide-duelist-back.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/tide-duelist-back.jpg" alt="Main Menu &amp; Captain: The Tide Duelist from behind" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The Tide Duelist from behind</span></a>
+<a href="/naim-img/main-menu/headband.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/headband.jpg" alt="Main Menu &amp; Captain: Headwear: the headband, close up" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Headwear: the headband, close up</span></a>
+<a href="/naim-img/main-menu/bare-head.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/bare-head.jpg" alt="Main Menu &amp; Captain: Headwear: bare head" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Headwear: bare head</span></a>
+<a href="/naim-img/main-menu/crimson.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/crimson.jpg" alt="Main Menu &amp; Captain: Clothing colours: crimson and black" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Clothing colours: crimson and black</span></a>
+<a href="/naim-img/main-menu/copper-hair.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/copper-hair.jpg" alt="Main Menu &amp; Captain: Hair colour: copper" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Hair colour: copper</span></a>
+<a href="/naim-img/main-menu/ocean-blue-eyes.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/ocean-blue-eyes.jpg" alt="Main Menu &amp; Captain: Eye colour: ocean blue" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Eye colour: ocean blue</span></a>
+<a href="/naim-img/main-menu/bronzed.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/bronzed.jpg" alt="Main Menu &amp; Captain: Skin tone: bronzed" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Skin tone: bronzed</span></a>
+<a href="/naim-img/main-menu/turned.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/turned.jpg" alt="Main Menu &amp; Captain: Turned round by dragging" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Turned round by dragging</span></a>
+<a href="/naim-img/main-menu/saved.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/saved.jpg" alt="Main Menu &amp; Captain: The look saved" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The look saved</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Ships</h2>
+        <p class="mt-1 text-sm text-sea-400">Every hull the game simulates, shown from its own data</p>
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/naim-img/main-menu/raft.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/raft.jpg" alt="Main Menu &amp; Captain: The raft in 3D" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The raft in 3D</span></a>
+<a href="/naim-img/main-menu/dugout.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/dugout.jpg" alt="Main Menu &amp; Captain: The dugout canoe in 3D" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The dugout canoe in 3D</span></a>
+<a href="/naim-img/main-menu/sloop-lines.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/sloop-lines.jpg" alt="Main Menu &amp; Captain: The Jamaica sloop&#x27;s lines" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The Jamaica sloop&#x27;s lines</span></a>
+<a href="/naim-img/main-menu/frigate-lines.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/frigate-lines.jpg" alt="Main Menu &amp; Captain: The frigate&#x27;s lines" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">The frigate&#x27;s lines</span></a></div>
+      </section>
+      <section class="mt-10 first:mt-0">
+        <h2 class="font-display text-2xl font-bold text-white sm:text-3xl">Settings</h2>
+        <p class="mt-1 text-sm text-sea-400">Graphics, audio, gameplay and controls</p>
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><a href="/naim-img/main-menu/graphics.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/graphics.jpg" alt="Main Menu &amp; Captain: Graphics" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Graphics</span></a>
+<a href="/naim-img/main-menu/audio.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/audio.jpg" alt="Main Menu &amp; Captain: Audio" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Audio</span></a>
+<a href="/naim-img/main-menu/gameplay.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/gameplay.jpg" alt="Main Menu &amp; Captain: Gameplay" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Gameplay</span></a>
+<a href="/naim-img/main-menu/controls.jpg" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]"><img src="/naim-img/main-menu/controls.jpg" alt="Main Menu &amp; Captain: Controls" loading="lazy" width="1600" height="900" class="absolute inset-0 h-full w-full object-cover"><span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">Controls</span></a></div>
+      </section>
+    </main>
+    <footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>
+  </template>
+  <!-- NAIM:END -->
 
   <!-- JD (made by tools/make_jd_pages.py) -->
   <!-- JD:START -->
