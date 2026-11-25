@@ -66,6 +66,47 @@ PROJECTS = [
             ]},
         ],
     },
+    {
+        "slug": "lobby-island", "title": "Lobby Island", "tag": "Starting harbour",
+        # the cover: the island from the air, cut clear of the purse chip, the chart and the weapon card
+        "cover": ("Lobby/final/a1_island_from_the_south_east.png", (330, 90, 1360, 765)),
+        "card": "The safe harbour every captain starts in: an inn with trade, dice and a looking glass, a barred storehouse, and a free raft at the jetty.",
+        "lead": "Where every captain starts: a small palm island with one inn, The Drowned Galleon, where you trade, throw dice and change your clothes, a storehouse that stays barred, and a jetty where a bell calls a free starter raft to sail out into the open world.",
+        "note": "In the running game",
+        "groups": [
+            {"name": "The island", "sub": "Palms, white sand and a calm lagoon", "pics": [
+                ("Lobby/final/a1_island_from_the_south_east.png", "island", "The island from the south-east"),
+                ("Lobby/final/a0_start.png", "start", "The harbour inn, The Drowned Galleon, where every captain starts"),
+                ("Lobby/final/j1_beach_along_the_shore.png", "beach", "The island's beach"),
+                ("Lobby/final/t02_footprints_in_the_sand.png", "footprints", "Footprints in the sand"),
+                ("Lobby/final/i1_market_stall.png", "market-stall", "The yard's market stall"),
+                ("Lobby/final/i5_harbour_flag.png", "harbour-flag", "The harbour flag"),
+                ("Lobby/final/f1_jetty.png", "jetty", "The jetty"),
+            ]},
+            {"name": "The inn", "sub": "The Drowned Galleon: its arcade, its hall and the innkeeper's stores", "pics": [
+                ("Lobby/final/b2_inn_front.png", "inn-front", "The inn's arcade and its name board"),
+                ("Lobby/final/b6_arcade.png", "arcade", "Under the arcade: stone paving and lanterns"),
+                ("Lobby/final/c6_hall_from_the_west_end.png", "hall", "The inn's hall"),
+                ("Lobby/final/c2_hall_to_the_counter.png", "counter", "The innkeeper's counter and stores"),
+                ("Lobby/final/c4_dice_table_close.png", "dice-table", "The dice table"),
+            ]},
+            {"name": "What the inn offers", "sub": "Trade, dice, the looking glass and the harbour's notices", "pics": [
+                ("Lobby/final/t12_shop_after_buying.png", "trade", "Trading at the counter"),
+                ("Lobby/final/t24_hazard_thrown.png", "hazard", "Hazard at the dice table"),
+                ("Lobby/final/t31_glass_open.png", "looking-glass", "The looking glass: change your clothes"),
+                ("Lobby/final/t41_notice_open.png", "notices", "The harbour's notice board"),
+            ]},
+            {"name": "The King's Storehouse", "sub": "The island's other building, barred from the inside", "pics": [
+                ("Lobby/final/e3_warehouse_board.png", "storehouse", "The King's Storehouse, barred"),
+                ("Lobby/final/t51_storehouse_answer.png", "storehouse-door", "Barred from the inside: nobody answers"),
+            ]},
+            {"name": "Setting sail", "sub": "The free starter raft, out past the harbour mouth to the open world", "pics": [
+                ("Lobby/final/t62_aboard.png", "aboard", "Aboard the starter raft at the jetty"),
+                ("Lobby/final/v01_leaving_the_harbour.png", "leaving", "Leaving the harbour"),
+                ("Lobby/final/v03_arrived_in_the_open_world.png", "open-world", "Out to sea: arriving in the open world"),
+            ]},
+        ],
+    },
 ]
 
 FOOTER = '<footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>'
