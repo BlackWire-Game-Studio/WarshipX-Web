@@ -25,7 +25,7 @@ PROJECTS = [
         # the cover (the cards and the page's header): Davy, the moon and the sea, cut from the menu without its words
         "cover": ("MainMenu/01_main_menu.png", (840, 0, 1080, 608)),
         "card": "The game's front end: a pirate deck under the moon behind the menu, your captain's look, the ships, settings and credits.",
-        "lead": "The first thing a player sees: Davy on a ship's deck at night, with the menu to set sail, name the captain and change his look, read every ship's numbers, and set graphics, sound and controls.",
+        "lead": "The first thing a player sees: Davy on a ship's deck at night, with the menu to set sail, name the captain and change his look, see every ship that is built, and set graphics, sound and controls.",
         "note": "In the running game",
         "groups": [
             {"name": "The menu", "sub": "A night scene on the deck: the moon, clouds and the sea to the horizon", "pics": [
@@ -51,16 +51,12 @@ PROJECTS = [
                 ("CharacterCustomization/23_rotated_drag.png", "turned", "Turned round by dragging"),
                 ("CharacterCustomization/25_saved.png", "saved", "The look saved"),
             ]},
-            {"name": "Ships", "sub": "The ships that are built, each in 3D with her own numbers", "pics": [
-                ("Ships/01_raft.png", "raft", "The raft"),
-                ("Ships/02_dugout.png", "dugout", "The dugout canoe"),
-                ("Ships/03_shallop.png", "shallop", "The shallop: a 12 m armed trading sloop, four guns"),
-                ("Ships/05_shallop_stern.png", "shallop-turned", "The shallop turned round"),
-                ("Ships/06_sloop.png", "sloop", "The Jamaica sloop: 20 m, eight guns"),
-                ("Ships/07_sloop_turned.png", "sloop-turned", "The Jamaica sloop turned round"),
-                ("Ships/08_brigantine.png", "brigantine", "The brigantine: 25 m, two masts, twelve guns"),
-                ("Ships/10_brigantine_stern.png", "brigantine-turned", "The brigantine turned round"),
-                ("Ships/12_frigate_lines.png", "frigate-lines", "The frigate's lines, drawn from her hull data"),
+            {"name": "Ships", "sub": "Every ship that is built, in 3D, at anchor in a harbour at night", "pics": [
+                ("Ships/harbour/01_raft.png", "raft", "The raft"),
+                ("Ships/harbour/02_dugout.png", "dugout", "The dugout canoe"),
+                ("Ships/harbour/03_shallop.png", "shallop", "The shallop: a 12 m armed trading sloop, four guns"),
+                ("Ships/harbour/04_sloop.png", "sloop", "The Jamaica sloop: 20 m, eight guns"),
+                ("Ships/harbour/05_brigantine.png", "brigantine", "The brigantine: 25 m, two masts, twelve guns"),
             ]},
             {"name": "Settings", "sub": "Graphics, audio, gameplay and controls", "pics": [
                 ("Settings/33_settings_graphics.png", "graphics", "Graphics"),
