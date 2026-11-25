@@ -10,6 +10,7 @@
     '/jd/saint-seller': 'view-jd-saint-seller',
     '/jd/pirate-shack': 'view-jd-pirate-shack',
     '/jd/islets': 'view-jd-islets',
+    '/jd/sea': 'view-jd-sea',
     '/jd/brigantine': 'view-jd-brigantine',
     '/jd/sloop': 'view-jd-sloop',
     '/jd/shallop': 'view-jd-shallop',

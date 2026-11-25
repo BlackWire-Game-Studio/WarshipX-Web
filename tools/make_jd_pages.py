@@ -198,6 +198,24 @@ PROJECTS = [
         ]}],
     },
     {
+        "slug": "sea", "title": "The Sea", "tag": "Waves and water", "note": "In-engine",
+        "card": "A regular sea: long waves from one end, deep blue outside, turquoise over the reefs and calm water only inside the clan house harbour.",
+        "lead": "A regular sea: long waves coming from one end, deep blue outside and turquoise over the reefs, a lagoon that moves, and calm water only inside the clan house harbour.",
+        "cover": "open-up",
+        "groups": [{"name": "Open water", "pics": [
+            (QA + "sea_site/open_up.png", "open-up", "Long waves from the east"),
+            (QA + "sea_site/open_across.png", "open-across", "Across the waves"),
+            (QA + "sea_site/off_saint_seller.png", "off-saint-seller", "Off Saint Seller"),
+            (QA + "sea_site/gate.png", "outside-gate", "Outside the clan house gate"),
+        ]}, {"name": "At the islands", "pics": [
+            (QA + "sea_site/pier.png", "lagoon", "The lagoon from Saint Seller's pier"),
+            (QA + "sea_site/store_beach.png", "store-beach", "The water by the store"),
+            (QA + "sea_site/basin.png", "harbour", "Calm inside the clan house harbour"),
+            (QA + "sea_site/clan_air.png", "clan-air", "The clan house and its islets"),
+            (QA + "sea_site/shack_air.png", "shack-air", "The shack's island and its reef"),
+        ]}],
+    },
+    {
         "slug": "brigantine", "title": "The Brigantine", "tag": "25 m, twelve guns", "note": "Blender renders",
         "card": "A two-masted brigantine with a ship's wheel, nine sails, twelve cannons and a gilded sea-serpent at her bow. Now with damage.",
         "lead": "A 25 m brigantine of about 1720-1740: two masts with square sails on both, a big gaff mainsail and three sails at the bow, twelve 12-pounders, a ship's wheel on the raised quarterdeck, a great cabin with five stern windows, a powder room, a cargo hold and crew quarters with a galley. She can be shot up, dismasted and broken apart.",
