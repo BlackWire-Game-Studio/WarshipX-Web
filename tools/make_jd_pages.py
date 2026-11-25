@@ -20,6 +20,7 @@ QA = "out/qa/screens/"
 TP = "docs/world/trading_post/"
 SH = "docs/ships/shallop/look/"
 SL = "docs/ships/sloop/look/"
+BR = "docs/ships/brigantine/look/"
 WP = "art/weapons/"
 
 
@@ -148,6 +149,40 @@ PROJECTS = [
             (QA + "shack_island/k2_lee_beach.png", "palm-beach", "The palm beach on the lee side"),
             (QA + "shack_island/k2_north_cove_sea.png", "north-cove", "The north cove"),
             (QA + "shack_rocks/k1_sr_reef.png", "reef", "The reef flat"),
+        ]}],
+    },
+    {
+        "slug": "brigantine", "title": "The Brigantine", "tag": "25 m, twelve guns", "note": "Blender renders",
+        "card": "A two-masted brigantine with a ship's wheel, nine sails, twelve cannons and a gilded sea-serpent at her bow.",
+        "lead": "A 25 m brigantine of about 1720-1740: two masts with square sails on both, a big gaff mainsail and three sails at the bow, twelve 12-pounders, a ship's wheel on the raised quarterdeck, a great cabin with five stern windows, a powder room, a cargo hold and crew quarters with a galley.",
+        "cover": "hero", "aspect": "aspect-[4/3]",
+        "groups": [{"name": "Under sail", "pics": [
+            (BR + "hero.jpg", "hero", "From the port bow"),
+            (BR + "hero_quarter.jpg", "quarter", "From the starboard quarter"),
+            (BR + "profile.jpg", "profile", "Her full sail plan"),
+            (BR + "stern_close.jpg", "stern", "Five stern windows under two carved sea-serpents"),
+            (BR + "bow.jpg", "bow", "The sea-serpent figurehead"),
+            (BR + "waterline.jpg", "waterline", "Gun ports in the yellow band"),
+            (BR + "stern.jpg", "astern", "From astern"),
+            (BR + "masthead.jpg", "masthead", "Looking down from the main masthead"),
+        ]}, {"name": "The wheel", "sub": "She steers by a ship's wheel; the tiller is below deck, worked by ropes from the wheel", "pics": [
+            (BR + "wheel.jpg", "wheel", "The ship's wheel and the compass box"),
+            (BR + "helm.jpg", "helm", "What the helmsman sees"),
+        ]}, {"name": "On deck", "pics": [
+            (BR + "waist.jpg", "waist", "The gun deck, looking forward"),
+            (BR + "guns.jpg", "guns", "Six 12-pounders a side"),
+            (BR + "anchor.jpg", "anchor", "An anchor, catted on the bow"),
+            (BR + "foredeck.jpg", "foredeck", "The windlass and the galley chimney"),
+            (BR + "mastfoot_fore.jpg", "mastfoot-fore", "The foot of the fore mast"),
+            (BR + "mastfoot_main.jpg", "mastfoot-main", "Pin rail and pumps at the main mast"),
+            (BR + "aloft.jpg", "aloft", "Up the fore mast"),
+            (BR + "deck_plan.jpg", "deck-plan", "From straight above"),
+        ]}, {"name": "Below", "pics": [
+            (BR + "cabin_fwd.jpg", "cabin-fwd", "The great cabin"),
+            (BR + "cabin.jpg", "cabin", "Toward the stern windows"),
+            (BR + "hold.jpg", "hold", "The cargo hold"),
+            (BR + "crew.jpg", "crew", "Hammocks in the crew quarters"),
+            (BR + "magazine.jpg", "magazine", "The powder room"),
         ]}],
     },
     {
