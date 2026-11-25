@@ -51,11 +51,16 @@ PROJECTS = [
                 ("CharacterCustomization/23_rotated_drag.png", "turned", "Turned round by dragging"),
                 ("CharacterCustomization/25_saved.png", "saved", "The look saved"),
             ]},
-            {"name": "Ships", "sub": "Every hull the game simulates, shown from its own data", "pics": [
-                ("MainMenu/29_ships_raft_3d.png", "raft", "The raft in 3D"),
-                ("MainMenu/30_ships_dugout_3d.png", "dugout", "The dugout canoe in 3D"),
-                ("MainMenu/31_ships_sloop_lines.png", "sloop-lines", "The Jamaica sloop's lines"),
-                ("MainMenu/32_ships_frigate_lines.png", "frigate-lines", "The frigate's lines"),
+            {"name": "Ships", "sub": "The ships that are built, each in 3D with her own numbers", "pics": [
+                ("Ships/01_raft.png", "raft", "The raft"),
+                ("Ships/02_dugout.png", "dugout", "The dugout canoe"),
+                ("Ships/03_shallop.png", "shallop", "The shallop: a 12 m armed trading sloop, four guns"),
+                ("Ships/05_shallop_stern.png", "shallop-turned", "The shallop turned round"),
+                ("Ships/06_sloop.png", "sloop", "The Jamaica sloop: 20 m, eight guns"),
+                ("Ships/07_sloop_turned.png", "sloop-turned", "The Jamaica sloop turned round"),
+                ("Ships/08_brigantine.png", "brigantine", "The brigantine: 25 m, two masts, twelve guns"),
+                ("Ships/10_brigantine_stern.png", "brigantine-turned", "The brigantine turned round"),
+                ("Ships/12_frigate_lines.png", "frigate-lines", "The frigate's lines, drawn from her hull data"),
             ]},
             {"name": "Settings", "sub": "Graphics, audio, gameplay and controls", "pics": [
                 ("Settings/33_settings_graphics.png", "graphics", "Graphics"),
