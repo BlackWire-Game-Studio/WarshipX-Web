@@ -171,7 +171,8 @@ PROJECTS = [
         "lead": "Low, flat islets thick with palms and ringed by white sand, on turquoise reef shallows, with a deep blue channel to sail between them. Seven lie round the clan house and three by the pirate shack.",
         "cover": "clan-above",
         "groups": [{"name": "Round the clan house", "pics": [
-            (QA + "islets/i2_clan_picture.png", "clan-above", "The channel between the reefs, the clan house behind"),
+            (QA + "islets/site_clan_1.png", "clan-above", "The channel between the reefs, the clan house behind"),
+            (QA + "islets/site_clan_2.png", "motu-above", "A palm islet on its reef"),
             (QA + "islets/i2_clan_north_mouth_boat.png", "north-sound", "The north sound and the peak"),
             (QA + "islets/i2_clan_gate_mouth_boat.png", "channel-mouth", "Sailing into the channel"),
             (QA + "islets/i2_clan_beach_S_along.png", "south-beach", "A beach under the palms"),
@@ -180,12 +181,20 @@ PROJECTS = [
             (QA + "islets/i2_clan_cay_E_boat.png", "sand-cay", "A bare sand cay"),
             (QA + "islets/i2_clan_shore_N.png", "north-shore", "The next islet across the water"),
         ]}, {"name": "By the pirate shack", "pics": [
-            (QA + "islets/i1_shack_picture.png", "shack-above", "The lee channel and the shack's island"),
+            (QA + "islets/site_shack_1.png", "shack-above", "The lee channel and the shack's island"),
+            (QA + "islets/site_shack_2.png", "shack-motu", "Islet and sand cay from the air"),
             (QA + "islets/i1_shack_reef_edge.png", "shack-reef", "Reef and palms"),
             (QA + "islets/i1_shack_lee_mouth_boat.png", "lee-mouth", "Into the lee channel"),
             (QA + "islets/i1_shack_from_lee_beach.png", "from-beach", "Two islets from the lee beach"),
             (QA + "islets/i1_shack_beach_SW_along.png", "palm-shade", "Leaning palms on the sand"),
             (QA + "islets/i1_shack_beach_NW.png", "through-palms", "The shack's island through the palms"),
+        ]}, {"name": "The reefs", "sub": "Rock heads and shelves on the flats and down the walls", "pics": [
+            (QA + "islets/site_clan_reef.png", "reef-wall", "Boulders down the reef wall"),
+            (QA + "islets/site_shack_reef.png", "reef-rim", "Rock on the rim of the flat"),
+            (QA + "islet_reef/r4_clan_ir_wall_boat.png", "reef-from-boat", "The reef from a boat"),
+            (QA + "islet_reef/r5_clan_ir_wall_30m.png", "reef-from-above", "The reef's edge from above"),
+            (QA + "islet_reef/r4_clan_ir_c_flat_1.png", "reef-head", "A reef head under the surface"),
+            (QA + "islet_reef/r4_shack_ir_c_beach_1.png", "beach-rocks", "Rocks at the water's edge"),
         ]}],
     },
     {
