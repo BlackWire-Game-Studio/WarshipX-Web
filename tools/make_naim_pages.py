@@ -69,24 +69,31 @@ PROJECTS = [
     {
         "slug": "lobby-island", "title": "Lobby Island", "tag": "Starting harbour",
         # the cover: the island from the air, cut clear of the purse chip, the chart and the weapon card
-        "cover": ("Lobby/final/a1_island_from_the_south_east.png", (330, 90, 1360, 765)),
+        "cover": ("Lobby/jd_sand/s01_island_from_the_south_east.png", (330, 90, 1360, 765)),
         "card": "The safe harbour every captain starts in: an inn with trade, dice and a looking glass, a barred storehouse, and a free raft at the jetty.",
-        "lead": "Where every captain starts: a small palm island with one inn, The Drowned Galleon, where you trade, throw dice and change your clothes, a storehouse that stays barred, and a jetty where a bell calls a free starter raft to sail out into the open world.",
+        "lead": "Where every captain starts: a small palm island on the open world's own beach sand, with one inn, The Drowned Galleon, where you trade, throw dice and change your clothes, a storehouse that stays barred, and a jetty where a bell calls a free starter raft to sail out into the open world.",
         "note": "In the running game",
         "groups": [
             {"name": "The island", "sub": "Palms, white sand and a calm lagoon", "pics": [
-                ("Lobby/final/a1_island_from_the_south_east.png", "island", "The island from the south-east"),
-                ("Lobby/final/a0_start.png", "start", "The harbour inn, The Drowned Galleon, where every captain starts"),
-                ("Lobby/final/j1_beach_along_the_shore.png", "beach", "The island's beach"),
-                ("Lobby/final/t02_footprints_in_the_sand.png", "footprints", "Footprints in the sand"),
-                ("Lobby/final/i1_market_stall.png", "market-stall", "The yard's market stall"),
+                ("Lobby/jd_sand/s01_island_from_the_south_east.png", "island", "The island from the south-east"),
+                ("Lobby/jd_sand/s02_yard_and_inn.png", "yard", "The yard and the inn, The Drowned Galleon, where every captain starts"),
+                ("Lobby/jd_sand/s10_beach_from_the_water.png", "beach-from-the-water", "The beach from the water"),
+                ("Lobby/jd_sand/s09_beach_along_the_shore.png", "beach", "The beach along the shore"),
+                ("Lobby/jd_sand/s12_footprints_in_the_sand.png", "footprints", "Footprints in the sand"),
                 ("Lobby/final/i5_harbour_flag.png", "harbour-flag", "The harbour flag"),
                 ("Lobby/final/f1_jetty.png", "jetty", "The jetty"),
+            ]},
+            {"name": "The sand", "sub": "The open world's beach sand: dry wind ripples, wet sand at the water, shells and seaweed at the tide line", "pics": [
+                ("Lobby/jd_sand/s04_dry_sand_from_1_5_m.png", "dry-sand", "Dry sand and its wind ripples, from 1.5 m"),
+                ("Lobby/jd_sand/s05_tide_line_from_2_m.png", "tide-line", "The tide line: shells and seaweed, from 2 m"),
+                ("Lobby/jd_sand/s08_waters_edge.png", "waters-edge", "Wet sand at the water's edge"),
             ]},
             {"name": "The inn", "sub": "The Drowned Galleon: its arcade, its hall and the innkeeper's stores", "pics": [
                 ("Lobby/final/b2_inn_front.png", "inn-front", "The inn's arcade and its name board"),
                 ("Lobby/final/b6_arcade.png", "arcade", "Under the arcade: stone paving and lanterns"),
-                ("Lobby/final/c6_hall_from_the_west_end.png", "hall", "The inn's hall"),
+                ("Lobby/jd_sand/s14_hall_from_the_door.png", "hall-from-the-door", "The hall from the door"),
+                ("Lobby/jd_sand/s17_walked_into_the_hall.png", "into-the-hall", "Walking into the hall"),
+                ("Lobby/final/c6_hall_from_the_west_end.png", "hall", "The hall from its west end"),
                 ("Lobby/final/c2_hall_to_the_counter.png", "counter", "The innkeeper's counter and stores"),
                 ("Lobby/final/c4_dice_table_close.png", "dice-table", "The dice table"),
             ]},
@@ -95,6 +102,11 @@ PROJECTS = [
                 ("Lobby/final/t24_hazard_thrown.png", "hazard", "Hazard at the dice table"),
                 ("Lobby/final/t31_glass_open.png", "looking-glass", "The looking glass: change your clothes"),
                 ("Lobby/final/t41_notice_open.png", "notices", "The harbour's notice board"),
+            ]},
+            {"name": "Your captain in the light", "sub": "A soft fill on your own captain: never a black shape against the bright sand or in the hall", "pics": [
+                ("Lobby/character_fill/f04_sunlit_fill_on.png", "captain-sunlit", "In full sun before the inn"),
+                ("Lobby/character_fill/f02_backlit_on_sand_fill_on.png", "captain-backlit", "Against the sun on the sand"),
+                ("Lobby/character_fill/f06_hall_fill_on.png", "captain-hall", "In the lantern-lit hall"),
             ]},
             {"name": "The King's Storehouse", "sub": "The island's other building, barred from the inside", "pics": [
                 ("Lobby/final/e3_warehouse_board.png", "storehouse", "The King's Storehouse, barred"),
