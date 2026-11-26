@@ -22,6 +22,11 @@ SH = "docs/ships/shallop/look/"
 SL = "docs/ships/sloop/look/"
 BR = "docs/ships/brigantine/look/"
 WP = "art/weapons/"
+S26 = QA + "site_1126/"
+FE = QA + "fort_entrance/"
+SI = QA + "starter_island/"
+TV = "docs/world/starter_island/build/"
+DS = "docs/environment/distillery/"
 
 
 def weapon(folder, slug, name, text, *closeups):
@@ -36,8 +41,15 @@ PROJECTS = [
         "slug": "clan-house", "title": "Clan House", "tag": "Pirate fort", "note": "In-engine",
         "card": "The pirate fort for the clans: harbour, gun towers, hall and mountain.",
         "lead": "A palisaded pirate fort round its own harbour, with the clan hall, stone gun towers and a limestone peak behind it.",
-        "cover": "harbour-gate",
-        "groups": [{"name": "Newest", "sub": "The new mountain rock, the stone gun towers, real grass and the tower doors", "pics": [
+        "cover": "wide-gate-sea",
+        "groups": [{"name": "The wider sea gate", "sub": "The gate now opens the full width of the harbour, so bigger ships can come in", "pics": [
+            (S26 + "gate_sea.png", "wide-gate-sea", "The wider gate from the sea"),
+            (S26 + "gate_air.png", "wide-gate-air", "The gate, the harbour and its towers from above"),
+            (FE + "after_ew_gate_yard.png", "wide-gate-yard", "Looking out through the gate from the yard"),
+            (FE + "after_ew_A_door_3m.png", "wide-gate-tower-door", "A gate tower's door in its new place"),
+            (FE + "after_ew_A_walk_10m.png", "wide-gate-walk", "Between the watchtower and the gate tower"),
+            (FE + "after_ew_A_pal_in_3m.png", "wide-gate-palisade", "The palisade meets the tower"),
+        ]}, {"name": "The yard and the towers", "sub": "The new mountain rock, the stone gun towers, real grass and the tower doors", "pics": [
             (QA + "grass_islands/after_fort_meadow.png", "new-meadow", "Greener grass under the peak"),
             (QA + "fort_towers/after4_tw_A_door_3m.png", "new-tower-door", "A gate tower's door in the new stonework"),
             (QA + "grass_real/final7_yard_eye.png", "new-grass", "Real grass in the yard"),
@@ -52,8 +64,6 @@ PROJECTS = [
             (QA + "fort_contact/c2_beach_path_landing.png", "new-beach", "The beach under the palisade"),
             (QA + "fort_contact/c1_mountain_foot_s.png", "new-jungle", "Jungle at the mountain's foot"),
         ]}, {"name": "The fort", "pics": [
-            (QA + "fort_towers/after_tw_yard_gate.png", "harbour-gate", "The harbour and its sea gate"),
-            (QA + "fort_towers/after_tw_A_boat_25m.png", "gate-from-boat", "Sailing up to the gate"),
             (QA + "fort_shore/r3e_sb_above_30m.png", "shore-above", "Rocky shore and reef from above"),
             (QA + "grass_real/final6_yard_30m.png", "yard-above", "Harbour, hall and yard"),
             (QA + "grass_real/final6_yard_eye2.png", "hall-yard", "The clan hall and its yard"),
@@ -65,6 +75,34 @@ PROJECTS = [
             (QA + "fort_mountain/pairm_sunlit_se_after.jpg", "mountain-beach-v2", "Palms under the peak, new rock"),
             (QA + "fort_shore/r3e_mt_gate_eye.png", "ruin", "The old ruin at its foot"),
             (QA + "fort_shore/r3e_mt_foot_se.png", "mountain-foot", "Cliff and jungle up close"),
+        ]}],
+    },
+    {
+        "slug": "distillery", "title": "The Distillery", "tag": "Rum still-house", "note": "Model renders",
+        "card": "A rum still-house for the clan house: copper pot stills on brick furnaces, casks and a lab bench.",
+        "lead": "A timber and brick still-house for the clan house: two copper pot stills on brick furnaces, columns and worm tubs, casks on their stillages and a lab bench with its glass.",
+        "cover": "still-house",
+        "groups": [{"name": "The still-house", "pics": [
+            (DS + "lab/lab_wide_from_door.jpg", "still-house", "From the door: the stills, the gallery and the bench"),
+            (DS + "copper/cu_wide_from_door.jpg", "stills", "Two pot stills on their furnaces"),
+            (DS + "shell/shell_outside_wide.jpg", "outside", "The building"),
+        ]}, {"name": "Copper", "pics": [
+            (DS + "copper/cu_stillB_1m5.jpg", "still-close", "A pot still and its column"),
+            (DS + "copper/cu_verdigris_0m8.jpg", "rivets", "Riveted copper on the brick furnace"),
+        ]}, {"name": "Barrels", "pics": [
+            (DS + "casks/casks_wall_2m.jpg", "cask-wall", "Casks stowed two high"),
+            (DS + "casks/casks_tap_1m.jpg", "tap", "A tapped cask"),
+            (DS + "casks/casks_kegs_stair_1m5.jpg", "kegs", "Kegs under the stair"),
+            (DS + "casks/casks_cooper_1m5.jpg", "cooper", "The cooper's corner"),
+            (DS + "casks/casks_vat_gallery_1m5.jpg", "vat", "A fermenting vat on the gallery"),
+        ]}, {"name": "The lab", "pics": [
+            (DS + "lab/lab_bench_1m.jpg", "bench", "The master's bench"),
+            (DS + "lab/lab_glass_0m6.jpg", "glass", "Flask and phials"),
+            (DS + "lab/lab_retort_0m8.jpg", "retort", "The retort"),
+            (DS + "lab/lab_book_0m8.jpg", "book", "The book of drawings"),
+            (DS + "lab/lab_shelf_1m.jpg", "shelf", "Shelves of bottles"),
+            (DS + "lab/lab_board_2m.jpg", "board", "The chalk board"),
+            (DS + "lab/lab_proving_1m.jpg", "proving", "The proving bench"),
         ]}],
     },
     {
@@ -163,6 +201,37 @@ PROJECTS = [
             (QA + "shack_island/k2_lee_beach.png", "palm-beach", "The palm beach on the lee side"),
             (QA + "shack_island/k2_north_cove_sea.png", "north-cove", "The north cove"),
             (QA + "shack_rocks/k1_sr_reef.png", "reef", "The reef flat"),
+        ]}],
+    },
+    {
+        "slug": "starter-island", "title": "Starter Island", "tag": "Where new players arrive", "note": "In-engine and model renders",
+        "card": "The island where new players arrive: a sheltered bay, a white beach, jungle, and an old stone tavern with a galleon's stern over its door.",
+        "lead": "The island where every new player arrives: a sheltered bay with a white beach under the jungle, and an old stone tavern with a galleon's stern built over its door, a bar and gaming tables inside.",
+        "cover": "bay",
+        "groups": [{"name": "The island", "sub": "In-engine", "pics": [
+            (S26 + "island_arrival.png", "bay", "Coming into the bay"),
+            (S26 + "island_aerial.png", "aerial", "The island from the air"),
+            (S26 + "island_lee_beach.png", "lee-beach", "The lee beach"),
+            (SI + "s1_door.png", "from-the-pad", "The bay from the tavern's ground"),
+            (SI + "s1_landing_up.png", "landing", "Up from the landing"),
+            (SI + "s1_pier_head.png", "beach", "The beach from the water"),
+        ]}, {"name": "The tavern, outside", "sub": "Model renders", "pics": [
+            (S26 + "tavern_stern_quarter.png", "stern", "A galleon's stern over the door"),
+            (TV + "wood_carving_1m5.jpg", "carving", "The gilt sun on the stern"),
+            (TV + "wood_windows_1m5.jpg", "stern-windows", "Leaded stern windows"),
+            (TV + "wood_door_under_stern_3m.jpg", "door", "The door under the stern"),
+            (TV + "shell_door_2m.jpg", "arch", "Through the door's arch"),
+        ]}, {"name": "The tavern, inside", "sub": "Model renders", "pics": [
+            (TV + "inside_bar_front_1m.jpg", "bar", "The bar"),
+            (TV + "inside_tuns_2m.jpg", "tuns", "The tuns behind the bar"),
+            (TV + "inside_wheel_2m.jpg", "wheel", "The wheel of fortune"),
+            (TV + "inside_hazard_1m.jpg", "hazard", "The dice table"),
+            (TV + "inside_cards_biribi_2m.jpg", "cards", "Card tables"),
+            (TV + "inside_cabin_table.jpg", "cabin", "The captain's table in the stern cabin"),
+            (TV + "shell_rose_1m5.jpg", "rose", "The brass compass rose in the floor"),
+            (TV + "wood_stair_3m.jpg", "stair", "The stair to the cabin"),
+            (TV + "shell_hall_apse_4m.jpg", "apse", "The apse"),
+            (TV + "shell_vault_room.jpg", "vault", "A vaulted back room"),
         ]}],
     },
     {
@@ -314,7 +383,11 @@ PROJECTS = [
         "card": "A 12 m armed sailing boat with four cannons, a cabin and a hold. Now with damage.",
         "lead": "A 12 m armed sloop of about 1700: gaff mainsail and jib, four 4-pounders, a cabin under the quarterdeck and a cargo hold. She can be shot up, dismasted and broken apart.",
         "cover": "helm", "aspect": "aspect-[4/3]",
-        "groups": [{"name": "Under sail", "pics": [
+        "groups": [{"name": "Sailing in the game", "sub": "In-engine: the wind in her sails and the water she drags along her sides", "pics": [
+            (S26 + "shallop_reach_abeam.png", "game-reach", "On a reach"),
+            (S26 + "shallop_reach_helm.png", "game-helm", "Crew at the tiller"),
+            (S26 + "shallop_reach_above.png", "game-above", "From above"),
+        ]}, {"name": "Under sail", "pics": [
             (SH + "hero.jpg", "hero", "From the port bow"),
             (SH + "hero_quarter.jpg", "quarter", "From the starboard quarter"),
             (SH + "stern_close.jpg", "stern", "Stern windows and rudder"),
