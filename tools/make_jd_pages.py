@@ -31,6 +31,9 @@ S2611 = QA + "site_2611/"
 TVQ = QA + "tavern/"
 OH = "docs/environment/outer_harbour/"
 OHA = "art/environment/harbour/out/"
+S2711 = QA + "site_2711/"
+TVR = "art/environment/starter_tavern/out/rework/"
+DQ = QA + "distillery/"
 
 
 def weapon(folder, slug, name, text, *closeups):
@@ -88,30 +91,28 @@ PROJECTS = [
         ]}],
     },
     {
-        "slug": "distillery", "title": "The Distillery", "tag": "Rum still-house", "note": "Model renders",
+        "slug": "distillery", "title": "The Distillery", "tag": "Rum still-house", "note": "In-engine and model renders",
         "card": "A rum still-house for the clan house: copper pot stills on brick furnaces, casks and a lab bench.",
         "lead": "A timber and brick still-house for the clan house: two copper pot stills on brick furnaces, columns and worm tubs, casks on their stillages and a lab bench with its glass.",
         "cover": "still-house",
-        "groups": [{"name": "The still-house", "pics": [
-            (DS + "real/lab_wide_from_door.jpg", "still-house", "From the door: the stills, the gallery and the bench"),
-            (DS + "copper/cu_wide_from_door.jpg", "stills", "Two pot stills on their furnaces"),
-            (DS + "shell/shell_outside_wide.jpg", "outside", "The building"),
-        ]}, {"name": "Copper", "pics": [
+        "groups": [{"name": "The still-house", "sub": "In-engine", "pics": [
+            (DQ + "e1_dr_01_wide_door.png", "still-house", "From the door: the stills, the gallery and the bench"),
+            (DQ + "v4_dl_ridge_shaft.png", "north-wall", "Light from the ridge over the pipe ranks and the shelves"),
+        ]}, {"name": "Copper", "sub": "Model renders", "pics": [
             (DS + "copper/cu_stillB_1m5.jpg", "still-close", "A pot still and its column"),
             (DS + "copper/cu_verdigris_0m8.jpg", "rivets", "Riveted copper on the brick furnace"),
             (DS + "dense/dn_stillC_1m5.jpg", "third-still", "The third still between its furnaces"),
             (DS + "dense/dn_columnC_up.jpg", "pipe-ranks", "Columns and pipe ranks under the roof"),
             (DS + "dense/dn_chargers_1m5.jpg", "chargers", "Copper chargers on the gallery"),
             (DS + "dense/dn_tubC_1m.jpg", "worm", "The worm coiled in its tub"),
-            (DS + "dense/dn_northwall_2m.jpg", "north-wall", "Pipe ranks over the shelves of bottles"),
-        ]}, {"name": "Barrels", "pics": [
+        ]}, {"name": "Barrels", "sub": "Model renders", "pics": [
             (DS + "casks/casks_wall_2m.jpg", "cask-wall", "Casks stowed two high"),
             (DS + "casks/casks_tap_1m.jpg", "tap", "A tapped cask"),
             (DS + "casks/casks_kegs_stair_1m5.jpg", "kegs", "Kegs under the stair"),
             (DS + "casks/casks_cooper_1m5.jpg", "cooper", "The cooper's corner"),
             (DS + "casks/casks_vat_gallery_1m5.jpg", "vat", "A fermenting vat on the gallery"),
             (DS + "real/dn_east_1m5.jpg", "receiver", "Casks and the spirit receiver"),
-        ]}, {"name": "The lab", "pics": [
+        ]}, {"name": "The lab", "sub": "Model renders", "pics": [
             (DS + "lab/lab_bench_1m.jpg", "bench", "The master's bench"),
             (DS + "lab/lab_glass_0m6.jpg", "glass", "Flask and phials"),
             (DS + "lab/lab_retort_0m8.jpg", "retort", "The retort"),
@@ -234,18 +235,28 @@ PROJECTS = [
             (SI + "r3_landing_up.png", "landing", "Up from the landing"),
             (SI + "r3_headwall_foot.png", "peaks", "Under the limestone peaks"),
             (SI + "r3_horn_foot_ne.png", "rock-foot", "Limestone at the foot of a peak"),
+        ]}, {"name": "The tavern, reworked", "sub": "Model renders", "pics": [
+            (TV + "c2_sun_1m.jpg", "carving", "The carved sun on the taffrail"),
+            (S2711 + "tavern_triton.png", "triton", "A triton carved beside the sun"),
+            (S2711 + "tavern_band.png", "stern-gilt", "Gilt carving over the stern windows"),
+            (TV + "c2_column_1m.jpg", "stern-windows", "Leaded stern windows between twisted columns"),
+            (TV + "c2_quarter_1m5.jpg", "quarter", "The stern's quarter and its twisted column"),
+            (S2711 + "tavern_lanterns_day.png", "lanterns", "Great lanterns on the taffrail"),
+            (S2711 + "tavern_lantern_close.png", "lantern", "Leaded panes and the candle"),
+            (S2711 + "tavern_lanterns_dusk.png", "lanterns-dusk", "The lanterns at dusk"),
+            (S2711 + "tavern_bar_front.png", "bar", "The carved bar"),
+            (TVR + "barsection/kegs_1m.jpg", "kegs", "Kegs of arrack, rum and brandy under the counter"),
+            (S2711 + "tavern_bottles.png", "bottles", "Bottles on the shelves behind the bar"),
+            (S2711 + "tavern_wheel_slate.png", "slate", "A ship's wheel and the chalk slate"),
+            (TVR + "forecourt/fc_walk_1m.jpg", "flagstones", "Worn flagstones before the door"),
         ]}, {"name": "The tavern", "sub": "In-engine", "pics": [
             (TVQ + "t7_front_12m.png", "stern", "A galleon's stern over the door"),
             (TVQ + "t7_wide_quarter_20m.png", "tavern", "The stone hall, its tiled roof and the stern"),
             (TVQ + "t6_pier_head_to_tavern.png", "from-pier", "From the pier head"),
-            (TVQ + "t6_stern_gilt_sun_2m.png", "carving", "The gilt sun and sea serpents"),
-            (TVQ + "t6_stern_carving_2m.png", "stern-gilt", "Gilt carving over the stern windows"),
-            (TVQ + "t6_stern_windows_3m.png", "stern-windows", "Leaded stern windows between twisted columns"),
             (TVQ + "t6_column_head_1m5.png", "column-head", "The stern on its stone columns"),
         ]}, {"name": "Inside the tavern", "sub": "In-engine", "pics": [
             (TVQ + "t6_in_spawn_view.png", "hall", "The bar and the tun arch"),
             (TVQ + "t6_in_chandelier_2m.png", "chandelier", "The chandelier over the bar"),
-            (TVQ + "t6_in_bar_gilt_1m.png", "bar", "The carved bar"),
             (TVQ + "t6_in_ledge_gold_2m.png", "ledge-gold", "Gold on the ledge above the bar"),
             (TVQ + "t6_in_tuns_2m.png", "tuns", "The tuns behind the bar"),
             (TVQ + "t6_in_rose_down_1m5.png", "rose", "The brass compass rose in the floor"),
