@@ -119,6 +119,45 @@ PROJECTS = [
             ]},
         ],
     },
+    {
+        "slug": "captains-ledger", "title": "The Captain's Ledger", "tag": "Economy & clans",
+        "cover": ("Ledger/web/s02_dugout_refitted.png", (100, 60, 1720, 968)),
+        "card": "One book for a captain's affairs ashore: boats, the Crown's navy, banking, trading face to face, the smugglers, the harbour roll from Castaway to Pirate King, and your company.",
+        "lead": "Every harbour place keeps a page of the captain's ledger, a 1500s account book with silk ribbons, wax seals and hand-drawn capitals; press L to open it anywhere.",
+        "note": "In the running game",
+        "groups": [
+            {"name": "The ledger's pages", "sub": "Boats, the navy, the bank, trading, the smugglers and the harbour roll", "pics": [
+                ("Ledger/web/l00_ledger_anywhere_harbour_roll.png", "harbour-roll", "Opened anywhere with L: the harbour roll"),
+                ("Ledger/web/s02_dugout_refitted.png", "slipway", "Carrow's Slipway: buy, refit and sell boats"),
+                ("Ledger/web/s04_longboat_sold_back.png", "sold-back", "A boat sold back to the shipwright"),
+                ("Ledger/web/s03_dugout_afloat_at_the_jetty.png", "afloat", "The Kestrel put in the water at the jetty"),
+                ("Ledger/web/a02_enlisted_and_paid.png", "admiralty", "The Admiralty: the navy's ranks and wages"),
+                ("Ledger/web/n00_clap_in_irons_prompt.png", "clap-in-irons", "A wanted captain clapped in irons"),
+                ("Ledger/web/n02_bribe_offered.png", "bribe-offered", "The arrest, as the officer sees it: a purse offered"),
+                ("Ledger/web/p01_purse_offered.png", "bribe-paid", "Held by the navy: a bribe paid from the account"),
+                ("Ledger/web/b01_counting_house_open.png", "bank", "Vanderhaegen and Sons, the bank"),
+                ("Ledger/web/b03_letter_of_credit_right.png", "bill-of-exchange", "A bill of exchange to another captain"),
+                ("Ledger/web/x01_trade_sealed.png", "trade-sealed", "Trading face to face: both offers sealed"),
+                ("Ledger/web/x02_trade_done.png", "trade-done", "The trade shaken on"),
+                ("Ledger/web/k02_black_market_wanted.png", "smugglers", "The Shuttered Lantern: the smugglers"),
+                ("Ledger/web/r01_pirate_king.png", "pirate-king", "The harbour roll: Castaway to Pirate King"),
+            ]},
+            {"name": "Your company (clan)", "sub": "Founding a company, its articles, treasury, wars and chest", "pics": [
+                ("Ledger/web/c00_company_none.png", "company", "Founding a company"),
+                ("Ledger/web/c02_articles_and_ranks_right.png", "articles", "The articles: names and ranks"),
+                ("Ledger/web/c03_treasury_and_share_right.png", "treasury", "The treasury and the company's share"),
+                ("Ledger/web/c04_at_war_right.png", "war", "Letters of war"),
+                ("Ledger/web/c06_chest_right.png", "company-chest-page", "The company chest"),
+            ]},
+            {"name": "Where the ledger is kept", "sub": "The places in the harbour that keep a page of it", "pics": [
+                ("Ledger/web/w1_shipwright_yard.png", "shipwright-yard", "The shipwright's yard"),
+                ("Ledger/web/w2_admiralty_desk.png", "admiralty-desk", "The Admiralty's desk under the Crown's banners"),
+                ("Ledger/web/w3_black_market.png", "smugglers-lean-to", "The smugglers' lean-to"),
+                ("Ledger/web/w4_counting_house.png", "bank-table", "The bank's table in the inn"),
+                ("Ledger/web/w5_company_chest.png", "company-chest", "The company chest"),
+            ]},
+        ],
+    },
 ]
 
 FOOTER = '<footer class="mx-auto w-full max-w-5xl px-4 sm:px-6 pb-10 text-xs text-sea-500">WarshipX &middot; BlackWire Game Studio</footer>'
@@ -196,9 +235,11 @@ def url(p, pic):
 def shot(p, pic, cap):
     w, h = sizes[(p["slug"], pic)]
     u = url(p, pic)
+    # a picture that is not 16:9 (a crop to one page of the ledger) is shown whole in its frame, not cut to fill it
+    fit = "object-cover" if abs(w / h - 16 / 9) < 0.03 else "object-contain"
     return (
         f'<a href="{u}" class="shot group relative block overflow-hidden rounded-xl border border-white/10 bg-ink-900 aspect-[16/9]">'
-        f'<img src="{u}" alt="{e(p["title"] + ": " + cap)}" loading="lazy" width="{w}" height="{h}" class="absolute inset-0 h-full w-full object-cover">'
+        f'<img src="{u}" alt="{e(p["title"] + ": " + cap)}" loading="lazy" width="{w}" height="{h}" class="absolute inset-0 h-full w-full {fit}">'
         '<span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-3 pb-2 pt-8 text-xs font-medium text-white sm:text-sm">'
         f"{e(cap)}</span></a>"
     )
