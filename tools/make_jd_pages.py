@@ -35,6 +35,7 @@ TVR = "art/environment/starter_tavern/out/rework/"
 DQ = QA + "distillery/"
 GG = QA + "great_gate/"
 OHQ = QA + "outer_harbour/"
+FS = "docs/ships/flagship/look/"
 
 
 def weapon(folder, slug, name, text, *closeups):
@@ -325,6 +326,24 @@ PROJECTS = [
             (QA + "sea_site/basin.png", "harbour", "Calm inside the clan house harbour"),
             (QA + "sea_site/clan_air.png", "clan-air", "The clan house and its islets"),
             (QA + "sea_site/shack_air.png", "shack-air", "The shack's island and its reef"),
+        ]}],
+    },
+    {
+        "slug": "flagship", "title": "The Flagship", "tag": "62 m, iron-plated first-rate", "note": "Blender renders",
+        "card": "The biggest ship in the game: a three-decked first-rate plated in riveted iron, with a ram, spiked sides, chain and dark sails.",
+        "lead": "A first-rate of about 1800, a tenth bigger each way than the great three-deckers of her day: 62 m on the gundeck, 17 m in the beam, four tiers of gun ports and three masts under dark canvas. Her bow, sides and stern are plated in riveted iron over the oak, with a ram at the waterline, spikes and chain along her sides, plated port lids, armoured tops and a shuttered stern.",
+        "cover": "hero",
+        "groups": [{"name": "At sea", "pics": [
+            (FS + "ship_hero.png", "hero", "From off the starboard bow"),
+            (FS + "ship_sail.png", "under-sail", "Under sail"),
+            (FS + "ship_bowlow.png", "bow", "Under her bow, from the water"),
+            (FS + "ship_stern.png", "stern", "The plated, shuttered stern from the starboard quarter"),
+            (FS + "ship_side.png", "beam", "Her whole side"),
+        ]}, {"name": "The iron", "pics": [
+            (FS + "ship_side2m.png", "plating", "Riveted plates and port lids, two metres off her side"),
+            (FS + "ship_ram.png", "ram", "The ram at her stem"),
+        ]}, {"name": "On deck", "pics": [
+            (FS + "ship_deck.png", "deck", "Forward from the quarterdeck"),
         ]}],
     },
     {
