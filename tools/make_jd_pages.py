@@ -30,10 +30,11 @@ DS = "docs/environment/distillery/"
 S2611 = QA + "site_2611/"
 TVQ = QA + "tavern/"
 OH = "docs/environment/outer_harbour/"
-OHA = "art/environment/harbour/out/"
 S2711 = QA + "site_2711/"
 TVR = "art/environment/starter_tavern/out/rework/"
 DQ = QA + "distillery/"
+GG = QA + "great_gate/"
+OHQ = QA + "outer_harbour/"
 
 
 def weapon(folder, slug, name, text, *closeups):
@@ -45,7 +46,7 @@ def weapon(folder, slug, name, text, *closeups):
 
 PROJECTS = [
     {
-        "slug": "clan-house", "title": "Clan House", "tag": "Pirate fort", "note": "In-engine",
+        "slug": "clan-house", "title": "Clan House", "tag": "Pirate fort", "note": "In-engine and model renders",
         "card": "The pirate fort for the clans: harbour, gun towers, hall and mountain, and an outer harbour for big ships.",
         "lead": "A palisaded pirate fort round its own harbour, with the clan hall, stone gun towers and a limestone peak behind it, and a walled outer harbour where big ships can lie.",
         "cover": "wide-gate-sea",
@@ -56,12 +57,16 @@ PROJECTS = [
             (FE + "after_ew_A_door_3m.png", "wide-gate-tower-door", "A gate tower's door in its new place"),
             (FE + "after_ew_A_walk_10m.png", "wide-gate-walk", "Between the watchtower and the gate tower"),
             (FE + "after_ew_A_pal_in_3m.png", "wide-gate-palisade", "The palisade meets the tower"),
-        ]}, {"name": "The outer harbour", "sub": "Model renders", "pics": [
-            (OH + "oh_sea_gate_60m.jpg", "harbour-gate", "The sea gate between the two mole heads"),
-            (OH + "oh_deck_quay_60m.jpg", "harbour-quay", "The long quay wall across the harbour"),
+        ]}, {"name": "The outer harbour", "sub": "In-engine", "pics": [
+            (GG + "pie2_shut_air.png", "harbour-gate", "The outer harbour, its great gate shut"),
+            (GG + "pie2_open_air.png", "harbour-gate-open", "The great gate's two leaves swung open"),
+            (GG + "pie2_shut_boat_sea_30m.png", "harbour-gate-sea", "The shut gate from the sea"),
+            (OHQ + "after_oh_deck_quay_N_60m.png", "harbour-quay", "The long quay wall across the harbour"),
+            (OHQ + "after_oh_walk_eye.png", "harbour-mole", "Along the top of a mole"),
+            (OHQ + "after_oh_boat_stairs_N_2m.png", "harbour-stairs", "Boat stairs in the quay wall"),
+            (OHQ + "after_oh_quay_fender_1m5.png", "harbour-waterline", "Timber fenders and weed at the waterline"),
+        ]}, {"name": "Outer harbour details", "sub": "Model renders", "pics": [
             (OH + "oh_head_corner_boat_2m.jpg", "harbour-head", "A mole head's corner, from a boat"),
-            (OH + "oh_lane_corner_1m5.jpg", "harbour-waterline", "Dressed stone and weed at the waterline"),
-            (OHA + "oh_boat_stairs_2m.jpg", "harbour-stairs", "Boat stairs in the quay wall"),
         ]}, {"name": "The yard and the towers", "sub": "The new mountain rock, the stone gun towers, real grass and the tower doors", "pics": [
             (QA + "grass_islands/after_fort_meadow.png", "new-meadow", "Greener grass under the peak"),
             (QA + "fort_towers/after4_tw_A_door_3m.png", "new-tower-door", "A gate tower's door in the new stonework"),
@@ -96,13 +101,14 @@ PROJECTS = [
         "lead": "A timber and brick still-house for the clan house: two copper pot stills on brick furnaces, columns and worm tubs, casks on their stillages and a lab bench with its glass.",
         "cover": "still-house",
         "groups": [{"name": "The still-house", "sub": "In-engine", "pics": [
-            (DQ + "e1_dr_01_wide_door.png", "still-house", "From the door: the stills, the gallery and the bench"),
-            (DQ + "v4_dl_ridge_shaft.png", "north-wall", "Light from the ridge over the pipe ranks and the shelves"),
+            (DQ + "e7_dr_01_wide_door.png", "still-house", "From the door: the stills, the gallery and the bench"),
+            (DQ + "e5_dr_01b_wide_picture.png", "still-close", "Pot stills and their columns"),
+            (DQ + "e6_dl_north_wall_wide.png", "north-wall", "Daylight from the windows over the pipe ranks"),
+            (DQ + "e6_dl_lantern_1m.png", "lantern", "A glazed lantern among the pipes"),
+            (DQ + "e7_dl_board_1m5.png", "board", "The chalk board in the steam"),
         ]}, {"name": "Copper", "sub": "Model renders", "pics": [
-            (DS + "copper/cu_stillB_1m5.jpg", "still-close", "A pot still and its column"),
             (DS + "copper/cu_verdigris_0m8.jpg", "rivets", "Riveted copper on the brick furnace"),
             (DS + "dense/dn_stillC_1m5.jpg", "third-still", "The third still between its furnaces"),
-            (DS + "dense/dn_columnC_up.jpg", "pipe-ranks", "Columns and pipe ranks under the roof"),
             (DS + "dense/dn_chargers_1m5.jpg", "chargers", "Copper chargers on the gallery"),
             (DS + "dense/dn_tubC_1m.jpg", "worm", "The worm coiled in its tub"),
         ]}, {"name": "Barrels", "sub": "Model renders", "pics": [
@@ -118,7 +124,6 @@ PROJECTS = [
             (DS + "lab/lab_retort_0m8.jpg", "retort", "The retort"),
             (DS + "lab/lab_book_0m8.jpg", "book", "The book of drawings"),
             (DS + "lab/lab_shelf_1m.jpg", "shelf", "Shelves of bottles"),
-            (DS + "lab/lab_board_2m.jpg", "board", "The chalk board"),
             (DS + "lab/lab_proving_1m.jpg", "proving", "The proving bench"),
         ]}],
     },
@@ -226,7 +231,7 @@ PROJECTS = [
         "lead": "The island where every new player arrives: limestone peaks over the jungle, a sheltered bay with a white beach and a timber pier, and an old stone tavern with a galleon's stern built over its door, a bar and gaming tables inside.",
         "cover": "bay",
         "groups": [{"name": "The island", "sub": "In-engine", "pics": [
-            (S2611 + "island_arrival.png", "bay", "Coming into the bay"),
+            (SI + "r5_arrival.png", "bay", "Coming into the bay"),
             (S2611 + "island_aerial.png", "aerial", "The island from the air"),
             (S2611 + "island_bay_air.png", "bay-above", "The bay, the pier and the tavern from above"),
             (S2611 + "island_pier.png", "pier", "The pier and the tavern"),
@@ -235,30 +240,25 @@ PROJECTS = [
             (SI + "r3_landing_up.png", "landing", "Up from the landing"),
             (SI + "r3_headwall_foot.png", "peaks", "Under the limestone peaks"),
             (SI + "r3_horn_foot_ne.png", "rock-foot", "Limestone at the foot of a peak"),
-        ]}, {"name": "The tavern, reworked", "sub": "Model renders", "pics": [
-            (TV + "c2_sun_1m.jpg", "carving", "The carved sun on the taffrail"),
-            (S2711 + "tavern_triton.png", "triton", "A triton carved beside the sun"),
-            (S2711 + "tavern_band.png", "stern-gilt", "Gilt carving over the stern windows"),
-            (TV + "c2_column_1m.jpg", "stern-windows", "Leaded stern windows between twisted columns"),
-            (TV + "c2_quarter_1m5.jpg", "quarter", "The stern's quarter and its twisted column"),
-            (S2711 + "tavern_lanterns_day.png", "lanterns", "Great lanterns on the taffrail"),
-            (S2711 + "tavern_lantern_close.png", "lantern", "Leaded panes and the candle"),
-            (S2711 + "tavern_lanterns_dusk.png", "lanterns-dusk", "The lanterns at dusk"),
-            (S2711 + "tavern_bar_front.png", "bar", "The carved bar"),
-            (TVR + "barsection/kegs_1m.jpg", "kegs", "Kegs of arrack, rum and brandy under the counter"),
-            (S2711 + "tavern_bottles.png", "bottles", "Bottles on the shelves behind the bar"),
-            (S2711 + "tavern_wheel_slate.png", "slate", "A ship's wheel and the chalk slate"),
-            (TVR + "forecourt/fc_walk_1m.jpg", "flagstones", "Worn flagstones before the door"),
+            (SI + "r5_weather_close.png", "wet-rock", "Wet rock at the waterline on the weather side"),
+            (SI + "r3_cove_south.png", "south-cove", "A cove on the south shore"),
         ]}, {"name": "The tavern", "sub": "In-engine", "pics": [
-            (TVQ + "t7_front_12m.png", "stern", "A galleon's stern over the door"),
-            (TVQ + "t7_wide_quarter_20m.png", "tavern", "The stone hall, its tiled roof and the stern"),
-            (TVQ + "t6_pier_head_to_tavern.png", "from-pier", "From the pier head"),
-            (TVQ + "t6_column_head_1m5.png", "column-head", "The stern on its stone columns"),
+            (TVQ + "e14_front_12m.png", "stern", "A galleon's stern over the door"),
+            (TVQ + "e13c_gold_jd_3m.png", "stern-gilt", "The carved stern top and its great lanterns"),
+            (TVQ + "e13c_gold_jd_1m.png", "carving", "The carved sun on the taffrail"),
+            (TVQ + "e13c_triton_head_stbd_1m.png", "triton", "A bearded triton reaching for the sun"),
+            (TVQ + "e13_term_foot_port_2m.png", "quarter", "A carved sea god at the stern's corner"),
+            (TVQ + "e13_term_foot_stbd_2m.png", "column-head", "The stern on its stone columns"),
+            (TVQ + "e14_wide_quarter_20m.png", "tavern", "The stone hall, its tiled roof and the stern"),
+            (SI + "r3_fc_front.png", "approach", "The path up to the door"),
+            (TVQ + "e14_forecourt_2m.png", "flagstones", "Worn flagstones before the door"),
         ]}, {"name": "Inside the tavern", "sub": "In-engine", "pics": [
-            (TVQ + "t6_in_spawn_view.png", "hall", "The bar and the tun arch"),
+            (TVQ + "e12_in_spawn_view.png", "hall", "The bar and the tun arch"),
+            (TVQ + "e12_in_bar_1m.png", "bar", "The carved bar"),
+            (TVQ + "e10_in_backbar_2m.png", "slate", "The tuns, a ship's wheel and the chalk slate"),
+            (TVQ + "e10_in_tuns_2m.png", "tuns", "The tuns behind the bar"),
+            (TVQ + "e10k_in_ledge_gold_2m.png", "ledge-gold", "Gold on the ledge above the bar"),
             (TVQ + "t6_in_chandelier_2m.png", "chandelier", "The chandelier over the bar"),
-            (TVQ + "t6_in_ledge_gold_2m.png", "ledge-gold", "Gold on the ledge above the bar"),
-            (TVQ + "t6_in_tuns_2m.png", "tuns", "The tuns behind the bar"),
             (TVQ + "t6_in_rose_down_1m5.png", "rose", "The brass compass rose in the floor"),
             (TVQ + "t6_in_door_from_bar.png", "door", "The door and the bay, from the bar"),
             (TVQ + "t6_in_apse_4m.png", "apse", "The apse"),
@@ -268,6 +268,10 @@ PROJECTS = [
             (TVQ + "t6_in_cabin_3m.png", "cabin-wide", "The stern cabin"),
             (TVQ + "t6_in_cabin_windows_2m.png", "cabin", "The captain's table in the stern cabin"),
         ]}, {"name": "Tavern details", "sub": "Model renders", "pics": [
+            (S2711 + "tavern_lantern_close.png", "lantern", "Leaded panes and the candle"),
+            (S2711 + "tavern_lanterns_dusk.png", "lanterns-dusk", "The great lanterns at dusk"),
+            (TVR + "barsection/kegs_1m.jpg", "kegs", "Kegs of arrack, rum and brandy under the counter"),
+            (S2711 + "tavern_bottles.png", "bottles", "Bottles on the shelves behind the bar"),
             (TV + "inside_cards_biribi_2m.jpg", "cards", "Card tables"),
             (TV + "wood_stair_3m.jpg", "stair", "The stair to the cabin"),
             (TV + "p2_shell_jamb_1m.jpg", "jamb", "Worn stone at the door"),
