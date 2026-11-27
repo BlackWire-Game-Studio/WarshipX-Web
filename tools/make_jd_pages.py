@@ -36,6 +36,7 @@ DQ = QA + "distillery/"
 GG = QA + "great_gate/"
 OHQ = QA + "outer_harbour/"
 FS = "docs/ships/flagship/look/"
+FSU = QA + "flagship_ue/"
 
 
 def weapon(folder, slug, name, text, *closeups):
@@ -329,21 +330,29 @@ PROJECTS = [
         ]}],
     },
     {
-        "slug": "flagship", "title": "The Flagship", "tag": "62 m, iron-plated first-rate", "note": "Blender renders",
-        "card": "The biggest ship in the game: a three-decked first-rate plated in riveted iron, with a ram, spiked sides, chain and dark sails.",
-        "lead": "A first-rate of about 1800, a tenth bigger each way than the great three-deckers of her day: 62 m on the gundeck, 17 m in the beam, four tiers of gun ports and three masts under dark canvas. Her bow, sides and stern are plated in riveted iron over the oak, with a ram at the waterline, spikes and chain along her sides, plated port lids, armoured tops and a shuttered stern.",
+        "slug": "flagship", "title": "The Flagship", "tag": "62 m, iron-plated first-rate", "note": "In-engine",
+        "card": "The biggest ship in the game: a three-decked first-rate plated in riveted iron, with a ram, spiked sides, chain and dark sails. Now in the game, inside and out.",
+        "lead": "A first-rate of about 1800, a tenth bigger each way than the great three-deckers of her day: 62 m on the gundeck, 17 m in the beam, four tiers of gun ports and three masts under dark canvas. Her bow, sides and stern are plated in riveted iron over the oak, with a saw-toothed ram at the waterline, spikes and chain along her sides, plated port lids, armoured tops and a shuttered stern. Below, three lantern-lit gundecks, the galley, the great cabins, the orlop and the hold.",
         "cover": "hero",
-        "groups": [{"name": "At sea", "pics": [
-            (FS + "ship_hero.png", "hero", "From off the starboard bow"),
-            (FS + "ship_sail.png", "under-sail", "Under sail"),
-            (FS + "ship_bowlow.png", "bow", "Under her bow, from the water"),
-            (FS + "ship_stern.png", "stern", "The plated, shuttered stern from the starboard quarter"),
-            (FS + "ship_side.png", "beam", "Her whole side"),
-        ]}, {"name": "The iron", "pics": [
-            (FS + "ship_side2m.png", "plating", "Riveted plates and port lids, two metres off her side"),
-            (FS + "ship_ram.png", "ram", "The ram at her stem"),
-        ]}, {"name": "On deck", "pics": [
-            (FS + "ship_deck.png", "deck", "Forward from the quarterdeck"),
+        "groups": [{"name": "At sea", "sub": "In-engine", "pics": [
+            (FSU + "hero.png", "hero", "From off the starboard bow"),
+            (FSU + "side.png", "beam", "Her whole side"),
+            (FSU + "sail.png", "under-sail", "Under sail"),
+            (FSU + "bowlow.png", "bow", "Under her bow, from the water"),
+            (FSU + "stern.png", "stern", "The plated, shuttered stern"),
+        ]}, {"name": "The iron", "sub": "In-engine", "pics": [
+            (FSU + "ram.png", "ram", "The saw-toothed ram at her stem"),
+            (FSU + "side2m.png", "plating", "Riveted plate and a gun port, two metres off her side"),
+        ]}, {"name": "On deck", "sub": "In-engine", "pics": [
+            (FSU + "poop.png", "wheel", "The double wheel under the poop"),
+            (FSU + "deck.png", "deck", "Forward from the quarterdeck"),
+        ]}, {"name": "Below decks", "sub": "In-engine, lit by her own lanterns", "pics": [
+            (FSU + "in_galley.png", "galley", "The galley: iron stove, coppers and a brick hearth"),
+            (FSU + "in_lantern.png", "lanterns", "Forged lanterns on the lower gundeck"),
+            (FSU + "in_middle.png", "middle-gundeck", "The middle gundeck, by the capstan"),
+            (FSU + "in_lower.png", "lower-gundeck", "The lower gundeck"),
+            (FSU + "in_upper.png", "upper-gundeck", "The upper gundeck, looking forward to the waist"),
+            (FSU + "in_day.png", "day-cabin", "The admiral's day cabin"),
         ]}],
     },
     {
