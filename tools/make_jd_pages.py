@@ -516,8 +516,8 @@ PROJECTS = [
     },
     {
         "slug": "arsenal", "title": "The Arsenal", "tag": "Weapons, shields, cannons", "note": "Blender renders",
-        "card": "Seventeen pieces: legendary weapons and shields, sidearms and ship's cannons.",
-        "lead": "Seventeen pieces: nine legendary weapons, the Damascus sword, three legendary shields, two sidearms and two ship's cannons.",
+        "card": "Nineteen pieces: legendary weapons and shields, sidearms and ship's cannons.",
+        "lead": "Nineteen pieces: nine legendary weapons, the Damascus sword, three legendary shields, two sidearms and four ship's cannons.",
         "cover": "rex-buckler",
         "groups": [
             weapon("firearms/musket_sea_dragon", "sea-dragon-gun", "Sea Dragon long gun", "New. Legendary. A flintlock long gun in black walnut, dark steel and silver, with a sea dragon's head at the muzzle, 1.56 m.",
@@ -552,6 +552,10 @@ PROJECTS = [
                    ("close_lock.png", "The lock"), ("wide_lock.png", "Lock side")),
             weapon("axes/boarding", "boarding-axe", "Boarding axe", "Forged iron on an ash haft, 62 cm.",
                    ("close_head_a.png", "The head"), ("close_grip.png", "The grip")),
+            weapon("cannons/royal_42pdr", "cannon-42", "42-pounder cannon", "New. The heaviest gun in the arsenal: cast iron on a red truck carriage, 3.05 m barrel.",
+                   ("family.png", "The four guns side by side, by a 1.80 m staff"), ("close_muzzle.png", "The muzzle"), ("close_truck.png", "Truck and cheek")),
+            weapon("cannons/heavy_24pdr", "cannon-24", "24-pounder cannon", "New. A heavy gun on a red truck carriage, 2.9 m barrel.",
+                   ("close_breech.png", "The breech and its ring"), ("close_tread.png", "A worn truck")),
             weapon("cannons/great_12pdr", "cannon-12", "12-pounder cannon", "Cast iron on a red truck carriage, 2.2 m barrel.",
                    ("close_muzzle.png", "The muzzle"), ("close_truck.png", "Truck and cheek")),
             weapon("cannons/light_4pdr", "cannon-4", "4-pounder cannon", "The light gun on a timber carriage, 1.68 m barrel.",
