@@ -368,10 +368,12 @@ PROJECTS = [
             (FSU + "in_day.png", "day-cabin", "The admiral's day cabin"),
             (FSU + "in_captain.png", "captains-cabin", "The captain's cabin under the poop"),
             (FSU + "in_wardroom.png", "wardroom", "The wardroom and the officers' cabins"),
+            (FSU + "in_orlop.png", "orlop", "The orlop by lantern light"),
+            (FSU + "in_hold.png", "hold", "Down in the hold"),
         ]}],
     },
     {
-        "slug": "victory", "title": "The Victory", "tag": "57 m, 104 guns", "note": "Model renders",
+        "slug": "victory", "title": "The Victory", "tag": "57 m, 104 guns", "note": "Model renders and in-engine",
         "card": "A 100-gun first-rate of about 1805: black and yellow sides, three gundecks of guns, flax sails. In the game.",
         "lead": "A three-decked ship of the line as they were about 1805: 57 m on the gundeck, 16 m in the beam, 104 guns from 32-pounders on the lower gundeck to carronades on the forecastle. Black sides with three bands of yellow ochre, port lids red inside, copper below the waterline, three tiers of glazed stern lights and a gilt shield at her head.",
         "cover": "hero",
@@ -385,6 +387,12 @@ PROJECTS = [
         ]}, {"name": "Her guns", "sub": "Model renders", "pics": [
             (PVG + "guns_row.png", "gun-row", "The lower gundeck: a row of 32-pounders"),
             (PVG + "guns_inport.png", "gun", "A 32-pounder run out at its port"),
+        ]}, {"name": "In the game", "sub": "In-engine", "pics": [
+            (VSU + "head.png", "game-head", "The head and its gilt shield"),
+            (VSU + "mizzen2m.png", "game-mizzen", "The mizzen channel and its deadeyes"),
+            (VSU + "gun_out2m.png", "game-gun-out", "A 32-pounder at its port, the lid triced up"),
+            (VSU + "port2m.png", "game-ports", "The lower gundeck's guns run out"),
+            (VSU + "sail_backlit.png", "game-backlit", "Against the sun"),
         ]}],
     },
     {
