@@ -370,11 +370,14 @@ PROJECTS = [
             (VSU + "side.png", "beam", "Her side from 60 m: three tiers of guns"),
             (VSU + "stern.png", "stern", "The stern and its three tiers of lights"),
             (VSU + "sail_backlit.png", "backlit", "Against the sun"),
+            (VSU + "topsail.png", "topsail", "The main topsail in a low sun: flax cloths, seams and reef points"),
         ]}, {"name": "Close up", "sub": "In-engine", "pics": [
             (VSU + "head.png", "head", "The head and its gilt shield"),
+            (VSU + "sternlights.png", "stern-lights", "The stern lights"),
         ]}, {"name": "On board", "sub": "In-engine", "pics": [
             (VSU + "quarterdeck.png", "quarterdeck", "The quarterdeck"),
             (VSU + "in_upper.png", "upper-gundeck", "The upper gundeck and its 12-pounders"),
+            (VSU + "in_lower.png", "lower-gundeck", "The lower gundeck: the 32-pounders"),
         ]}],
     },
     {
