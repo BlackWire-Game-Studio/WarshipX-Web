@@ -35,6 +35,9 @@ PSE = QA + "polish_1128/site_sea/"
 PBS = "out/qa/ships/brigantine/sails/"
 PVP = "out/qa/ships/victory/polish2/"
 PVG = "docs/ships/victory/look/"
+PFT = "out/qa/scenery/fort_timber/"
+PCL = "out/qa/scenery/clutter/"
+PCO = "out/qa/scenery/cloth/"
 OH = "docs/environment/outer_harbour/"
 S2711 = QA + "site_2711/"
 TVR = "art/environment/starter_tavern/out/rework/"
@@ -59,7 +62,21 @@ PROJECTS = [
         "card": "The pirate fort for the clans: harbour, gun towers, hall and mountain, and an outer harbour for big ships.",
         "lead": "A palisaded pirate fort round its own harbour, with the clan hall, stone gun towers and a limestone peak behind it, and a walled outer harbour where big ships can lie.",
         "cover": "wide-gate-sea",
-        "groups": [{"name": "The wider sea gate", "sub": "The gate now opens the full width of the harbour, so bigger ships can come in", "pics": [
+        "groups": [{"name": "Weathered timber", "sub": "Model renders: the palisade, quay and hall posts rebuilt as old wood", "pics": [
+            (PFT + "pal_run_8m.jpg", "timber-palisade", "The palisade: no two logs alike"),
+            (PFT + "pal_run_1m5.jpg", "timber-logs", "Axe-cut logs, lashings and iron dogs"),
+            (PFT + "pal_foot_1m.jpg", "timber-foot", "Rot and damp at the logs' feet"),
+            (PFT + "pal_top_1m.jpg", "timber-tops", "Bleached points and bird lime"),
+            (PFT + "quay_edge_2m.jpg", "timber-quay", "The quay's edge and its waterline"),
+            (PFT + "hall_post.jpg", "timber-hall", "Hewn posts under the hall's verandah"),
+        ]}, {"name": "Working clutter", "sub": "Model renders: gear for the yard, the moles and the docks", "pics": [
+            (PCL + "cargo_5m.jpg", "clutter-cargo", "Cargo under a tarpaulin, with its tally board"),
+            (PCL + "careen_5m.jpg", "clutter-careen", "A careening corner: tar pot, fire and trestles"),
+            (PCL + "cooper_5m.jpg", "clutter-cooper", "The cooper's corner"),
+            (PCL + "laundry_5m.jpg", "clutter-laundry", "A laundry line"),
+            (PCO + "sacks_wide_4m.jpg", "clutter-sacks", "Sacks of sugar"),
+            (PCO + "awning_4m.jpg", "clutter-awning", "A sagging awning, lashed at every corner"),
+        ]}, {"name": "The wider sea gate", "sub": "The gate now opens the full width of the harbour, so bigger ships can come in", "pics": [
             (S26 + "gate_sea.png", "wide-gate-sea", "The wider gate from the sea"),
             (S26 + "gate_air.png", "wide-gate-air", "The gate, the harbour and its towers from above"),
             (FE + "after_ew_gate_yard.png", "wide-gate-yard", "Looking out through the gate from the yard"),
@@ -90,13 +107,6 @@ PROJECTS = [
             (QA + "fort_contact/c1_hall_corner_front_s.png", "new-hall-porch", "The hall's porch"),
             (QA + "fort_contact/c2_beach_path_landing.png", "new-beach", "The beach under the palisade"),
             (QA + "fort_contact/c1_mountain_foot_s.png", "new-jungle", "Jungle at the mountain's foot"),
-        ]}, {"name": "The fort", "pics": [
-            (QA + "fort_shore/r3e_sb_above_30m.png", "shore-above", "Rocky shore and reef from above"),
-            (QA + "grass_real/final6_yard_30m.png", "yard-above", "Harbour, hall and yard"),
-            (QA + "grass_real/final6_yard_eye2.png", "hall-yard", "The clan hall and its yard"),
-            (QA + "fort_towers/after4_tw_C_eye_10m.png", "sea-bastion", "Stone gun bastion on the rocks"),
-            (QA + "fort_towers/after4_tw_A_eye_10m.png", "gate-tower", "Gate tower and palisade"),
-            (QA + "fort_kz_wt_platform_2m.png", "watchtower-view", "View from a watchtower"),
         ]}, {"name": "The mountain", "pics": [
             (QA + "fort_shore/r3e_mt_back_e.png", "mountain", "The peak, from the sea"),
             (QA + "fort_mountain/pairm_sunlit_se_after.jpg", "mountain-beach-v2", "Palms under the peak, new rock"),
@@ -190,13 +200,6 @@ PROJECTS = [
             (QA + "tp_v6/l7_h2_5_out.png", "hut-rack", "Pots on the rack, the lagoon outside"),
             (QA + "tp_v6/l7a_h1_3_left.png", "hut-room", "The big hut's room"),
             (QA + "tp_v6/hutb_01_1_inside_out.png", "hut-inside", "The lagoon from inside a hut"),
-        ]}, {"name": "First build", "sub": "The island and hall before the rebuild", "pics": [
-            (TP + "in_engine/slot_20nov/quay_fenders.png", "quay", "The quay and the hall"),
-            (TP + "in_engine/slot_20nov/pier_deck_edge_2m.png", "pier", "The long pier"),
-            (TP + "in_engine/slot_20nov/pier_under_deck.png", "pier-under", "Under the pier"),
-            (TP + "in_engine/tradingpost_docksign_3m.png", "sign", "The pier-head sign"),
-            (TP + "final_v5/tp_t_sellpile_stage4.jpg", "sell-pile", "The selling table, first render"),
-            (TP + "final_v5/tp_b_hall_banners.jpg", "banners", "Saint Seller banners"),
         ]}],
     },
     {
@@ -256,21 +259,14 @@ PROJECTS = [
             (PSI + "si_head1_boat.png", "head-rock", "A limestone head, its foot under clear water"),
             (PSI + "si_cove_boat.png", "cove-boat", "A cove from a boat"),
             (PSI + "si_weather.png", "weather-side", "The island from the weather side"),
-            (SI + "r3_headwall_foot.png", "peaks", "Under the limestone peaks"),
-            (SI + "r3_horn_foot_ne.png", "rock-foot", "Limestone at the foot of a peak"),
-            (SI + "r5_weather_close.png", "wet-rock", "Wet rock at the waterline on the weather side"),
-            (SI + "r3_cove_south.png", "south-cove", "A cove on the south shore"),
         ]}, {"name": "The tavern", "sub": "In-engine", "pics": [
             (PSI + "front_12m.png", "stern", "A galleon's stern over the door"),
             (PSI + "pl_under_stern.png", "stern-gilt", "Under the stern: the gilt, the sign and the laurel ports"),
             (PSI + "stern_windows_3m.png", "stern-lights", "The stern lights and the sign"),
             (PSI + "stern_taffrail_2m.png", "carving", "The carved sun on the taffrail, a triton either side"),
             (PSI + "triton_head_stbd_1m.png", "triton", "A bearded triton reaching for the sun"),
-            (TVQ + "e13_term_foot_port_2m.png", "quarter", "A carved sea god at the stern's corner"),
-            (TVQ + "e13_term_foot_stbd_2m.png", "column-head", "The stern on its stone columns"),
             (PSI + "wide_quarter_20m.png", "tavern", "The stone hall, its tiled roof and the stern"),
             (PSI + "pl_path_foot.png", "approach", "The path up to the door"),
-            (TVQ + "e14_forecourt_2m.png", "flagstones", "Worn flagstones before the door"),
         ]}, {"name": "Inside the tavern", "sub": "In-engine", "pics": [
             (PSI + "in_spawn_view.png", "hall", "The bar and the tun arch"),
             (PSI + "pl_bar_stool.png", "bar", "The carved bar"),
@@ -283,12 +279,8 @@ PROJECTS = [
             (PSI + "pl_tables.png", "tables", "The gaming tables"),
             (PSI + "in_card_1m5.png", "cards", "Cards, coin and a cup on worn crimson baize"),
             (PSI + "in_gallery_down.png", "gallery", "Down into the hall from the gallery"),
-            (TVQ + "t6_in_apse_4m.png", "apse", "The apse"),
-            (TVQ + "t4_in_wheel_1m5.png", "wheel", "The wheel of fortune"),
-            (TVQ + "t4_in_hazard_1m5.png", "hazard", "The dice table"),
             (TVQ + "t6_in_vault_gold_1m5.png", "vault", "Gold behind bars in the vaulted back room"),
             (PSI + "pl_cabin_table.png", "cabin-wide", "The stern cabin"),
-            (TVQ + "t6_in_cabin_windows_2m.png", "cabin", "The captain's table in the stern cabin"),
         ]}, {"name": "Tavern details", "sub": "Model renders", "pics": [
             (S2711 + "tavern_lantern_close.png", "lantern", "Leaded panes and the candle"),
             (S2711 + "tavern_lanterns_dusk.png", "lanterns-dusk", "The great lanterns at dusk"),
@@ -335,7 +327,7 @@ PROJECTS = [
         "slug": "sea", "title": "The Sea", "tag": "Waves and water", "note": "In-engine",
         "card": "A regular sea: long waves from one end, deep blue outside, turquoise over the reefs and calm water only inside the clan house harbour.",
         "lead": "A regular sea: long waves coming from one end, deep blue outside and turquoise over the reefs, a lagoon that moves, and calm water only inside the clan house harbour.",
-        "cover": "open-up",
+        "cover": "bed-air",
         "groups": [{"name": "The sea bed", "sub": "In-engine: colour by depth, rippled sand, reef flats and rock under clear water", "pics": [
             (PSE + "sb_st_air.png", "bed-air", "An island from the air: turquoise shallows, the deep lane into the bay"),
             (PSE + "sb_st_boat.png", "bed-bay", "Coming into the bay over the blue of its deep basin"),
@@ -346,17 +338,8 @@ PROJECTS = [
             (PSE + "sb_sh_motu.png", "bed-beach", "Clear water running up a beach"),
             (PSE + "sb_st_weather.png", "bed-weather", "Deep blue on the weather side"),
             (PSE + "sb_open.png", "bed-open", "The open sea"),
-        ]}, {"name": "Open water", "pics": [
-            (QA + "sea_site/open_up.png", "open-up", "Long waves from the east"),
-            (QA + "sea_site/open_across.png", "open-across", "Across the waves"),
-            (QA + "sea_site/off_saint_seller.png", "off-saint-seller", "Off Saint Seller"),
-            (QA + "sea_site/gate.png", "outside-gate", "Outside the clan house gate"),
         ]}, {"name": "At the islands", "pics": [
             (PSE + "sb_ss_lagoon.png", "lagoon", "The lagoon from Saint Seller's pier"),
-            (QA + "sea_site/store_beach.png", "store-beach", "The water by the store"),
-            (QA + "sea_site/basin.png", "harbour", "Calm inside the clan house harbour"),
-            (QA + "sea_site/clan_air.png", "clan-air", "The clan house and its islets"),
-            (QA + "sea_site/shack_air.png", "shack-air", "The shack's island and its reef"),
         ]}],
     },
     {
@@ -371,7 +354,6 @@ PROJECTS = [
             (FSU + "bowlow.png", "bow", "Under her bow, from the water"),
             (FSU + "stern.png", "stern", "The plated, shuttered stern"),
             (FSU + "sail_backlit.png", "backlit", "Against the sun, the light coming through her canvas"),
-            (FSU + "topsail.png", "topsail", "The main topsail: sewn cloths, a reef band and patches"),
         ]}, {"name": "The iron", "sub": "In-engine", "pics": [
             (FSU + "ram.png", "ram", "The saw-toothed ram at her stem"),
             (FSU + "side2m.png", "plating", "Riveted plate and a gun port, two metres off her side"),
@@ -383,7 +365,6 @@ PROJECTS = [
             (FSU + "in_lantern.png", "lanterns", "Forged lanterns on the lower gundeck"),
             (FSU + "in_middle.png", "middle-gundeck", "The middle gundeck, by the capstan"),
             (FSU + "in_lower.png", "lower-gundeck", "The lower gundeck"),
-            (FSU + "in_upper.png", "upper-gundeck", "The upper gundeck, looking forward to the waist"),
             (FSU + "in_day.png", "day-cabin", "The admiral's day cabin"),
             (FSU + "in_captain.png", "captains-cabin", "The captain's cabin under the poop"),
             (FSU + "in_wardroom.png", "wardroom", "The wardroom and the officers' cabins"),
@@ -410,7 +391,7 @@ PROJECTS = [
         "slug": "brigantine", "title": "The Brigantine", "tag": "25 m, twelve guns", "note": "Blender renders",
         "card": "A two-masted brigantine with a ship's wheel, nine sails, twelve cannons and a gilded sea-serpent at her bow. Now with damage.",
         "lead": "A 25 m brigantine of about 1720-1740: two masts with square sails on both, a big gaff mainsail and three sails at the bow, twelve 12-pounders, a ship's wheel on the raised quarterdeck, a great cabin with five stern windows, a powder room, a cargo hold and crew quarters with a galley. She can be shot up, dismasted and broken apart.",
-        "cover": "hero", "aspect": "aspect-[4/3]",
+        "cover": "sails-abeam", "aspect": "aspect-[4/3]",
         "groups": [{"name": "Her new sails", "sub": "Model renders: bleached flax, sewn cloth by cloth", "pics": [
             (PBS + "abeam40.jpg", "sails-abeam", "All nine sails set"),
             (PBS + "against_light.jpg", "sails-sun", "The sun through the flax"),
@@ -419,14 +400,9 @@ PROJECTS = [
             (PBS + "reefed.jpg", "sails-reef", "One reef in the mainsail"),
             (PBS + "furled.jpg", "sails-furled", "Every sail furled on its yard"),
         ]}, {"name": "Under sail", "pics": [
-            (BR + "hero.jpg", "hero", "From the port bow"),
-            (BR + "hero_quarter.jpg", "quarter", "From the starboard quarter"),
-            (BR + "profile.jpg", "profile", "Her full sail plan"),
             (BR + "stern_close.jpg", "stern", "Five stern windows under two carved sea-serpents"),
             (BR + "bow.jpg", "bow", "The sea-serpent figurehead"),
             (BR + "waterline.jpg", "waterline", "Gun ports in the yellow band"),
-            (BR + "stern.jpg", "astern", "From astern"),
-            (BR + "masthead.jpg", "masthead", "Looking down from the main masthead"),
         ]}, {"name": "The wheel", "sub": "She steers by a ship's wheel; the tiller is below deck, worked by ropes from the wheel", "pics": [
             (BR + "wheel.jpg", "wheel", "The ship's wheel and the compass box"),
             (BR + "helm.jpg", "helm", "What the helmsman sees"),
@@ -437,7 +413,6 @@ PROJECTS = [
             (BR + "foredeck.jpg", "foredeck", "The windlass and the galley chimney"),
             (BR + "mastfoot_fore.jpg", "mastfoot-fore", "The foot of the fore mast"),
             (BR + "mastfoot_main.jpg", "mastfoot-main", "Pin rail and pumps at the main mast"),
-            (BR + "aloft.jpg", "aloft", "Up the fore mast"),
             (BR + "deck_plan.jpg", "deck-plan", "From straight above"),
         ]}, {"name": "Below", "pics": [
             (BR + "cabin_fwd.jpg", "cabin-fwd", "The great cabin"),
@@ -467,7 +442,7 @@ PROJECTS = [
         "slug": "sloop", "title": "The Sloop", "tag": "20 m, eight guns", "note": "In-engine and model renders",
         "card": "A Jamaica sloop with eight cannons, a great cabin, a hold and a tall raked rig. Now with damage.",
         "lead": "A 19.8 m Jamaica sloop of about 1710: low and raked, one tall mast, eight 4-pounders, a great cabin under the quarterdeck, a cargo hold and a crew space forward. She can be shot up, dismasted and broken apart.",
-        "cover": "quarter", "aspect": "aspect-[4/3]",
+        "cover": "sails-abeam", "aspect": "aspect-[4/3]",
         "groups": [{"name": "Her new sails", "sub": "In-engine: tanned canvas, sewn cloth by cloth", "pics": [
             (PSS + "sloop/abeam_30m.png", "sails-abeam", "All sail on a beam reach"),
             (PSS + "sloop/against_sun_30m.png", "sails-sun", "The sun through the canvas"),
@@ -479,14 +454,8 @@ PROJECTS = [
             (PSS + "sloop/handed_30m.png", "sails-handed", "All sail handed"),
             (PSS + "sloop/handed_boom_2m5.png", "sails-furled", "The mainsail furled on its boom"),
         ]}, {"name": "Under sail", "pics": [
-            (SL + "hero.jpg", "hero", "From the port bow"),
-            (SL + "hero_quarter.jpg", "quarter", "From the starboard quarter"),
-            (SL + "profile.jpg", "profile", "Her full sail plan"),
             (SL + "waterline.jpg", "waterline", "Guns and chainplates"),
             (SL + "stern_close.jpg", "stern", "Stern windows and lanterns"),
-            (SL + "masthead.jpg", "masthead", "Square topsail at the masthead"),
-            (SL + "bow.jpg", "bow", "Head on"),
-            (SL + "stern.jpg", "astern", "From astern"),
         ]}, {"name": "On deck", "pics": [
             (SL + "guns.jpg", "guns", "The gun deck"),
             (SL + "helm.jpg", "helm", "From the helm"),
@@ -494,7 +463,6 @@ PROJECTS = [
             (SL + "mastfoot.jpg", "mastfoot", "Pin rail at the mast's foot"),
             (SL + "anchor.jpg", "anchor", "The anchor, catted on the bow"),
             (SL + "foredeck.jpg", "foredeck", "The windlass"),
-            (SL + "aloft.jpg", "aloft", "Looking up the mast"),
             (SL + "deck_plan.jpg", "deck-plan", "From straight above"),
         ]}, {"name": "Below", "pics": [
             (SL + "cabin.jpg", "cabin", "The great cabin"),
@@ -528,13 +496,7 @@ PROJECTS = [
             (PSS + "shallop/quarter_20m.png", "sails-quarter", "From her lee quarter"),
             (PSS + "shallop/helm.png", "sails-helm", "Up the mainsail from the helm"),
             (PSS + "shallop/foot_1m5.png", "sails-foot", "The mainsail's foot: weave, seams and a patch"),
-        ]}, {"name": "Sailing in the game", "sub": "In-engine: the wind in her sails and the water she drags along her sides", "pics": [
-            (S26 + "shallop_reach_abeam.png", "game-reach", "On a reach"),
-            (S26 + "shallop_reach_helm.png", "game-helm", "Crew at the tiller"),
-            (S26 + "shallop_reach_above.png", "game-above", "From above"),
         ]}, {"name": "Under sail", "pics": [
-            (SH + "hero.jpg", "hero", "From the port bow"),
-            (SH + "hero_quarter.jpg", "quarter", "From the starboard quarter"),
             (SH + "stern_close.jpg", "stern", "Stern windows and rudder"),
             (SH + "waterline.jpg", "waterline", "Guns and chainplates"),
         ]}, {"name": "On deck and below", "pics": [
