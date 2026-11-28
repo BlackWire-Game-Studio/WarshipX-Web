@@ -33,6 +33,8 @@ PSI = QA + "polish_1128/site_island/"
 PSS = QA + "polish_1128/site_sails/"
 PSE = QA + "polish_1128/site_sea/"
 PBS = "out/qa/ships/brigantine/sails/"
+PVP = "out/qa/ships/victory/polish2/"
+PVG = "docs/ships/victory/look/"
 OH = "docs/environment/outer_harbour/"
 S2711 = QA + "site_2711/"
 TVR = "art/environment/starter_tavern/out/rework/"
@@ -388,24 +390,20 @@ PROJECTS = [
         ]}],
     },
     {
-        "slug": "victory", "title": "The Victory", "tag": "57 m, 104 guns", "note": "In-engine",
+        "slug": "victory", "title": "The Victory", "tag": "57 m, 104 guns", "note": "Model renders",
         "card": "A 100-gun first-rate of about 1805: black and yellow sides, three gundecks of guns, flax sails. In the game.",
         "lead": "A three-decked ship of the line as they were about 1805: 57 m on the gundeck, 16 m in the beam, 104 guns from 32-pounders on the lower gundeck to carronades on the forecastle. Black sides with three bands of yellow ochre, port lids red inside, copper below the waterline, three tiers of glazed stern lights and a gilt shield at her head.",
         "cover": "hero",
-        "groups": [{"name": "At sea", "sub": "In-engine", "pics": [
-            (VSU + "hero.png", "hero", "From off the starboard bow"),
-            (VSU + "side.png", "beam", "Her side from 60 m: three tiers of guns"),
-            (VSU + "stern.png", "stern", "The stern and its three tiers of lights"),
-            (VSU + "sail_backlit.png", "backlit", "Against the sun"),
-            (VSU + "topsail.png", "topsail", "The main topsail in a low sun: flax cloths, seams and reef points"),
-        ]}, {"name": "Close up", "sub": "In-engine", "pics": [
-            (VSU + "head.png", "head", "The head and its gilt shield"),
-            (VSU + "sternlights.png", "stern-lights", "The stern lights"),
-        ]}, {"name": "On board", "sub": "In-engine", "pics": [
-            (VSU + "quarterdeck.png", "quarterdeck", "The quarterdeck"),
-            (VSU + "in_upper.png", "upper-gundeck", "The upper gundeck and its 12-pounders"),
-            (VSU + "in_lower.png", "lower-gundeck", "The lower gundeck: the 32-pounders"),
-            (VSU + "gun_inboard.png", "gun", "A 32-pounder at its port: carriage, breeching and tackles"),
+        "groups": [{"name": "Hull and rig", "sub": "Model renders", "pics": [
+            (PVP + "p2_bowq.jpg", "hero", "From off the bow, all sail set"),
+            (PVP + "p2_sternq.jpg", "stern", "From off her stern quarter"),
+            (PVP + "p2_head3m.jpg", "head", "The head: the gammoning through its slot and round the bowsprit"),
+            (PVP + "p2_mizzen2m.jpg", "mizzen", "The mizzen channel: deadeyes, lanyards and chain plates"),
+            (PVP + "p2_sheave2m.jpg", "sheave", "A sheet led in through the side over its roller"),
+            (PVP + "p2_netting15.jpg", "nettings", "Hammocks lashed in the nettings along the rail"),
+        ]}, {"name": "Her guns", "sub": "Model renders", "pics": [
+            (PVG + "guns_row.png", "gun-row", "The lower gundeck: a row of 32-pounders"),
+            (PVG + "guns_inport.png", "gun", "A 32-pounder run out at its port"),
         ]}],
     },
     {
