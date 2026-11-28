@@ -30,6 +30,7 @@ DS = "docs/environment/distillery/"
 S2611 = QA + "site_2611/"
 TVQ = QA + "tavern/"
 PSI = QA + "polish_1128/site_island/"
+PSS = QA + "polish_1128/site_sails/"
 OH = "docs/environment/outer_harbour/"
 S2711 = QA + "site_2711/"
 TVR = "art/environment/starter_tavern/out/rework/"
@@ -440,11 +441,21 @@ PROJECTS = [
         ]}],
     },
     {
-        "slug": "sloop", "title": "The Sloop", "tag": "20 m, eight guns", "note": "Blender renders",
+        "slug": "sloop", "title": "The Sloop", "tag": "20 m, eight guns", "note": "In-engine and model renders",
         "card": "A Jamaica sloop with eight cannons, a great cabin, a hold and a tall raked rig. Now with damage.",
         "lead": "A 19.8 m Jamaica sloop of about 1710: low and raked, one tall mast, eight 4-pounders, a great cabin under the quarterdeck, a cargo hold and a crew space forward. She can be shot up, dismasted and broken apart.",
         "cover": "quarter", "aspect": "aspect-[4/3]",
-        "groups": [{"name": "Under sail", "pics": [
+        "groups": [{"name": "Her new sails", "sub": "In-engine: tanned canvas, sewn cloth by cloth", "pics": [
+            (PSS + "sloop/abeam_30m.png", "sails-abeam", "All sail on a beam reach"),
+            (PSS + "sloop/against_sun_30m.png", "sails-sun", "The sun through the canvas"),
+            (PSS + "sloop/quarter_20m.png", "sails-quarter", "From her lee quarter"),
+            (PSS + "sloop/helm.png", "sails-helm", "Up the mainsail from the helm"),
+            (PSS + "sloop/foot_1m5.png", "sails-foot", "The mainsail's foot: weave, seams and a patch"),
+            (PSS + "sloop/reef_30m.png", "sails-reef", "One reef in"),
+            (PSS + "sloop/torn_30m.png", "sails-torn", "Her mainsail torn by shot"),
+            (PSS + "sloop/handed_30m.png", "sails-handed", "All sail handed"),
+            (PSS + "sloop/handed_boom_2m5.png", "sails-furled", "The mainsail furled on its boom"),
+        ]}, {"name": "Under sail", "pics": [
             (SL + "hero.jpg", "hero", "From the port bow"),
             (SL + "hero_quarter.jpg", "quarter", "From the starboard quarter"),
             (SL + "profile.jpg", "profile", "Her full sail plan"),
@@ -484,11 +495,17 @@ PROJECTS = [
         ]}],
     },
     {
-        "slug": "shallop", "title": "The Shallop", "tag": "12 m sailing boat", "note": "Blender renders",
+        "slug": "shallop", "title": "The Shallop", "tag": "12 m sailing boat", "note": "In-engine and model renders",
         "card": "A 12 m armed sailing boat with four cannons, a cabin and a hold. Now with damage.",
         "lead": "A 12 m armed sloop of about 1700: gaff mainsail and jib, four 4-pounders, a cabin under the quarterdeck and a cargo hold. She can be shot up, dismasted and broken apart.",
         "cover": "helm", "aspect": "aspect-[4/3]",
-        "groups": [{"name": "Sailing in the game", "sub": "In-engine: the wind in her sails and the water she drags along her sides", "pics": [
+        "groups": [{"name": "Her new sails", "sub": "In-engine: bleached flax, sewn cloth by cloth", "pics": [
+            (PSS + "shallop/abeam_30m.png", "sails-abeam", "All sail on a beam reach"),
+            (PSS + "shallop/against_sun_30m.png", "sails-sun", "The sun through the flax"),
+            (PSS + "shallop/quarter_20m.png", "sails-quarter", "From her lee quarter"),
+            (PSS + "shallop/helm.png", "sails-helm", "Up the mainsail from the helm"),
+            (PSS + "shallop/foot_1m5.png", "sails-foot", "The mainsail's foot: weave, seams and a patch"),
+        ]}, {"name": "Sailing in the game", "sub": "In-engine: the wind in her sails and the water she drags along her sides", "pics": [
             (S26 + "shallop_reach_abeam.png", "game-reach", "On a reach"),
             (S26 + "shallop_reach_helm.png", "game-helm", "Crew at the tiller"),
             (S26 + "shallop_reach_above.png", "game-above", "From above"),
