@@ -36,6 +36,8 @@ PBS = "out/qa/ships/brigantine/sails/"
 PVP = "out/qa/ships/victory/polish2/"
 PVG = "docs/ships/victory/look/"
 PSH = QA + "polish_1128/site_stillhouse/"
+PSF = QA + "polish_1128/site_fort/"
+PV3 = "out/qa/ships/victory/polish3/"
 PP = QA + "polish_1128/"
 PHB = "out/qa/scenery/harbour/"
 PSK = "out/qa/scenery/shack/"
@@ -67,26 +69,54 @@ PROJECTS = [
         "slug": "clan-house", "title": "Clan House", "tag": "Pirate fort", "note": "In-engine and model renders",
         "card": "The pirate fort for the clans: harbour, gun towers, hall and mountain, and an outer harbour for big ships.",
         "lead": "A palisaded pirate fort round its own harbour, with the clan hall, stone gun towers and a limestone peak behind it, and a walled outer harbour where big ships can lie.",
-        "cover": "wide-gate-sea",
-        "groups": [{"name": "The distillery inside the clan house", "sub": "In-engine", "pics": [
-            (PP + "ft_r3/ft_wide_air_land.png", "still-air", "The clan house from the air: the hall, the brick still-house beside it, the basin and the moles"),
+        "cover": "fort-air",
+        "groups": [{"name": "The clan house", "sub": "In-engine", "pics": [
+            (PSF + "oh_air.png", "fort-air", "The fort, its basin and the outer harbour's two moles"),
+            (PSF + "sh_wide_sea_120m_s.png", "fort-sea-south", "From the south, over the rubble mound"),
+            (PSF + "sh_wide_sea_250m.png", "fort-sea-mouth", "The outer harbour's mouth from the open sea"),
+            (PSF + "mt_sea_300m.png", "fort-sea-far", "The island among its islets"),
+        ]}, {"name": "The distillery inside the clan house", "sub": "In-engine", "pics": [
+            (PSF + "ft_wide_air_land.png", "still-air", "From over the land: the hall, the brick still-house beside it, the basin and the moles"),
+            (PSF + "mt_yard_eye.png", "still-quay", "The hall and the still-house from the quay"),
             (PP + "site_stillhouse/dr_o_yard_10m.png", "still-yard", "The distillery in the yard, inside the palisade"),
-            (PP + "ft_r1/ft_palisade_s_8m.png", "still-palisade", "The distillery's roof over the weathered palisade"),
-        ]}, {"name": "The hall and the palisade, weathered", "sub": "In-engine", "pics": [
-            (PP + "ft_r3/ft_hall_wide.png", "hall-thatch", "The hall under its old reed thatch"),
-            (PP + "ft_r3/ft_wide_yard_hall.png", "hall-yard-new", "The hall and its verandahs from the yard"),
-            (PP + "ft_r2/ft_palisade_1m5.png", "palisade-close", "Axe-cut logs and their lashings, close up"),
-        ]}, {"name": "Harbour stonework", "sub": "Model renders: quarried armour stone and the paved mole tops", "pics": [
-            (PHB + "r5_armour_boat_10m.jpg", "armour-boat", "The rubble mound from a boat"),
-            (PHB + "r5_top_along.jpg", "mole-top", "Along a mole's paved top"),
-            (PHB + "r5_top_1m5.jpg", "mole-setts", "Worn setts, laid one by one"),
-        ]}, {"name": "Weathered timber", "sub": "Model renders: the palisade, quay and hall posts rebuilt as old wood", "pics": [
-            (PFT + "pal_run_8m.jpg", "timber-palisade", "The palisade: no two logs alike"),
-            (PFT + "pal_run_1m5.jpg", "timber-logs", "Axe-cut logs, lashings and iron dogs"),
-            (PFT + "pal_foot_1m.jpg", "timber-foot", "Rot and damp at the logs' feet"),
-            (PFT + "pal_top_1m.jpg", "timber-tops", "Bleached points and bird lime"),
-            (PFT + "quay_edge_2m.jpg", "timber-quay", "The quay's edge and its waterline"),
-            (PFT + "hall_post.jpg", "timber-hall", "Hewn posts under the hall's verandah"),
+            (PSF + "ft_palisade_s_8m.png", "still-palisade", "The distillery's roof over the weathered palisade"),
+            (PSF + "ft_log_tips_s_2m.png", "still-tips", "Over the palisade's points"),
+        ]}, {"name": "The palisade", "sub": "In-engine", "pics": [
+            (PSF + "ft_wide_beach_gate.png", "palisade-beach", "The palisade from the beach"),
+            (PSF + "ft_wide_beach_wall_w.png", "palisade-west", "The west wall under the peak"),
+            (PSF + "ft_corner_slit_out_1m.png", "palisade-corner", "A corner of the wall"),
+            (PSF + "ft_palisade_1m5.png", "palisade-close", "Axe-cut logs and their lashings, close up"),
+            (PSF + "ft_palisade_in_1m5.png", "palisade-inside", "Inside: the rails lashed on log by log"),
+            (PSF + "ft_log_foot_s_1m.png", "palisade-foot", "The logs' feet in the grass"),
+        ]}, {"name": "The hall and the yard", "sub": "In-engine", "pics": [
+            (PSF + "ft_wide_yard_hall.png", "hall-yard-new", "The hall and its verandahs from the yard"),
+            (PSF + "ft_hall_yard_20m.png", "hall-thatch", "The hall under its old reed thatch"),
+            (PSF + "ft_yard_from_gate.png", "yard-gate", "The yard from the gate: the path, the basin and the still-house"),
+            (PSF + "ft_watchtower_10m.png", "watchtower", "A watchtower over the wall"),
+        ]}, {"name": "The quay and the pier", "sub": "In-engine", "pics": [
+            (PSF + "ft_quay_deck_n.png", "quay-deck", "Along the quay to a gate tower"),
+            (PSF + "ft_pier_deck.png", "pier-deck", "Down the pier, towards the gate"),
+            (PSF + "ft_pier_head_2m.png", "pier-head", "The pier's head"),
+            (PSF + "ft_pier_boat_3m.png", "pier-piles", "The pier's piles from a boat, barnacled at the waterline"),
+            (PSF + "ft_quay_face_2m.png", "quay-face", "The quay's face and its waterline"),
+        ]}, {"name": "The outer harbour", "sub": "In-engine", "pics": [
+            (PSF + "oh_air_gate.png", "harbour-air", "The outer harbour from over its mouth"),
+            (PSF + "oh_armour_n.png", "harbour-armour", "The rubble mound along a mole"),
+            (PSF + "oh_armour_boat_10m.png", "harbour-armour-boat", "Quarried armour stone from a boat"),
+            (PSF + "oh_bollard_1m.png", "harbour-bollard", "An old gun barrel set as a bollard"),
+            (GG + "pie2_shut_air.png", "harbour-gate", "The great gate shut"),
+            (GG + "pie2_open_air.png", "harbour-gate-open", "The great gate's two leaves swung open"),
+            (GG + "pie2_shut_boat_sea_30m.png", "harbour-gate-sea", "The shut gate from the sea"),
+        ]}, {"name": "The beach and the mountain", "sub": "In-engine", "pics": [
+            (PSF + "mt_back_e.png", "mountain", "The peak, from the sea"),
+            (PSF + "mt_sunlit_se.png", "mountain-beach-v2", "Palms under the peak"),
+            (PSF + "sh_north_beach_eye.png", "beach-north", "Clear shallows on the north beach"),
+            (PSF + "mt_foot_eye.png", "mountain-foot", "Cliff and jungle up close"),
+            (PSF + "mt_meadow_eye.png", "meadow", "The meadow under the peak"),
+        ]}, {"name": "The old ruin", "sub": "In-engine", "pics": [
+            (PSF + "mt_gate_eye.png", "ruin", "The old ruin at the mountain's foot"),
+            (PSF + "cr_wide_meadow.png", "ruin-tower", "Its round tower and broken arches"),
+            (PSF + "cr_gate_eye.png", "ruin-gate", "The ruin's gate and steps"),
         ]}, {"name": "Working clutter", "sub": "Model renders: gear for the yard, the moles and the docks", "pics": [
             (PCL + "cargo_5m.jpg", "clutter-cargo", "Cargo under a tarpaulin, with its tally board"),
             (PCL + "careen_5m.jpg", "clutter-careen", "A careening corner: tar pot, fire and trestles"),
@@ -94,42 +124,6 @@ PROJECTS = [
             (PCL + "laundry_5m.jpg", "clutter-laundry", "A laundry line"),
             (PCO + "sacks_wide_4m.jpg", "clutter-sacks", "Sacks of sugar"),
             (PCO + "awning_4m.jpg", "clutter-awning", "A sagging awning, lashed at every corner"),
-        ]}, {"name": "The wider sea gate", "sub": "The gate now opens the full width of the harbour, so bigger ships can come in", "pics": [
-            (S26 + "gate_sea.png", "wide-gate-sea", "The wider gate from the sea"),
-            (S26 + "gate_air.png", "wide-gate-air", "The gate, the harbour and its towers from above"),
-            (FE + "after_ew_gate_yard.png", "wide-gate-yard", "Looking out through the gate from the yard"),
-            (FE + "after_ew_A_door_3m.png", "wide-gate-tower-door", "A gate tower's door in its new place"),
-            (FE + "after_ew_A_walk_10m.png", "wide-gate-walk", "Between the watchtower and the gate tower"),
-            (FE + "after_ew_A_pal_in_3m.png", "wide-gate-palisade", "The palisade meets the tower"),
-        ]}, {"name": "The outer harbour", "sub": "In-engine", "pics": [
-            (GG + "pie2_shut_air.png", "harbour-gate", "The outer harbour, its great gate shut"),
-            (GG + "pie2_open_air.png", "harbour-gate-open", "The great gate's two leaves swung open"),
-            (GG + "pie2_shut_boat_sea_30m.png", "harbour-gate-sea", "The shut gate from the sea"),
-            (OHQ + "after_oh_deck_quay_N_60m.png", "harbour-quay", "The long quay wall across the harbour"),
-            (OHQ + "after_oh_walk_eye.png", "harbour-mole", "Along the top of a mole"),
-            (OHQ + "after_oh_boat_stairs_N_2m.png", "harbour-stairs", "Boat stairs in the quay wall"),
-            (OHQ + "after_oh_quay_fender_1m5.png", "harbour-waterline", "Timber fenders and weed at the waterline"),
-        ]}, {"name": "Outer harbour details", "sub": "Model renders", "pics": [
-            (OH + "oh_head_corner_boat_2m.jpg", "harbour-head", "A mole head's corner, from a boat"),
-        ]}, {"name": "The yard and the towers", "sub": "The new mountain rock, the stone gun towers, real grass and the tower doors", "pics": [
-            (QA + "grass_islands/after_fort_meadow.png", "new-meadow", "Greener grass under the peak"),
-            (QA + "fort_towers/after4_tw_A_door_3m.png", "new-tower-door", "A gate tower's door in the new stonework"),
-            (QA + "grass_real/final7_yard_eye.png", "new-grass", "Real grass in the yard"),
-            (QA + "grass_real/final7_tower_down.png", "new-yard-above", "The yard from a watchtower"),
-            (QA + "fort_shore/sga_sb_wide_sea.png", "new-wide-sea", "The clan island from the open sea"),
-            (QA + "fort_mountain/pairm_yard_eye_after.jpg", "new-yard", "The yard and the new mountain rock"),
-            (QA + "fort_mountain/pairm_boat_150m_gate_after.jpg", "new-from-sea", "The island from the sea"),
-            (QA + "fort_contact/c2_bastionC_steps_foot.png", "new-bastion", "The gun bastion and its steps"),
-            (QA + "fort_contact/c1_quay_land_edge_east.png", "new-gate-tower", "Gate tower by the quay"),
-            (QA + "fort_contact/c1_hall_corner_back_s.png", "new-hall-back", "The back of the hall"),
-            (QA + "fort_contact/c1_hall_corner_front_s.png", "new-hall-porch", "The hall's porch"),
-            (QA + "fort_contact/c2_beach_path_landing.png", "new-beach", "The beach under the palisade"),
-            (QA + "fort_contact/c1_mountain_foot_s.png", "new-jungle", "Jungle at the mountain's foot"),
-        ]}, {"name": "The mountain", "pics": [
-            (QA + "fort_shore/r3e_mt_back_e.png", "mountain", "The peak, from the sea"),
-            (QA + "fort_mountain/pairm_sunlit_se_after.jpg", "mountain-beach-v2", "Palms under the peak, new rock"),
-            (QA + "fort_shore/r3e_mt_gate_eye.png", "ruin", "The old ruin at its foot"),
-            (QA + "fort_shore/r3e_mt_foot_se.png", "mountain-foot", "Cliff and jungle up close"),
         ]}],
     },
     {
@@ -403,11 +397,18 @@ PROJECTS = [
         "cover": "hero",
         "groups": [{"name": "Hull and rig", "sub": "Model renders", "pics": [
             (PVP + "p2_bowq.jpg", "hero", "From off the bow, all sail set"),
-            (PVP + "p2_sternq.jpg", "stern", "From off her stern quarter"),
+            (PV3 + "p3_stern_quarter.jpg", "stern", "From off her stern quarter: the new carved stern"),
             (PVP + "p2_head3m.jpg", "head", "The head: the gammoning through its slot and round the bowsprit"),
             (PVP + "p2_mizzen2m.jpg", "mizzen", "The mizzen channel: deadeyes, lanyards and chain plates"),
             (PVP + "p2_sheave2m.jpg", "sheave", "A sheet led in through the side over its roller"),
             (PVP + "p2_netting15.jpg", "nettings", "Hammocks lashed in the nettings along the rail"),
+        ]}, {"name": "Stern, head and quarterdeck", "sub": "Model renders: carved, gilded and glazed", "pics": [
+            (PV3 + "p3_stern_low.jpg", "stern-low", "Her stern from below: three tiers of lights, the galleries and three lanterns"),
+            (PV3 + "p3_stern_2m.jpg", "stern-lights", "Glazed lights between carved pilasters"),
+            (PV3 + "p3_head_wide.jpg", "head-wide", "The head from off the bow"),
+            (PV3 + "p3_head_2m.jpg", "head-carving", "The head's carving, its gilt worn to the red"),
+            (PV3 + "p3_qd_deck_2m.jpg", "quarterdeck", "The quarterdeck: a gun, a ladder and worn planking"),
+            (PV3 + "p3_qd_braces_1m.jpg", "belay", "A brace belayed and coiled on its pin"),
         ]}, {"name": "Her guns", "sub": "Model renders", "pics": [
             (PVG + "guns_row.png", "gun-row", "The lower gundeck: a row of 32-pounders"),
             (PVG + "guns_inport.png", "gun", "A 32-pounder run out at its port"),
