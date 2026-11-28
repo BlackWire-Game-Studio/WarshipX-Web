@@ -35,6 +35,7 @@ PSE = QA + "polish_1128/site_sea/"
 PBS = "out/qa/ships/brigantine/sails/"
 PVP = "out/qa/ships/victory/polish2/"
 PVG = "docs/ships/victory/look/"
+PSH = QA + "polish_1128/site_stillhouse/"
 PFT = "out/qa/scenery/fort_timber/"
 PCL = "out/qa/scenery/clutter/"
 PCO = "out/qa/scenery/cloth/"
@@ -120,11 +121,10 @@ PROJECTS = [
         "lead": "A timber and brick still-house for the clan house: two copper pot stills on brick furnaces, columns and worm tubs, casks on their stillages and a lab bench with its glass.",
         "cover": "still-house",
         "groups": [{"name": "The still-house", "sub": "In-engine", "pics": [
-            (DQ + "e7_dr_01_wide_door.png", "still-house", "From the door: the stills, the gallery and the bench"),
-            (DQ + "e5_dr_01b_wide_picture.png", "still-close", "Pot stills and their columns"),
-            (DQ + "e6_dl_north_wall_wide.png", "north-wall", "Daylight from the windows over the pipe ranks"),
-            (DQ + "e6_dl_lantern_1m.png", "lantern", "A glazed lantern among the pipes"),
-            (DQ + "e7_dl_board_1m5.png", "board", "The chalk board in the steam"),
+            (PSH + "dr_01_wide_door.png", "still-house", "From the door: the stills, the gallery and the casks"),
+            (PSH + "dr_01b_wide_picture.png", "still-close", "Pot stills and their columns"),
+            (PSH + "dr_05_gallery_down.png", "gallery", "Down from the gallery"),
+            (PSH + "dl_e9_back_east.png", "back-east", "The back of the room: a column, the pipes and the stores"),
         ]}, {"name": "Copper", "sub": "Model renders", "pics": [
             (DS + "copper/cu_verdigris_0m8.jpg", "rivets", "Riveted copper on the brick furnace"),
             (DS + "dense/dn_stillC_1m5.jpg", "third-still", "The third still between its furnaces"),
