@@ -36,6 +36,11 @@ PBS = "out/qa/ships/brigantine/sails/"
 PVP = "out/qa/ships/victory/polish2/"
 PVG = "docs/ships/victory/look/"
 PSH = QA + "polish_1128/site_stillhouse/"
+PP = QA + "polish_1128/"
+PHB = "out/qa/scenery/harbour/"
+PSK = "out/qa/scenery/shack/"
+PIS = "out/qa/scenery/islets/"
+PFB = "out/qa/scenery/fort_buildings/"
 PFT = "out/qa/scenery/fort_timber/"
 PCL = "out/qa/scenery/clutter/"
 PCO = "out/qa/scenery/cloth/"
@@ -63,7 +68,19 @@ PROJECTS = [
         "card": "The pirate fort for the clans: harbour, gun towers, hall and mountain, and an outer harbour for big ships.",
         "lead": "A palisaded pirate fort round its own harbour, with the clan hall, stone gun towers and a limestone peak behind it, and a walled outer harbour where big ships can lie.",
         "cover": "wide-gate-sea",
-        "groups": [{"name": "Weathered timber", "sub": "Model renders: the palisade, quay and hall posts rebuilt as old wood", "pics": [
+        "groups": [{"name": "The distillery inside the clan house", "sub": "In-engine", "pics": [
+            (PP + "ft_r3/ft_wide_air_land.png", "still-air", "The clan house from the air: the hall, the brick still-house beside it, the basin and the moles"),
+            (PP + "site_stillhouse/dr_o_yard_10m.png", "still-yard", "The distillery in the yard, inside the palisade"),
+            (PP + "ft_r1/ft_palisade_s_8m.png", "still-palisade", "The distillery's roof over the weathered palisade"),
+        ]}, {"name": "The hall and the palisade, weathered", "sub": "In-engine", "pics": [
+            (PP + "ft_r3/ft_hall_wide.png", "hall-thatch", "The hall under its old reed thatch"),
+            (PP + "ft_r3/ft_wide_yard_hall.png", "hall-yard-new", "The hall and its verandahs from the yard"),
+            (PP + "ft_r2/ft_palisade_1m5.png", "palisade-close", "Axe-cut logs and their lashings, close up"),
+        ]}, {"name": "Harbour stonework", "sub": "Model renders: quarried armour stone and the paved mole tops", "pics": [
+            (PHB + "r5_armour_boat_10m.jpg", "armour-boat", "The rubble mound from a boat"),
+            (PHB + "r5_top_along.jpg", "mole-top", "Along a mole's paved top"),
+            (PHB + "r5_top_1m5.jpg", "mole-setts", "Worn setts, laid one by one"),
+        ]}, {"name": "Weathered timber", "sub": "Model renders: the palisade, quay and hall posts rebuilt as old wood", "pics": [
             (PFT + "pal_run_8m.jpg", "timber-palisade", "The palisade: no two logs alike"),
             (PFT + "pal_run_1m5.jpg", "timber-logs", "Axe-cut logs, lashings and iron dogs"),
             (PFT + "pal_foot_1m.jpg", "timber-foot", "Rot and damp at the logs' feet"),
@@ -125,6 +142,7 @@ PROJECTS = [
             (PSH + "dr_01b_wide_picture.png", "still-close", "Pot stills and their columns"),
             (PSH + "dr_05_gallery_down.png", "gallery", "Down from the gallery"),
             (PSH + "dl_e9_back_east.png", "back-east", "The back of the room: a column, the pipes and the stores"),
+            (PSH + "dr_o_yard_10m.png", "from-yard", "The still-house from the clan house's yard"),
         ]}, {"name": "Copper", "sub": "Model renders", "pics": [
             (DS + "copper/cu_verdigris_0m8.jpg", "rivets", "Riveted copper on the brick furnace"),
             (DS + "dense/dn_stillC_1m5.jpg", "third-still", "The third still between its furnaces"),
@@ -207,7 +225,10 @@ PROJECTS = [
         "card": "A lonely pirate island: a patched-up shack and a lookout you can climb, under a limestone crag, with a hidden beach.",
         "lead": "A small pirate island: a tilted slab of limestone with jungle and palms on its back, a crag over the yard, a sheltered beach between two rock horns, and a poor man's shack with a lookout and a fire.",
         "cover": "front",
-        "groups": [{"name": "The house", "sub": "The shack, its yard and its lookout", "pics": [
+        "groups": [{"name": "New work on the shack", "sub": "Model renders", "pics": [
+            (PSK + "shack_close_canvas_north_1m5.jpg", "patch-sailcloth", "Old sailcloth tacked over a gap"),
+            (PSK + "shack_close_boards_back_2m.jpg", "patch-sacking", "Sacking under a batten on the back wall"),
+        ]}, {"name": "The house", "sub": "The shack, its yard and its lookout", "pics": [
             (QA + "shack_outpost/sh4_02_front_5m.png", "front", "The shack, its lantern lit inside"),
             (QA + "shack_outpost/sh3_10_yard.png", "yard", "The yard under the crag"),
             (QA + "shack_island/k3_yard_from_sea.png", "lookout-yard", "Lookout and shack on their green slope"),
@@ -296,7 +317,10 @@ PROJECTS = [
         "card": "Ten palm islets and sand cays on turquoise reefs round the clan house and the pirate shack, with deep water between them.",
         "lead": "Low, flat islets thick with palms and ringed by white sand, on turquoise reef shallows, with a deep blue channel to sail between them. Seven lie round the clan house and three by the pirate shack.",
         "cover": "clan-above",
-        "groups": [{"name": "Round the clan house", "pics": [
+        "groups": [{"name": "New palms and a new islet shape", "sub": "Model renders", "pics": [
+            (PIS + "islet_mockup_boat_30m_profile.jpg", "islet-profile", "An islet as the trade wind shapes it: low to windward, tall in the lee"),
+            (PIS + "palms_lineup_30m.jpg", "palm-kinds", "Young, leaning, old, storm-broken and dead palms"),
+        ]}, {"name": "Round the clan house", "pics": [
             (QA + "islets/site_clan_1.png", "clan-above", "The channel between the reefs, the clan house behind"),
             (QA + "islets/site_clan_2.png", "motu-above", "A palm islet on its reef"),
             (QA + "islets/i2_clan_north_mouth_boat.png", "north-sound", "The north sound and the peak"),
