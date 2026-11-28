@@ -238,7 +238,7 @@ PROJECTS = [
             (S2611 + "island_aerial.png", "aerial", "The island from the air"),
             (S2611 + "island_bay_air.png", "bay-above", "The bay, the pier and the tavern from above"),
             (S2611 + "island_pier.png", "pier", "The pier and the tavern"),
-            (TVQ + "e4_pier_from_water.png", "pier-water", "The pier from the water, the peaks behind"),
+            (QA + "polish_1128/r1_diag/pier_from_water.png", "pier-water", "The pier from the water, the peaks behind"),
             (S2611 + "island_head_beach.png", "beach", "The beach under the rocks"),
             (SI + "r3_landing_up.png", "landing", "Up from the landing"),
             (SI + "r3_headwall_foot.png", "peaks", "Under the limestone peaks"),
