@@ -340,6 +340,8 @@ PROJECTS = [
             (FSU + "sail.png", "under-sail", "Under sail"),
             (FSU + "bowlow.png", "bow", "Under her bow, from the water"),
             (FSU + "stern.png", "stern", "The plated, shuttered stern"),
+            (FSU + "sail_backlit.png", "backlit", "Against the sun, the light coming through her canvas"),
+            (FSU + "topsail.png", "topsail", "The main topsail: sewn cloths, a reef band and patches"),
         ]}, {"name": "The iron", "sub": "In-engine", "pics": [
             (FSU + "ram.png", "ram", "The saw-toothed ram at her stem"),
             (FSU + "side2m.png", "plating", "Riveted plate and a gun port, two metres off her side"),
