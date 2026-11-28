@@ -32,6 +32,7 @@ TVQ = QA + "tavern/"
 PSI = QA + "polish_1128/site_island/"
 PSS = QA + "polish_1128/site_sails/"
 PSE = QA + "polish_1128/site_sea/"
+PBS = "out/qa/ships/brigantine/sails/"
 OH = "docs/environment/outer_harbour/"
 S2711 = QA + "site_2711/"
 TVR = "art/environment/starter_tavern/out/rework/"
@@ -412,7 +413,14 @@ PROJECTS = [
         "card": "A two-masted brigantine with a ship's wheel, nine sails, twelve cannons and a gilded sea-serpent at her bow. Now with damage.",
         "lead": "A 25 m brigantine of about 1720-1740: two masts with square sails on both, a big gaff mainsail and three sails at the bow, twelve 12-pounders, a ship's wheel on the raised quarterdeck, a great cabin with five stern windows, a powder room, a cargo hold and crew quarters with a galley. She can be shot up, dismasted and broken apart.",
         "cover": "hero", "aspect": "aspect-[4/3]",
-        "groups": [{"name": "Under sail", "pics": [
+        "groups": [{"name": "Her new sails", "sub": "Model renders: bleached flax, sewn cloth by cloth", "pics": [
+            (PBS + "abeam40.jpg", "sails-abeam", "All nine sails set"),
+            (PBS + "against_light.jpg", "sails-sun", "The sun through the flax"),
+            (PBS + "wheel.jpg", "sails-wheel", "Up the mainsail from the wheel"),
+            (PBS + "course_foot.jpg", "sails-foot", "A course's foot and clew"),
+            (PBS + "reefed.jpg", "sails-reef", "One reef in the mainsail"),
+            (PBS + "furled.jpg", "sails-furled", "Every sail furled on its yard"),
+        ]}, {"name": "Under sail", "pics": [
             (BR + "hero.jpg", "hero", "From the port bow"),
             (BR + "hero_quarter.jpg", "quarter", "From the starboard quarter"),
             (BR + "profile.jpg", "profile", "Her full sail plan"),
