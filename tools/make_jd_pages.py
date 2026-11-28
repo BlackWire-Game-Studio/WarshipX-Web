@@ -37,6 +37,7 @@ GG = QA + "great_gate/"
 OHQ = QA + "outer_harbour/"
 FS = "docs/ships/flagship/look/"
 FSU = QA + "flagship_ue/"
+VSU = QA + "victory_ue/"
 
 
 def weapon(folder, slug, name, text, *closeups):
@@ -357,6 +358,23 @@ PROJECTS = [
             (FSU + "in_day.png", "day-cabin", "The admiral's day cabin"),
             (FSU + "in_captain.png", "captains-cabin", "The captain's cabin under the poop"),
             (FSU + "in_wardroom.png", "wardroom", "The wardroom and the officers' cabins"),
+        ]}],
+    },
+    {
+        "slug": "victory", "title": "The Victory", "tag": "57 m, 104 guns", "note": "In-engine",
+        "card": "A 100-gun first-rate of about 1805: black and yellow sides, three gundecks of guns, flax sails. In the game.",
+        "lead": "A three-decked ship of the line as they were about 1805: 57 m on the gundeck, 16 m in the beam, 104 guns from 32-pounders on the lower gundeck to carronades on the forecastle. Black sides with three bands of yellow ochre, port lids red inside, copper below the waterline, three tiers of glazed stern lights and a gilt shield at her head.",
+        "cover": "hero",
+        "groups": [{"name": "At sea", "sub": "In-engine", "pics": [
+            (VSU + "hero.png", "hero", "From off the starboard bow"),
+            (VSU + "side.png", "beam", "Her side from 60 m: three tiers of guns"),
+            (VSU + "stern.png", "stern", "The stern and its three tiers of lights"),
+            (VSU + "sail_backlit.png", "backlit", "Against the sun"),
+        ]}, {"name": "Close up", "sub": "In-engine", "pics": [
+            (VSU + "head.png", "head", "The head and its gilt shield"),
+        ]}, {"name": "On board", "sub": "In-engine", "pics": [
+            (VSU + "quarterdeck.png", "quarterdeck", "The quarterdeck"),
+            (VSU + "in_upper.png", "upper-gundeck", "The upper gundeck and its 12-pounders"),
         ]}],
     },
     {
