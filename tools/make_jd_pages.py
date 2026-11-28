@@ -378,6 +378,7 @@ PROJECTS = [
             (VSU + "quarterdeck.png", "quarterdeck", "The quarterdeck"),
             (VSU + "in_upper.png", "upper-gundeck", "The upper gundeck and its 12-pounders"),
             (VSU + "in_lower.png", "lower-gundeck", "The lower gundeck: the 32-pounders"),
+            (VSU + "gun_inboard.png", "gun", "A 32-pounder at its port: carriage, breeching and tackles"),
         ]}],
     },
     {
