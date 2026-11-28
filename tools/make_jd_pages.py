@@ -31,6 +31,7 @@ S2611 = QA + "site_2611/"
 TVQ = QA + "tavern/"
 PSI = QA + "polish_1128/site_island/"
 PSS = QA + "polish_1128/site_sails/"
+PSE = QA + "polish_1128/site_sea/"
 OH = "docs/environment/outer_harbour/"
 S2711 = QA + "site_2711/"
 TVR = "art/environment/starter_tavern/out/rework/"
@@ -326,13 +327,23 @@ PROJECTS = [
         "card": "A regular sea: long waves from one end, deep blue outside, turquoise over the reefs and calm water only inside the clan house harbour.",
         "lead": "A regular sea: long waves coming from one end, deep blue outside and turquoise over the reefs, a lagoon that moves, and calm water only inside the clan house harbour.",
         "cover": "open-up",
-        "groups": [{"name": "Open water", "pics": [
+        "groups": [{"name": "The sea bed", "sub": "In-engine: colour by depth, rippled sand, reef flats and rock under clear water", "pics": [
+            (PSE + "sb_st_air.png", "bed-air", "An island from the air: turquoise shallows, the deep lane into the bay"),
+            (PSE + "sb_st_boat.png", "bed-bay", "Coming into the bay over the blue of its deep basin"),
+            (PSE + "sb_st_head1.png", "bed-rock", "A rock's foot under clear water"),
+            (PSE + "sb_st_under.png", "bed-under", "Under water in the bay: rippled sand and the light of the waves"),
+            (PSE + "sb_ss_reef_30m.png", "bed-reef", "A reef flat: sand, dark beds and encrusted stones"),
+            (PSE + "sb_sh_air.png", "bed-islets", "Islets from the air: reef flats and deep channels"),
+            (PSE + "sb_sh_motu.png", "bed-beach", "Clear water running up a beach"),
+            (PSE + "sb_st_weather.png", "bed-weather", "Deep blue on the weather side"),
+            (PSE + "sb_open.png", "bed-open", "The open sea"),
+        ]}, {"name": "Open water", "pics": [
             (QA + "sea_site/open_up.png", "open-up", "Long waves from the east"),
             (QA + "sea_site/open_across.png", "open-across", "Across the waves"),
             (QA + "sea_site/off_saint_seller.png", "off-saint-seller", "Off Saint Seller"),
             (QA + "sea_site/gate.png", "outside-gate", "Outside the clan house gate"),
         ]}, {"name": "At the islands", "pics": [
-            (QA + "sea_site/pier.png", "lagoon", "The lagoon from Saint Seller's pier"),
+            (PSE + "sb_ss_lagoon.png", "lagoon", "The lagoon from Saint Seller's pier"),
             (QA + "sea_site/store_beach.png", "store-beach", "The water by the store"),
             (QA + "sea_site/basin.png", "harbour", "Calm inside the clan house harbour"),
             (QA + "sea_site/clan_air.png", "clan-air", "The clan house and its islets"),
