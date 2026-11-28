@@ -353,6 +353,8 @@ PROJECTS = [
             (FSU + "in_lower.png", "lower-gundeck", "The lower gundeck"),
             (FSU + "in_upper.png", "upper-gundeck", "The upper gundeck, looking forward to the waist"),
             (FSU + "in_day.png", "day-cabin", "The admiral's day cabin"),
+            (FSU + "in_captain.png", "captains-cabin", "The captain's cabin under the poop"),
+            (FSU + "in_wardroom.png", "wardroom", "The wardroom and the officers' cabins"),
         ]}],
     },
     {
