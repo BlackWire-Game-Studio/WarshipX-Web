@@ -257,7 +257,7 @@ PROJECTS = [
     {
         "slug": "starter-island", "title": "Starter Island", "tag": "Where new players arrive", "note": "In-engine and model renders",
         "card": "The island where new players arrive: limestone peaks over a sheltered bay, a white beach and pier, jungle, and an old stone tavern with a galleon's stern over its door.",
-        "lead": "The island where every new player arrives: limestone peaks over the jungle, a sheltered bay with a white beach and a timber pier, and an old stone tavern with a galleon's stern built over its door, a bar and gaming tables inside.",
+        "lead": "The island where every new player arrives: limestone peaks over the jungle, a sheltered bay with a white beach and a timber pier, and an old stone tavern with a galleon's stern built over its door: a bar, a roulette table and a dancers' hall inside.",
         "cover": "bay",
         "groups": [{"name": "The island", "sub": "In-engine", "pics": [
             (PSI + "pl_boat_in_bay.png", "bay", "Coming into the bay"),
@@ -265,6 +265,9 @@ PROJECTS = [
             (QA + "polish_1128/starter_water/sw_wide_bay.png", "bay-above", "The bay, the pier and the tavern from above"),
             (QA + "polish_1128/starter_water/sw_pier_head_to_tavern.png", "pier", "The pier and the tavern"),
             (QA + "polish_1128/hub_boards/bd_A3_back_3m.png", "hoarding", "A painted hoarding by the pier"),
+            (QA + "polish_1128/arm9/arm_from_pier_deck.png", "pier-arm", "The pier's new arm, where the first boat lies"),
+            (QA + "polish_1128/arm9/arm_air_40m.png", "pier-arm-air", "The pier and its arm from the air"),
+            (QA + "polish_1128/arm9/arm_from_beach.png", "pier-arm-beach", "The pier from the beach"),
             (PSI + "pier_from_water.png", "pier-water", "The pier from the water, the peaks behind"),
             (PSI + "si_beach.png", "beach", "The head of the beach under the peaks"),
             (PSI + "wide_landing.png", "landing", "Up from the landing"),
@@ -285,6 +288,17 @@ PROJECTS = [
             (PSI + "triton_head_stbd_1m.png", "triton", "A bearded triton reaching for the sun"),
             (PSI + "wide_quarter_20m.png", "tavern", "The stone hall, its tiled roof and the stern"),
             (PSI + "pl_path_foot.png", "approach", "The path up to the door"),
+        ]}, {"name": "The dancers' hall", "sub": "A new wing on the tavern, in-engine", "pics": [
+            (QA + "tavern/wing1_wide_quarter_20m.png", "wing", "The Gilded Sun with its new wing"),
+            (QA + "tavern/wing1_wing_front_15m.png", "wing-front", "The wing beside the galleon's stern"),
+            (QA + "tavern/wing1_wing_inside_from_arch.png", "dancers-hall", "The dancers' hall: the stage, the pole and the red curtain"),
+            (QA + "tavern/wing1_wing_footlights_1m.png", "stage", "The stage and its candle footlights"),
+            (QA + "tavern/wing1_wing_pole_foot_1m.png", "stage-sun", "A brass sun inlaid round the pole's foot"),
+            (QA + "tavern/wing1_wing_counter_2m.png", "wing-counter", "The drinks counter"),
+        ]}, {"name": "The roulette table", "sub": "In-engine", "pics": [
+            (QA + "tavern/wing1_roul_wide.png", "roulette", "The roulette table before the apse"),
+            (QA + "tavern/wing1_roul_wheel_1m.png", "roulette-wheel", "The gilt wheel"),
+            (QA + "tavern/wing1_roul_cloth_1m.png", "roulette-cloth", "The painted cloth"),
         ]}, {"name": "Inside the tavern", "sub": "In-engine", "pics": [
             (PSI + "in_spawn_view.png", "hall", "The bar and the tun arch"),
             (PSI + "pl_bar_stool.png", "bar", "The carved bar"),
