@@ -71,10 +71,12 @@ PROJECTS = [
         "lead": "A palisaded pirate fort round its own harbour, with the clan hall, stone gun towers and a limestone peak behind it, and a walled outer harbour where big ships can lie.",
         "cover": "fort-air",
         "groups": [{"name": "The clan house", "sub": "In-engine", "pics": [
-            (PSF + "oh_air.png", "fort-air", "The fort, its basin and the outer harbour's two moles"),
-            (PSF + "sh_wide_sea_120m_s.png", "fort-sea-south", "From the south, over the rubble mound"),
-            (PSF + "sh_wide_sea_250m.png", "fort-sea-mouth", "The outer harbour's mouth from the open sea"),
-            (PSF + "mt_sea_300m.png", "fort-sea-far", "The island among its islets"),
+            (QA + "polish_1128/thick1129/oh_air.png", "fort-air", "The fort, its basin and the outer harbour's two moles"),
+            (QA + "polish_1128/thick1129/oh_air_gate.png", "fort-air-gate", "The outer harbour and its gate towers from the air"),
+            (QA + "polish_1128/thick1129/ft_wide_air_land.png", "fort-air-land", "From over the ruin: the hall, the basin and the two moles"),
+            (QA + "polish_1128/thick1129/sh_wide_sea_120m_s.png", "fort-sea-south", "From the south, over the rubble mound"),
+            (QA + "polish_1128/thick1129/sh_wide_sea_250m.png", "fort-sea-mouth", "The outer harbour's mouth from the open sea"),
+            (QA + "polish_1128/thick1129/mt_sea_300m.png", "fort-sea-far", "The island among its islets"),
         ]}, {"name": "The distillery inside the clan house", "sub": "In-engine", "pics": [
             (PSF + "ft_wide_air_land.png", "still-air", "From over the land: the hall, the brick still-house beside it, the basin and the moles"),
             (PSF + "mt_yard_eye.png", "still-quay", "The hall and the still-house from the quay"),
@@ -260,8 +262,9 @@ PROJECTS = [
         "groups": [{"name": "The island", "sub": "In-engine", "pics": [
             (PSI + "pl_boat_in_bay.png", "bay", "Coming into the bay"),
             (PSI + "si_aerial.png", "aerial", "The island from the air"),
-            (PSI + "wide_bay.png", "bay-above", "The bay, the pier and the tavern from above"),
-            (PSI + "pl_pier_head.png", "pier", "The pier and the tavern"),
+            (QA + "polish_1128/starter_water/sw_wide_bay.png", "bay-above", "The bay, the pier and the tavern from above"),
+            (QA + "polish_1128/starter_water/sw_pier_head_to_tavern.png", "pier", "The pier and the tavern"),
+            (QA + "polish_1128/hub_boards/bd_A3_back_3m.png", "hoarding", "A painted hoarding by the pier"),
             (PSI + "pier_from_water.png", "pier-water", "The pier from the water, the peaks behind"),
             (PSI + "si_beach.png", "beach", "The head of the beach under the peaks"),
             (PSI + "wide_landing.png", "landing", "Up from the landing"),
