@@ -16,6 +16,7 @@
     '/jd/shallop': 'view-jd-shallop',
     '/jd/arsenal': 'view-jd-arsenal',
     '/adi/looty-island': 'view-looty',
+    '/adi/british-colony': 'view-british-colony',
     '/naim': 'view-naim'
   };
 
