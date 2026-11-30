@@ -296,7 +296,7 @@ PROJECTS = [
             (QA + "tavern/wing1_wing_pole_foot_1m.png", "stage-sun", "A brass sun inlaid round the pole's foot"),
             (QA + "tavern/wing1_wing_counter_2m.png", "wing-counter", "The drinks counter"),
         ]}, {"name": "The roulette table", "sub": "In-engine", "pics": [
-            (QA + "tavern/wing1_roul_wide.png", "roulette", "The roulette table before the apse"),
+            (QA + "tavern/wing3_roul_wide.png", "roulette", "The roulette table before the apse"),
             (QA + "tavern/wing1_roul_wheel_1m.png", "roulette-wheel", "The gilt wheel"),
             (QA + "tavern/wing1_roul_cloth_1m.png", "roulette-cloth", "The painted cloth"),
         ]}, {"name": "Inside the tavern", "sub": "In-engine", "pics": [
